@@ -5,9 +5,10 @@ import os
 import re
 from collections import deque
 from pathlib import Path
-from tqdm import tqdm
+
 import pymupdf
 from dotenv import load_dotenv
+from langchain_core.exceptions import OutputParserException
 from langchain_core.messages import HumanMessage
 from langchain_core.output_parsers import JsonOutputParser
 from langchain_core.prompts import (
@@ -16,6 +17,9 @@ from langchain_core.prompts import (
     SystemMessagePromptTemplate,
 )
 from langchain_openai import ChatOpenAI
+from tenacity import retry, retry_if_exception_type, stop_after_attempt
+from tqdm import tqdm
+from utils.extract_GB_index import extract_GB_from_html
 
 load_dotenv()
 
@@ -558,25 +562,39 @@ def _image_to_data_url(image_path) -> str:
     return f"data:{mime};base64,{b64}"
 
 
+@retry(retry=retry_if_exception_type(OutputParserException), stop=stop_after_attempt(6))
 def generate_image_caption(image_path, context_text=None):
-    llm = ChatOpenAI(
-        model="【官方高速率-2💰】gemini-2.5-pro",
-        temperature=0,
-        base_url=os.environ["OPENAI_BASE_URL"],
-        api_key=os.environ["OPENAI_API_KEY"],
+    krypto_llm = ChatOpenAI(
+        # model="gemini-2.5-pro",
+        # model="gemini-2.5-flash",
+        # model="gemini-3-flash-preview",
+        model="gemini-2.5-pro-preview-05-06-token",
+        # model="gemini-2.5-pro-c",
+        # model="gemini-2.5-pro-token",
+        api_key=os.environ["KRYPTO_API_KEY"],
+        base_url=os.environ["KRYPTO_BASE_URL"],
     )
+    # llm = ChatOpenAI(
+    #     model="【官方高速率-2💰】gemini-2.5-pro",
+    #     temperature=0,
+    #     base_url=os.environ["OPENAI_BASE_URL"],
+    #     api_key=os.environ["OPENAI_API_KEY"],
+    # )
+    llm = krypto_llm
     image_data_url = _image_to_data_url(image_path)
     human_message_with_context_content = HumanMessagePromptTemplate.from_template(
         [
             {
                 "type": "text",
-                "text": """假如你是一个消防AI助手，你需要根据所给的上下文文本以及图片来理解图片中的内容，并输出图片的相关描述
+                "text": """假如你是一个消防AI助手，你需要根据所给的图片来理解图片中的内容，并输出图片的相关描述，你可以参考上下文的内容来更好地理解图片内容,你输出的描述内容中不需要包含图号以及图名等信息.同时你需要根据上下文的内容和图片提取出该图片的图的编号以及图的名称
 ## 输出格式
-你需要以json的格式输出图片的整体描述和详细内容分析即可；输出的结构如下
+你需要以json的格式输出对应的结果，输出的结构如下
 ```json
 {
 "图片整体描述": "str",
-"详细内容分析": "str"
+"详细内容分析": "str",
+"fig_number": "str", # 例如图1.2.1,不存在则输出空字符串
+"fig_name": "str" # 图片的名称,不存在则输出空字符串
 }
 ## 上下文内容
 {{context_text}}
@@ -604,7 +622,7 @@ def generate_image_caption(image_path, context_text=None):
         ],
         template_format="mustache",
     )
-    prompt = ChatPromptTemplate.from_messages([human_message_without_context_content])
+    prompt = ChatPromptTemplate.from_messages([human_message_with_context_content])
     messages = prompt.format_messages(
         context_text=context_text, image_data_url=image_data_url
     )
@@ -614,21 +632,70 @@ def generate_image_caption(image_path, context_text=None):
     return res
 
 
+def generate_image_caption_for_single_dir(data_dir: str):
+    image_dir = Path(data_dir, "images")
+    image_context_path = Path(data_dir, "image_contexts.json")
+    with open(image_context_path, "r", encoding="utf-8") as f:
+        image_contexts = json.load(f)
+
+    for image_info in tqdm(image_contexts):
+        if "image_summary" in image_info and "image_desc" in image_info:
+            continue
+        image_path = Path(image_dir, Path(image_info["image_path"]).name)
+        context_text = image_info.get("context_text", "")
+        res = generate_image_caption(image_path, context_text)
+        image_info["image_summary"] = res["图片整体描述"]
+        image_info["image_desc"] = res["详细内容分析"]
+        image_info["fig_number"] = res.get("fig_number", "")
+
+        if image_info["fig_number"] != "" and not image_info["fig_number"].startswith(
+            "图"
+        ):
+            image_info["fig_number"] = "图" + image_info["fig_number"]
+        image_info["fig_name"] = res.get("fig_name", "")
+        with open(image_context_path, "w", encoding="utf-8") as f:
+            json.dump(image_contexts, f, ensure_ascii=False, indent=4)
+    with open(image_context_path, "w", encoding="utf-8") as f:
+        json.dump(image_contexts, f, ensure_ascii=False, indent=4)
+
+
+def generate_image_caption_for_all(data_root_dir: str):
+    data_root_dir = Path(data_root_dir)
+    GB_single_dir_list = os.listdir(data_root_dir)
+    for GB_single_dir in tqdm(GB_single_dir_list):
+        cur_GB_dir_path = os.path.join(data_root_dir, GB_single_dir)
+        generate_image_caption_for_single_dir(cur_GB_dir_path)
+
+
 def extract_image_and_context(pdf_file):
     pdf_file = Path(pdf_file)
-    parserd_dir = Path("data/规范pdf_非clean/minerU_parser_outputs", pdf_file.stem)
+    data_dir = pdf_file.parent
+    parserd_dir = Path(data_dir, "minerU_parser_outputs", pdf_file.stem)
     layout_file = Path(parserd_dir, "layout.json")
     content_list_file = [
         f for f in os.listdir(parserd_dir) if f.endswith("content_list.json")
     ][0]
     content_list_file = Path(parserd_dir, content_list_file)
+
+    # 获取国标编号
+    with open(content_list_file) as f:
+        content_list = json.load(f)
+    start_content = ""
+    for item in content_list[:20]:
+        if item["type"] == "text":
+            start_content += item["text"] + "\n"
+        elif item["type"] == "list" and item["sub_type"] == "text":
+            for list_item in item["list_items"]:
+                start_content += list_item + "\n"
+    GB_number = extract_GB_from_html(start_content)
+
     doc = pymupdf.open(pdf_file)
     with open(layout_file) as f:
         layout_json = json.load(f)
     pdf_info = layout_json["pdf_info"]
     global_idx = 0
     output_json_list = []
-    output_root_dir = Path("data/规范pdf_非clean/extract_outputs", pdf_file.stem)
+    output_root_dir = Path(data_dir, "extract_outputs", pdf_file.stem)
     if not os.path.exists(output_root_dir):
         os.makedirs(output_root_dir)
     output_images_dir = Path(output_root_dir, "images")
@@ -744,6 +811,7 @@ def extract_image_and_context(pdf_file):
                 {
                     "image_path": str(output_path),
                     "context_text": context_text,
+                    "GB_number": GB_number,
                 }
             )
 
@@ -765,8 +833,8 @@ def extract_image_and_context(pdf_file):
 
 def extract_all(pdf_dir):
     pdf_dir = Path(pdf_dir)
-    
-    for pdf_file in tqdm(pdf_dir.glob("*.pdf")):
+    pdf_files = pdf_dir.glob("*.pdf")
+    for pdf_file in tqdm(pdf_files):
         extract_image_and_context(pdf_file)
 
 
@@ -778,4 +846,9 @@ def extract_all(pdf_dir):
 if __name__ == "__main__":
     # pdf_file = Path("data/规范pdf_非clean/GB 50015-2019 建筑给水排水设计标准.pdf")
     # extract_image_and_context(pdf_file)
-    extract_all("data/规范pdf_非clean")
+
+    # extract_all("data/规范pdf_clean")
+    # generate_image_caption_for_single_dir(
+    #     "data/规范pdf_clean/extract_outputs/clean-GB50084-2017《自动喷水喷水灭火系统设计规范》"
+    # )
+    generate_image_caption_for_all("data/规范pdf_clean/extract_outputs")

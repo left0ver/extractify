@@ -1,36 +1,36 @@
-import re
-import json
-from bs4 import BeautifulSoup
-
-# import os.path as path
-from pathlib import Path
-
-# import pypandoc
-from convert_docx2html import convert_docx_to_html
 import json
 import os
+import re
 from pathlib import Path
 
+import json_repair
+import pylcs
+from bs4 import BeautifulSoup
 from dotenv import load_dotenv
-from langchain_core.output_parsers import JsonOutputParser, StrOutputParser
+from langchain_core.output_parsers import JsonOutputParser
 from langchain_core.prompts import (
     ChatPromptTemplate,
 )
 from langchain_openai import ChatOpenAI
+from tenacity import (
+    retry,
+    retry_if_exception_type,
+    stop_after_attempt,
+    wait_exponential,
+    wait_fixed,
+)
 from tqdm import tqdm
 
 from convert_docx2html import convert_docx_to_html
-import re
-import json_repair
-from tenacity import (
-    retry,
-    stop_after_attempt,
-    wait_fixed,
-    wait_exponential,
-    retry_if_exception_type,
-)
+from utils.extract_GB_index import extract_GB_from_html
 
 load_dotenv()
+
+
+def lcs_simariry(str1: str, str2: str) -> float:
+    lcs_sequence_length = pylcs.lcs_sequence_length(str1, str2)
+    simarity = lcs_sequence_length / max(len(str1), len(str2))
+    return simarity
 
 
 def merge_table(table1: str, table2: str):
@@ -58,18 +58,23 @@ def merge_table(table1: str, table2: str):
                 cell.get_text(strip=True)
                 for cell in rows_to_move[0].find_all(["td", "th"])
             )
-            first_table_first_row = tbody1.find_all("tr", recursive=False)[0]
-            first_table_first_row_text = "".join(
-                cell.get_text(strip=True)
-                for cell in first_table_first_row.find_all(["td", "th"])
-            )
+
+            if len(tbody1.find_all("tr", recursive=False)) <= 0:
+                first_table_first_row_text = ""
+            else:
+                first_table_first_row = tbody1.find_all("tr", recursive=False)[0]
+                first_table_first_row_text = "".join(
+                    cell.get_text(strip=True)
+                    for cell in first_table_first_row.find_all(["td", "th"])
+                )
 
             first_row_text = first_row_text.replace(" ", "")
             first_table_first_row_text = first_table_first_row_text.replace(" ", "")
-
-            if first_row_text == first_table_first_row_text:
+            simarity = lcs_simariry(first_row_text, first_table_first_row_text)
+            if simarity > 0.9:
+                # if first_row_text == first_table_first_row_text:
                 print(
-                    "提示：检测到第二个表格的第一行与第一个表格相同，移除掉第二个表格的第一行",
+                    f"提示：检测到第二个表格的第一行与第一个表格的相似度为{simarity}，移除掉第二个表格的第一行",
                     flush=True,
                 )
                 rows_to_move = rows_to_move[1:]
@@ -80,7 +85,7 @@ def merge_table(table1: str, table2: str):
     return str(soup1)
 
 
-# @retry()
+@retry()
 def assert_is_same_table_by_llm(table1: str, table2: str) -> bool:
     """
     使用llm判断两个表格是否是同一个表格
@@ -158,7 +163,7 @@ def assert_is_same_table(
     table2_start, table2_end = table2_position[0], table2_position[1]
 
     if (table2_start - table1_end) < 200:
-        # LLM判断是否要
+        # LLM判断是否要合并
         return assert_is_same_table_by_llm(table1, table2)
 
     return False
@@ -172,13 +177,20 @@ def extract_tables_from_html(html_content: str):
     tables = soup.find_all("table")
     output_table_obj_list = []
     html_str = str(soup)
+    # 获取前10行的html的内容
+    # print("\n".join(html_str.splitlines()[:10]), flush=True)
+    GB_number = extract_GB_from_html(html_str)
     # 获取所有的table
     for table in tables:
         start = html_str.find(str(table))
         end = start + len(str(table))
         table_position = (start, end)
         output_table_obj_list.append(
-            {"html": str(table), "table_position": table_position}
+            {
+                "html": str(table),
+                "table_position": table_position,
+                "GB_number": GB_number,
+            }
         )
 
     while True:
@@ -187,9 +199,9 @@ def extract_tables_from_html(html_content: str):
             next_table_start = output_table_obj_list[i + 1]["table_position"][0]
             between_text = html_str[current_table_end:next_table_start]
 
-            # 判断下一个表的表头是否和当前表的表头相同，或者between_text中是否包含“续表”
             # 判断两个表之间是否包含续表，包含的的话则合并
-            if re.search(r"续表", between_text):
+            # 去除掉空格的影响
+            if re.search(r"续表", between_text.replace(" ", "")):
                 merged_start = output_table_obj_list[i]["table_position"][0]
                 merged_end = output_table_obj_list[i + 1]["table_position"][1]
                 output_table_obj_list[i]["html"] = merge_table(
@@ -249,6 +261,8 @@ def extract_table_from_docx(docx_path):
         / "reg_llm_parser_outputs_new_version"
         / f"{Path(docx_file_path).stem}.json"
     )
+    if not html_save_file_path.parent.exists():
+        html_save_file_path.parent.mkdir(parents=True, exist_ok=True)
     if json_save_file_path.exists():
         return
     html_content, spilt_points = convert_docx_to_html(
@@ -276,43 +290,207 @@ def extract_all_table(data_dir_path):
         extract_table_from_docx(docx_file)
 
 
-def merge_table_from_json(json_file, html_file):
+def merge_table_from_json(json_file):
     # 合并table
     with open(json_file, "r", encoding="utf-8") as f:
         output_table_obj_list = json.load(f)
-    with open(html_file, "r", encoding="utf-8") as f:
-        html_str = f.read()
+
+    # output_json_file = Path(json_file).parent / f"{Path(json_file).stem}_merged.json"
+    output_json_file = (
+        Path(json_file).parent / "merged_json" / f"{Path(json_file).name}"
+    )
+    if not output_json_file.parent.exists():
+        output_json_file.parent.mkdir(parents=True, exist_ok=True)
+    if output_json_file.exists():
+        output_table_obj_list = json.load(open(output_json_file, "r", encoding="utf-8"))
 
     while True:
-        for i in range(len(output_table_obj_list) - 1):
-            current_table_end = output_table_obj_list[i]["table_position"][1]
-            next_table_start = output_table_obj_list[i + 1]["table_position"][0]
-            between_text = html_str[current_table_end:next_table_start]
-
-            # 判断下一个表的表头是否和当前表的表头相同，或者between_text中是否包含“续表”
-            if re.search(r"续表", between_text) or assert_is_same_table(
-                output_table_obj_list[i]["html"],
-                output_table_obj_list[i + 1]["html"],
-                output_table_obj_list[i]["table_position"],
-                output_table_obj_list[i + 1]["table_position"],
-                html_str,
-            ):
-                merged_start = output_table_obj_list[i]["table_position"][0]
-                merged_end = output_table_obj_list[i + 1]["table_position"][1]
-                output_table_obj_list[i]["html"] = merge_table(
-                    output_table_obj_list[i]["html"],
-                    output_table_obj_list[i + 1]["html"],
+        for i, cur_table_obj in enumerate(output_table_obj_list[1:], start=1):
+            # 当前表格和上一个表格的表编号相同且都不为空，则说明是同一个表
+            if (
+                cur_table_obj["table_index"].strip() != ""
+                and output_table_obj_list[i - 1]["table_index"].strip() != ""
+                and (
+                    cur_table_obj["table_index"].strip()
+                    == output_table_obj_list[i - 1]["table_index"].strip()
+                    or (
+                        "续" in cur_table_obj["pre_content"]
+                        and "续" in output_table_obj_list[i - 1]["post_content"]
+                    )
                 )
-                output_table_obj_list[i]["table_position"] = (merged_start, merged_end)
-                del output_table_obj_list[i + 1]
-                break  # 重新开始检查
+            ):
+                # 如果当前table和上一个table的编号相同,则进行合并
+                prev_table_obj = output_table_obj_list[i - 1]
 
-        if i >= len(output_table_obj_list) - 2:
+                cur_table_position = cur_table_obj["table_position"]
+                prev_table_position = prev_table_obj["table_position"]
+
+                cur_notes = cur_table_obj["notes"].strip()
+                prev_notes = prev_table_obj["notes"].strip()
+
+                if cur_notes != "" and prev_notes != "":
+                    merged_notes = f"{prev_notes}\n{cur_notes}"
+                elif cur_notes == "":
+                    merged_notes = prev_notes
+                else:
+                    merged_notes = cur_notes
+
+                merged_position = (prev_table_position[0], cur_table_position[1])
+                merged_prev_content = prev_table_obj["pre_content"]
+                merged_post_content = cur_table_obj["post_content"]
+                cur_table = cur_table_obj["html"]
+                prev_table = prev_table_obj["html"]
+                merged_table = merge_table(prev_table, cur_table)
+
+                # 更新前一个表格对象
+                output_table_obj_list[i - 1]["html"] = merged_table
+                output_table_obj_list[i - 1]["table_position"] = merged_position
+                output_table_obj_list[i - 1]["notes"] = merged_notes
+                output_table_obj_list[i - 1]["pre_content"] = merged_prev_content
+                output_table_obj_list[i - 1]["post_content"] = merged_post_content
+
+                # 删除当前表格对象
+                del output_table_obj_list[i]
+                with open(json_file, "w", encoding="utf-8") as f:
+                    json.dump(output_table_obj_list, f, ensure_ascii=False, indent=4)
+                break
+
+            # 只有当前table没有编号，并且上一个table有编号才进行合并
+            if (
+                cur_table_obj["table_index"].strip() == ""
+                and output_table_obj_list[i - 1]["table_index"].strip() != ""
+            ):
+                prev_table_obj = output_table_obj_list[i - 1]
+
+                cur_table_position = cur_table_obj["table_position"]
+                prev_table_position = prev_table_obj["table_position"]
+
+                cur_notes = cur_table_obj["notes"].strip()
+                prev_notes = prev_table_obj["notes"].strip()
+
+                if cur_notes != "" and prev_notes != "":
+                    merged_notes = f"{prev_notes}\n{cur_notes}"
+                elif cur_notes == "":
+                    merged_notes = prev_notes
+                else:
+                    merged_notes = cur_notes
+                # 需要合并的表一般不会距离太远
+                if (cur_table_position[0] - prev_table_position[1]) > 200:
+                    continue
+                # 已经判断过了不是同一个table
+                if (
+                    "is_same_table" in cur_table_obj
+                    and cur_table_obj["is_same_table"] is False
+                ):
+                    continue
+
+                cur_table = cur_table_obj["html"]
+                prev_table = prev_table_obj["html"]
+                cur_soup = BeautifulSoup(cur_table, "html.parser")
+                prev_soup = BeautifulSoup(prev_table, "html.parser")
+                cur_tbody = cur_soup.find("tbody")
+                prev_tbody = prev_soup.find("tbody")
+
+                cur_first_row = cur_tbody.find_all("tr", recursive=False)[0]
+                prev_first_row = prev_tbody.find_all("tr", recursive=False)[0]
+
+                cur_first_text = "".join(
+                    cell.get_text(strip=True)
+                    for cell in cur_first_row.find_all(["td", "th"])
+                ).replace(" ", "")
+                prev_first_text = "".join(
+                    cell.get_text(strip=True)
+                    for cell in prev_first_row.find_all(["td", "th"])
+                ).replace(" ", "")
+                # 两个表头的长度不能差太多
+                # if abs(len(cur_first_text) - len(prev_first_text)) > 2:
+                #     continue
+
+                lcs_sequence_length = pylcs.lcs_sequence_length(
+                    cur_first_text, prev_first_text
+                )
+                simarity = lcs_sequence_length / max(
+                    len(cur_first_text), len(prev_first_text)
+                )
+                merged_position = (prev_table_position[0], cur_table_position[1])
+                # 根据表头的内容来判断是否为同一个表，进行合并
+                if simarity > 0.9:
+                    merged_table = merge_table(prev_table, cur_table)
+
+                else:
+                    # 有些可能第二个表没有表头，因此我们不能使用lcs的算法根据表头进行合并，这时需要llm来判断是否合并
+                    is_same_table = assert_is_same_table_by_llm(prev_table, cur_table)
+
+                    if is_same_table:
+                        merged_table = merge_table(prev_table, cur_table)
+                    else:
+                        output_table_obj_list[i]["is_same_table"] = False
+                        continue
+
+                merged_prev_content = prev_table_obj["pre_content"]
+                merged_post_content = cur_table_obj["post_content"]
+                # 更新前一个表格对象
+                output_table_obj_list[i - 1]["html"] = merged_table
+                output_table_obj_list[i - 1]["table_position"] = merged_position
+                output_table_obj_list[i - 1]["notes"] = merged_notes
+                output_table_obj_list[i - 1]["pre_content"] = merged_prev_content
+                output_table_obj_list[i - 1]["post_content"] = merged_post_content
+                # 删除当前表格对象
+                del output_table_obj_list[i]
+                with open(json_file, "w", encoding="utf-8") as f:
+                    json.dump(output_table_obj_list, f, ensure_ascii=False, indent=4)
+                break
+
+        if i >= len(output_table_obj_list) - 1:
             break  # 如果没有合并操作，退出循环
+    with open(output_json_file, "w", encoding="utf-8") as f:
+        json.dump(output_table_obj_list, f, ensure_ascii=False, indent=4)
 
-    # 清除html中的换行符和空格
-    for i, table_obj in enumerate(output_table_obj_list):
-        table_obj["html"] = table_obj["html"].replace("\n", "")
+    # with open(html_file, "r", encoding="utf-8") as f:
+    #     html_str = f.read()
+
+    # while True:
+    #     for i in range(len(output_table_obj_list) - 1):
+    #         current_table_end = output_table_obj_list[i]["table_position"][1]
+    #         next_table_start = output_table_obj_list[i + 1]["table_position"][0]
+    #         between_text = html_str[current_table_end:next_table_start]
+
+    #         # 判断下一个表的表头是否和当前表的表头相同，或者between_text中是否包含“续表”
+    #         if re.search(r"续表", between_text) or assert_is_same_table(
+    #             output_table_obj_list[i]["html"],
+    #             output_table_obj_list[i + 1]["html"],
+    #             output_table_obj_list[i]["table_position"],
+    #             output_table_obj_list[i + 1]["table_position"],
+    #             html_str,
+    #         ):
+    #             merged_start = output_table_obj_list[i]["table_position"][0]
+    #             merged_end = output_table_obj_list[i + 1]["table_position"][1]
+    #             output_table_obj_list[i]["html"] = merge_table(
+    #                 output_table_obj_list[i]["html"],
+    #                 output_table_obj_list[i + 1]["html"],
+    #             )
+    #             output_table_obj_list[i]["table_position"] = (merged_start, merged_end)
+    #             del output_table_obj_list[i + 1]
+    #             break  # 重新开始检查
+
+    #     if i >= len(output_table_obj_list) - 2:
+    #         break  # 如果没有合并操作，退出循环
+
+    # # 清除html中的换行符和空格
+    # for i, table_obj in enumerate(output_table_obj_list):
+    #     table_obj["html"] = table_obj["html"].replace("\n", "")
+
+
+def merge_all_table_in_dir(data_dir_path):
+    data_dir = Path(data_dir_path)
+    json_files = list(data_dir.glob("*.json"))
+    unprocessed_json_files = [
+        file for file in json_files if not str(file).endswith("_merged.json")
+    ]
+
+    for json_file in tqdm(unprocessed_json_files):
+        print(f"Processing file: {json_file}", flush=True)
+        merge_table_from_json(json_file)
 
 
 @retry()
@@ -435,6 +613,7 @@ def opimize_table_for_all():
         opimize_table_for_one_file(table_json_file)
 
 
+@retry()
 def generate_table_name_notes_by_llm(table_html, pre_content, post_content):
     """
     根据第一步提取的表格的内容,表格前面的内容,表格后面的内容,调用llm提取表格的表名和注的信息
@@ -533,7 +712,7 @@ def generate_table_name_notes_by_llm(table_html, pre_content, post_content):
     return generate_obj
 
 
-@retry()
+# @retry()
 def generate_table_in_one_file(table_json_file):
     table_json_path = Path(table_json_file)
     with open(table_json_path, "r", encoding="utf-8") as f:
@@ -556,16 +735,31 @@ def generate_table_in_one_file(table_json_file):
         generate_obj = generate_table_name_notes_by_llm(
             table_html, pre_content, post_content
         )
-        if generate_obj["table_index"].strip() != "" and not generate_obj[
-            "table_index"
-        ].startswith("表"):
-            table_obj["table_index"] = "表" + generate_obj["table_index"]
-        else:
-            table_obj["table_index"] = generate_obj["table_index"]
+        # 附表则不修改
+        if generate_obj["table_index"].strip() != "":
+            if generate_obj["table_index"].startswith("附表"):
+                table_obj["table_index"] = generate_obj["table_index"]
+
+            elif not generate_obj["table_index"].startswith("表"):
+                table_obj["table_index"] = "表" + generate_obj["table_index"]
+            else:
+                table_obj["table_index"] = generate_obj["table_index"]
+        # if generate_obj["table_index"].strip() != "" and not generate_obj[
+        #     "table_index"
+        # ].startswith("表"):
+        #     table_obj["table_index"] = "表" + generate_obj["table_index"]
+        # else:
+        #     table_obj["table_index"] = generate_obj["table_index"]
+
+        # 去除掉表索引中的空格
+        table_obj["table_index"] = table_obj["table_index"].replace(" ", "")
         table_obj["table_name"] = generate_obj["table_name"]
         table_obj["notes"] = generate_obj["notes"]
         with open(table_json_path, "w", encoding="utf-8") as f:
             json.dump(table_list, f, ensure_ascii=False, indent=4)
+
+    with open(table_json_path, "w", encoding="utf-8") as f:
+        json.dump(table_list, f, ensure_ascii=False, indent=4)
 
 
 def generate_table_name_notes_for_all():
@@ -587,9 +781,33 @@ def generate_table_name_notes_for_all():
                 break
         if all_processed:
             print(f"All tables processed in file: {table_json_file}", flush=True)
-    for table_json_file in tqdm(unprocessed_table_files, ascii=True):
+    for table_json_file in tqdm(unprocessed_table_files):
         print(f"Processing file: {table_json_file}", flush=True)
         generate_table_in_one_file(table_json_file)
+
+
+def pipeline(data_dir):
+    data_dir = Path(data_dir)
+    docx_files = list(data_dir.glob("*.docx"))
+    output_dir = "data/规范word_clean/reg_llm_parser_outputs_new_version"
+    docx_files = [
+        file
+        for file in docx_files
+        if "实施指南" not in file.name
+        # and not Path(output_dir, f"{file.stem}_merged.json").exists()
+    ]
+
+    for docx_file in tqdm(docx_files):
+        print(f"Processing file: {docx_file}", flush=True)
+        print("Extracting tables...", flush=True)
+        extract_table_from_docx(docx_file)
+        print("Generating table names and notes...", flush=True)
+        generate_table_in_one_file(Path(output_dir) / f"{docx_file.stem}.json")
+        print("Merging tables...", flush=True)
+        merge_table_from_json(Path(output_dir) / f"{docx_file.stem}.json")
+        # opimize_table_for_one_file(
+        #     Path(output_dir) / f"{docx_file.stem}_merged.json"
+        # )
 
 
 if __name__ == "__main__":
@@ -598,13 +816,23 @@ if __name__ == "__main__":
     # html_content, spilt_points = convert_docx_to_html(
     #     docx_file_path, save_file_path, False
     # )
-    # output_table_obj_list = extract_tables_from_html(html_content)
+    # output_table_obj_list = extract_tables_from_html("data/规范word_非clean/GB 50222-2017 建筑内部装修设计防火规范.docx")
     # print(output_table_obj_list)
     # extract_all_table("data/规范word_非clean")
-    generate_table_name_notes_for_all()
+    # generate_table_name_notes_for_all()
+    # merge_all_table_in_dir("data/规范word_非clean/reg_llm_parser_outputs_new_version")
+
+    # merge_table_from_json(
+    #     "data/规范word_非clean/reg_llm_parser_outputs_new_version/GB50016-2014(2018年版)建筑设计防火规范-正式版附条文说明 (2).json"
+    # )
     # extract_table_from_docx("data/规范word_非clean/GB+50166-2019+火灾自动报警系统施工及验收标准.docx")
     # extract_table_from_docx("data/规范word_非clean/建筑防火通用规范GB55037-2022实施指南.docx")
     # opimize_table_for_one_file("data/规范word_非clean/reg_llm_parser_outputs_new_version/建筑防火通用规范GB55037-2022实施指南_gemini.json")
     # opimize_table_for_all()
     # generate_table_name_notes_for_all()
     # generate_table_in_one_file("data/规范word_非clean/reg_llm_parser_outputs_new_version/建筑防火通用规范GB55037-2022实施指南.json")
+    # extract_table_from_docx("data/规范word_非clean/GB 50222-2017 建筑内部装修设计防火规范.docx")
+    # pipeline("data/规范word_clean")
+    extract_table_from_docx(
+        "data/规范word_clean/clean-GB50067-2014 《汽车库、修车库、停车场设计防火规范》.docx"
+    )

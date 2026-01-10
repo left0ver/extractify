@@ -4,13 +4,12 @@ from typing import Tuple
 
 
 def convert_docx_to_html(
-    docx_path, save_html_path, is_insert_style
+    docx_path, save_html_path, is_insert_style, is_save_html=True
 ) -> Tuple[str, list[int]]:
     html_content = pypandoc.convert_file(docx_path, "html")
     soup = BeautifulSoup(html_content, "html.parser")
     if is_insert_style:
         # 添加固定的style内容到HTML开头
-
         if not soup.head:
             soup.insert(0, soup.new_tag("head"))
 
@@ -53,9 +52,8 @@ def convert_docx_to_html(
     for tag in soup.find_all(True):
         if "style" in tag.attrs:
             del tag.attrs["style"]
-        
 
-    # for tag in soup.find_all("style"):    
+    # for tag in soup.find_all("style"):
     # 3. 输出
     # print(soup.prettify())
     # 将HTML内容分为3个部分，但不在table中切分
@@ -89,16 +87,16 @@ def convert_docx_to_html(
                 # if table_start - 500 <= pos <= table_end + 500:
                 #     in_table = True
                 #     break
-                if table_start<= pos <= table_end:
+                if table_start <= pos <= table_end:
                     in_table = True
                     break
 
             # if not in_table:
             #     best_pos = pos
             #     break
-            if not in_table and html_str[pos:pos+1] == '>':
-              best_pos = pos + 1
-              break
+            if not in_table and html_str[pos : pos + 1] == ">":
+                best_pos = pos + 1
+                break
 
         split_points.append(best_pos)
 
@@ -115,15 +113,14 @@ def convert_docx_to_html(
     #   part_path = save_html_path.replace('.html', f'_part{i+1}.html')
     #   with open(part_path, 'w', encoding='utf-8') as f:
     #     f.write(part)
-
-    with open(save_html_path, "w", encoding="utf-8") as f:
-        f.write(str(soup))
+    if is_save_html:
+        with open(save_html_path, "w", encoding="utf-8") as f:
+            f.write(str(soup))
 
     return str(soup), split_points
 
 
 if __name__ == "__main__":
     convert_docx_to_html(
-        "data/规范word_非clean/GB 50151-2010 泡沫灭火系统设计规范.docx",
-        "data/规范word_非clean/GB 50151-2010 泡沫灭火系统设计规范.html",
+        "111.docx", "GB 51309-2018消防应急照明和疏散指示系统技术标准.html", True
     )

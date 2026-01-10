@@ -5,16 +5,17 @@ import glob
 import requests
 
 import pymupdf
-token = "eyJ0eXBlIjoiSldUIiwiYWxnIjoiSFM1MTIifQ.eyJqdGkiOiI3MjAwODc2MyIsInJvbCI6IlJPTEVfUkVHSVNURVIiLCJpc3MiOiJPcGVuWExhYiIsImlhdCI6MTc2NTc5MjU1MCwiY2xpZW50SWQiOiJsa3pkeDU3bnZ5MjJqa3BxOXgydyIsInBob25lIjoiMTgyMTQ5ODk3NjkiLCJvcGVuSWQiOm51bGwsInV1aWQiOiJiZDY2NWFhNS1lN2I1LTQyYWQtOGViYS0yODhjNjJlMTU1NTAiLCJlbWFpbCI6IiIsImV4cCI6MTc2NzAwMjE1MH0.6uA7mlf2vrIzS2tKuk6nV3eTUswrZgOQrjgLkYpFSJgBJ1ziGwL99Yl3lz3YRvfFA6tdk3ghhOsZdrhqGqXhNw"
-
+import dotenv
+dotenv.load_dotenv()
+token = os.getenv("MINERU_API_KEY")
 url = "https://mineru.net/api/v4/file-urls/batch"
 header = {"Content-Type": "application/json", "Authorization": f"Bearer {token}"}
 # filename = "data/规范pdf_非clean/GB50015-2019建筑给水排水设计标准-458-478.pdf"
-pdf_dir ="data/规范pdf_非clean/"
-parser_dir = "data/规范pdf_非clean/minerU_parser_outputs1"
-
+pdf_dir ="data/规范pdf_clean"
+parser_dir = "data/规范pdf_clean/minerU_parser_outputs"
 pdf_files = glob.glob(os.path.join(pdf_dir, "*.pdf"))
 unprocessed_pdf_files = [pdf_file for pdf_file in pdf_files if not os.path.exists(os.path.join(parser_dir, f"{os.path.basename(pdf_file).split('.')[0]}"))]
+
 # filenames = [
 #     "data/规范pdf_非clean/GB 50151-2010 泡沫灭火系统设计规范.pdf",
 #     "data/规范pdf_非clean/GB 50222-2017 建筑内部装修设计防火规范.pdf",
@@ -28,7 +29,8 @@ unprocessed_pdf_files = [pdf_file for pdf_file in pdf_files if not os.path.exist
 for filename in unprocessed_pdf_files:
     doc = pymupdf.open(filename)
     num_pages = doc.page_count
-    print(f"{filename} has {num_pages} pages.")
+    if num_pages >= 600:
+        print(f"{filename} has {num_pages} pages.")
     
 data = {
     # "files": [
@@ -78,7 +80,7 @@ try:
 except Exception as err:
     print(err)
 
-
+# batch_id="a9cd8e2e-5c52-4e14-a943-fe80c778cb48"
 print("*" * 100)
 url = f"https://mineru.net/api/v4/extract-results/batch/{batch_id}"
 header = {"Content-Type": "application/json", "Authorization": f"Bearer {token}"}
@@ -94,7 +96,7 @@ def all_completed(status_list):
 is_completed = [False] * len(pdf_files)
 
 while not all_completed(is_completed):
-    time.sleep(60)  # 等待一段时间，确保文件处理完成
+    time.sleep(20)  # 等待一段时间，确保文件处理完成
     res = requests.get(url, headers=header)
     # print(res.status_code)
     # print(res.json())
@@ -104,7 +106,7 @@ while not all_completed(is_completed):
             is_completed[i] = True
             origin_filename = res["file_name"]
             save_path = os.path.join(
-                "data/规范pdf_非clean/parser_outputs",
+                parser_dir,
                 f"{os.path.basename(origin_filename).split('.')[0]}.zip",
             )
             if os.path.exists(save_path.split(".")[0]):
