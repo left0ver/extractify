@@ -52,7 +52,6 @@ def merge_table(table1: str, table2: str):
             print("提示：检测到第二个表格包含表头,移除掉第二个表格的第一行", flush=True)
             rows_to_move = rows_to_move[1:]
 
-        # 判断文本内容是否与表1第一行完全一致
         if rows_to_move:
             first_row_text = "".join(
                 cell.get_text(strip=True)
@@ -307,6 +306,9 @@ def merge_table_from_json(json_file):
     while True:
         for i, cur_table_obj in enumerate(output_table_obj_list[1:], start=1):
             # 当前表格和上一个表格的表编号相同且都不为空，则说明是同一个表
+
+            # 有些续表的格式为续xxx,因此这里这样处理一下
+            # 当前表格和上一个表格的表编号都不为空，并且他们前一个表格的后面有续字，后一个表格的前面有续字，则说明是同一个表
             if (
                 cur_table_obj["table_index"].strip() != ""
                 and output_table_obj_list[i - 1]["table_index"].strip() != ""
