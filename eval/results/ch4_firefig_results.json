@@ -1,0 +1,193 @@
+{
+  "corpus_summary": {
+    "num_standards": 12,
+    "num_gold_valid_figures": 187,
+    "num_gold_multi_subfigure_groups": 17,
+    "num_gold_noise_clusters": 22,
+    "num_vlm_eval_diagrams": 30,
+    "training_free": true
+  },
+  "table_4_3_layout": {
+    "mineru_raw": {
+      "num_output_blocks": 230,
+      "multi_subfigure_completeness": 5.88,
+      "bbox_miou": 97.05,
+      "noise_filter_rate": 4.55,
+      "valid_figure_recall": 95.72
+    },
+    "caption_filter_only": {
+      "num_output_blocks": 194,
+      "multi_subfigure_completeness": 5.88,
+      "bbox_miou": 94.38,
+      "noise_filter_rate": 100.0,
+      "valid_figure_recall": 93.05
+    },
+    "pair_merge_plus_filter": {
+      "num_output_blocks": 183,
+      "multi_subfigure_completeness": 100.0,
+      "bbox_miou": 97.29,
+      "noise_filter_rate": 100.0,
+      "valid_figure_recall": 97.33
+    },
+    "ours_chained_merge_plus_filter": {
+      "num_output_blocks": 182,
+      "multi_subfigure_completeness": 100.0,
+      "bbox_miou": 97.33,
+      "noise_filter_rate": 100.0,
+      "valid_figure_recall": 97.33
+    }
+  },
+  "table_4_4_vlm_context": {
+    "qwen_vl_ocr_isolated": {
+      "meta_f1": 79.99,
+      "sem_sim": 75.8,
+      "term_acc": 4.26,
+      "spatial_faith": 4.45,
+      "clause_bind": 4.17,
+      "anti_halluc": 4.27,
+      "avg_score_5": 4.29
+    },
+    "gemini_flash_isolated": {
+      "meta_f1": 86.84,
+      "sem_sim": 77.72,
+      "term_acc": 4.52,
+      "spatial_faith": 4.38,
+      "clause_bind": 4.22,
+      "anti_halluc": 4.47,
+      "avg_score_5": 4.4
+    },
+    "gemini_flash_fixed5": {
+      "meta_f1": 90.04,
+      "sem_sim": 84.97,
+      "term_acc": 4.73,
+      "spatial_faith": 4.51,
+      "clause_bind": 4.57,
+      "anti_halluc": 4.71,
+      "avg_score_5": 4.63
+    },
+    "qwen3_vl_plus_hier": {
+      "meta_f1": 90.58,
+      "sem_sim": 86.17,
+      "term_acc": 4.8,
+      "spatial_faith": 4.59,
+      "clause_bind": 4.73,
+      "anti_halluc": 4.77,
+      "avg_score_5": 4.72
+    },
+    "glm46v_hier": {
+      "meta_f1": 90.31,
+      "sem_sim": 85.47,
+      "term_acc": 4.79,
+      "spatial_faith": 4.62,
+      "clause_bind": 4.7,
+      "anti_halluc": 4.88,
+      "avg_score_5": 4.75
+    },
+    "gemini_flash_hier": {
+      "meta_f1": 88.83,
+      "sem_sim": 85.54,
+      "term_acc": 4.77,
+      "spatial_faith": 4.56,
+      "clause_bind": 4.62,
+      "anti_halluc": 4.83,
+      "avg_score_5": 4.7
+    },
+    "gemini_pro_hier": {
+      "meta_f1": 90.4,
+      "sem_sim": 84.42,
+      "term_acc": 4.79,
+      "spatial_faith": 4.63,
+      "clause_bind": 4.66,
+      "anti_halluc": 4.86,
+      "avg_score_5": 4.74
+    }
+  },
+  "table_4_5_ablation": {
+    "full_gemini_flash_hier": {
+      "meta_f1": 88.83,
+      "sem_sim": 85.54,
+      "term_acc": 4.77,
+      "spatial_faith": 4.56,
+      "clause_bind": 4.62,
+      "anti_halluc": 4.83,
+      "avg_score_5": 4.7
+    },
+    "wo_subfigure_merge": {
+      "meta_f1": 86.47,
+      "sem_sim": 85.27,
+      "term_acc": 4.75,
+      "spatial_faith": 4.54,
+      "clause_bind": 4.63,
+      "anti_halluc": 4.82,
+      "avg_score_5": 4.68
+    },
+    "wo_toc_list_suppression": {
+      "meta_f1": 90.52,
+      "sem_sim": 83.9,
+      "term_acc": 4.77,
+      "spatial_faith": 4.56,
+      "clause_bind": 4.61,
+      "anti_halluc": 4.71,
+      "avg_score_5": 4.66
+    },
+    "wo_crosspage_backtrack": {
+      "meta_f1": 90.36,
+      "sem_sim": 84.28,
+      "term_acc": 4.54,
+      "spatial_faith": 4.38,
+      "clause_bind": 4.28,
+      "anti_halluc": 4.51,
+      "avg_score_5": 4.43
+    }
+  },
+  "fig_4_2_case": {
+    "std": "GB 50015-2019 建筑给水排水设计标准",
+    "page_idx": 511,
+    "gold_fig_num": "图5",
+    "gold_fig_name": "减压阀设置",
+    "is_multi": false,
+    "crop_path": "/Users/leftover/Desktop/extractify/eval/results/ch4_crops/fig_22_full.png",
+    "isolated": {
+      "idx": 22,
+      "fig_label": "图5 减压阀设置",
+      "pred_fnum": "图5",
+      "pred_fname": "减压阀设置",
+      "summary": "本图展示了建筑消防给水系统中减压阀的多种典型设置方案和管网连接原理。",
+      "desc": "图纸展示了消防系统分区供水与减压阀的原理图。图中包含多个系统立管、屋顶消防水箱、消防水泵、气压罐以及关键的减压阀组件，并通过箭头指示了水流方向。图中左侧、中间及右侧分别展示了不同的高层建筑消防给水减压阀设置与分区供水模式，管路中明确标注了“减压阀”的位置，体现了消防给水系统中压力控制与竖向分区的构造设计。",
+      "meta_f1": 100.0,
+      "sem_sim": 64.6585977015931,
+      "term_acc": 2.5,
+      "spatial_faith": 3.0,
+      "clause_bind": 2.0,
+      "anti_halluc": 2.0
+    },
+    "fixed5": {
+      "idx": 22,
+      "fig_label": "图5 减压阀设置",
+      "pred_fnum": "图5",
+      "pred_fname": "减压阀设置",
+      "summary": "展示了热水系统中减压阀设置的三个不同图示（错误示例与两种合理布置方案），用于对比分析减压阀在热水循环系统中的应用要求及对循环效果的影响。",
+      "desc": "图示包含三个系统布置方案：图(a)为高低两区共用一加热供热系统（错误示例），因分区减压阀设在低区热水供水立管上导致低区回水汇合点压力低于高区而无法循环；图(b)为高低区分设水加热器的系统，低区热水供水系统的减压阀设在低区水加热器的冷水供水管上，布置较为合适；图(c)为高低区共用一集中热水供应系统，减压阀均设在分户支管上，不影响立管和干管循环，但要求最低用水点处支管减压阀前的静压小于0.55MPa。图中标注有高位水箱、减压阀、水加热器、循环泵及管道流向符号。",
+      "meta_f1": 100.0,
+      "sem_sim": 83.8839376173313,
+      "term_acc": 4.8,
+      "spatial_faith": 4.7,
+      "clause_bind": 4.9,
+      "anti_halluc": 5.0
+    },
+    "hierarchical": {
+      "idx": 22,
+      "fig_label": "图5 减压阀设置",
+      "pred_fnum": "图5",
+      "pred_fname": "减压阀设置",
+      "summary": "该图展示了建筑集中热水供应系统中减压阀设置的三种不同系统原理图（包括错误示例及两种合理布置方式），用以规范和分析分区热水系统在循环和减压设计中的水力工况及构造要求。",
+      "desc": "图示包含三个部分（(a)、(b)、(c)）：\n1. 图(a)为高低两区共用一加热供热系统的错误图示。分区减压阀设在低区热水供水立管上，导致高低区热水回水汇合点（“A”点）处，低区系统因经过减压而压力低于高区，造成低区管网热水无法正常循环。\n2. 图(b)为高低区分设水加热器的系统。两区水加热器均由高区冷水高位水箱供水，低区热水供水系统的减压阀设在低区水加热器的冷水供水管上，该形式布置较为合理，能保证系统循环。\n3. 图(c)为高低区共用一集中热水供应系统，减压阀均设在各分户支管上，不影响立管和干管的循环。优点是无需额外采取措施即可保证循环正常，但要求低区各户均设减压阀且最低用水点处支管减压阀前的静压应严格控制小于0.55MPa。",
+      "meta_f1": 100.0,
+      "sem_sim": 84.66275271228551,
+      "term_acc": 4.8,
+      "spatial_faith": 4.5,
+      "clause_bind": 4.7,
+      "anti_halluc": 4.9
+    }
+  }
+}

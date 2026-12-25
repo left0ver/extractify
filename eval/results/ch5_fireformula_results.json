@@ -1,0 +1,123 @@
+{
+  "corpus_summary": {
+    "num_formulas": 30,
+    "basic": 10,
+    "complex": 10,
+    "conditional": 10,
+    "tests_per_formula": 10,
+    "heterogeneous_models": [
+      "deepseek-v4-flash",
+      "gemini-2.5-flash",
+      "qwen3-coder-flash"
+    ]
+  },
+  "table_5_2_main": {
+    "sympy_parse_latex": {
+      "exec_rate": 30.0,
+      "pass_at_1": 30.0,
+      "pass_basic": 60.0,
+      "pass_complex": 30.0,
+      "pass_conditional": 0.0,
+      "silent_logic_error_rate": 0.0
+    },
+    "single_llm_zeroshot": {
+      "exec_rate": 96.67,
+      "pass_at_1": 93.33,
+      "pass_basic": 100.0,
+      "pass_complex": 90.0,
+      "pass_conditional": 90.0,
+      "silent_logic_error_rate": 3.33
+    },
+    "single_llm_cot": {
+      "exec_rate": 96.67,
+      "pass_at_1": 93.33,
+      "pass_basic": 100.0,
+      "pass_complex": 90.0,
+      "pass_conditional": 90.0,
+      "silent_logic_error_rate": 3.33
+    },
+    "single_llm_self_refine": {
+      "exec_rate": 100.0,
+      "pass_at_1": 96.67,
+      "pass_basic": 100.0,
+      "pass_complex": 100.0,
+      "pass_conditional": 90.0,
+      "silent_logic_error_rate": 3.33
+    },
+    "ours_formula2code_agent": {
+      "exec_rate": 96.67,
+      "pass_at_1": 96.67,
+      "pass_basic": 100.0,
+      "pass_complex": 90.0,
+      "pass_conditional": 100.0,
+      "silent_logic_error_rate": 0.0
+    }
+  },
+  "table_5_3_ablation": {
+    "ours_full_hetero": {
+      "exec_rate": 96.67,
+      "pass_at_1": 96.67,
+      "pass_basic": 100.0,
+      "pass_complex": 90.0,
+      "pass_conditional": 100.0,
+      "silent_logic_error_rate": 0.0
+    },
+    "wo_clause_context": {
+      "exec_rate": 96.67,
+      "pass_at_1": 90.0,
+      "pass_basic": 100.0,
+      "pass_complex": 100.0,
+      "pass_conditional": 70.0,
+      "silent_logic_error_rate": 6.67
+    },
+    "wo_ast_sig_lock": {
+      "exec_rate": 100.0,
+      "pass_at_1": 100.0,
+      "pass_basic": 100.0,
+      "pass_complex": 100.0,
+      "pass_conditional": 100.0,
+      "silent_logic_error_rate": 0.0,
+      "sig_mismatch_events": 0
+    },
+    "wo_physics_tests": {
+      "exec_rate": 96.67,
+      "pass_at_1": 96.67,
+      "pass_basic": 100.0,
+      "pass_complex": 100.0,
+      "pass_conditional": 90.0,
+      "silent_logic_error_rate": 0.0
+    },
+    "wo_multimodel_xval": {
+      "exec_rate": 76.67,
+      "pass_at_1": 76.67,
+      "pass_basic": 80.0,
+      "pass_complex": 80.0,
+      "pass_conditional": 70.0,
+      "silent_logic_error_rate": 0.0
+    },
+    "homogeneous_3x_flash": {
+      "exec_rate": 100.0,
+      "pass_at_1": 96.67,
+      "pass_basic": 100.0,
+      "pass_complex": 100.0,
+      "pass_conditional": 90.0,
+      "silent_logic_error_rate": 3.33
+    }
+  },
+  "convergence_stats": {
+    "ours_hetero": {
+      "round_0_consensus": 15,
+      "round_1_fixed": 7,
+      "round_2_fixed": 2,
+      "round_3_or_majority": 6,
+      "sig_mismatch_events": 0
+    },
+    "homogeneous_3x_flash": {
+      "round_0_consensus": 24,
+      "round_1_fixed": 2,
+      "round_2_fixed": 2,
+      "round_3_or_majority": 2,
+      "sig_mismatch_events": 0
+    }
+  }
+}

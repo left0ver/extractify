@@ -28,8 +28,11 @@ load_dotenv()
 
 
 def lcs_simariry(str1: str, str2: str) -> float:
+    max_len = max(len(str1), len(str2))
+    if max_len == 0:
+        return 0.0
     lcs_sequence_length = pylcs.lcs_sequence_length(str1, str2)
-    simarity = lcs_sequence_length / max(len(str1), len(str2))
+    simarity = lcs_sequence_length / max_len
     return simarity
 
 
@@ -677,7 +680,7 @@ def generate_table_name_notes_by_llm(table_html, pre_content, post_content):
     prompt_template = """你是一个消防AI助手,我会给你一个html格式的表格,表格前面的部分内容以及表格后面的部分内容.你需要完成的任务和输出格式如下:
 ## 你需要完成的任务
 1. 在表格前面的部分内容中查看是否有表的编号和表名,如果有,则提取出来
-2. 在表格前面的部分内容中查看是否有表格相关的附注的内容,该部分内容以注:开头,如果有,则提取出来
+2. 在表格后面的部分内容中查看是否有表格相关的附注的内容,该部分内容以注:开头,如果有,则提取出来
  
 ## 输出格式
 ```json

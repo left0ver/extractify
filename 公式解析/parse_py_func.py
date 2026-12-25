@@ -72,14 +72,22 @@ def get_func_signature_from_source(func_source: str):
 
 def parser_docstring(func_source: str):
     tree = ast.parse(func_source)
+    docstring = None
     for node in ast.walk(tree):
-        if isinstance(node, ast.FunctionDef):
-            # 提取当前函数节点的 docstring
+        if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)):
             docstring = ast.get_docstring(node)
+            break
+    if not docstring:
+        return {
+            "short_description": "",
+            "long_description": "",
+            "params": [],
+            "returns": {"description": "", "type_name": None},
+        }
     result = {}
     structed_docstring = parse(docstring)
-    result["short_description"] = structed_docstring.short_description
-    result["long_description"] = structed_docstring.long_description
+    result["short_description"] = structed_docstring.short_description or ""
+    result["long_description"] = structed_docstring.long_description or ""
     result["params"] = []
     for param in structed_docstring.params:
         result["params"].append(
@@ -91,10 +99,13 @@ def parser_docstring(func_source: str):
                 "is_optional": param.is_optional,
             }
         )
-    result["returns"] = {
-        "description": structed_docstring.returns.description,
-        "type_name": structed_docstring.returns.type_name,
-    }
+    if structed_docstring.returns is not None:
+        result["returns"] = {
+            "description": structed_docstring.returns.description,
+            "type_name": structed_docstring.returns.type_name,
+        }
+    else:
+        result["returns"] = {"description": "", "type_name": None}
     return result
 
 

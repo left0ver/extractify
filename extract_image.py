@@ -151,7 +151,7 @@ def predict_header_level(text):
         int: 1 (一级标题), 2 (二级标题), 3 (三级标题), 0 (正文/非标题)
     """
     text = text.strip()
-    toc_pattern = re.compile(r"^(.*?)[\(（]\s*(\d+)\s*[\)）]\s*")
+    toc_pattern = re.compile(r"^(.*?)[\(（]\s*(\d+)\s*[\)）]\s*$")
     # --- 1. 三级标题判断 (最为具体，优先判断) ---
     # 模式: 数字.数字.数字 (如 "3.1.1", "3.1.1 条文内容")
     # 逻辑:以此开头，后面跟着空格或直接结束
@@ -182,6 +182,9 @@ def predict_header_level(text):
     if re.match(r"^附录\s*[A-Z]", text):
         title_level = -1
         match_content = re.match(r"^附录\s*[A-Z]", text)
+        if toc_pattern.match(text) is not None:
+            return -3, None
+        return title_level, match_content
 
     # 目录的内容，误识别为了title
     if title_level in [1, 2, 3]:
@@ -202,7 +205,7 @@ def get_max_title_level(content_list_file):
     with open(content_list_file, "r", encoding="utf-8") as f:
         content_list = json.load(f)
     # 用来判断是不是目录的内容,去除掉目录的干扰
-    toc_pattern = re.compile(r"^(.*?)[\(（]\s*(\d+)\s*[\)）]\s*")
+    toc_pattern = re.compile(r"^(.*?)[\(（]\s*(\d+)\s*[\)）]\s*$")
     max_title_level = 1
     for item in content_list:
         block_type = item[
@@ -478,6 +481,8 @@ def get_context_blocks(content_list_file, pdf_info, page_idx, inter_index):
                     text_content += span["content"]
 
             level, match = predict_header_level(text_content)
+            if level == 1 and max_title_level >= 3:
+                level = -100
             if level > 0 and level <= title_level:  # 遇到同级或更高级标题,停止
                 return context_blocks
 
@@ -490,6 +495,8 @@ def get_context_blocks(content_list_file, pdf_info, page_idx, inter_index):
                             text_content += span["content"]
 
                     level, match = predict_header_level(text_content)
+                    if level == 1 and max_title_level >= 3:
+                        level = -100
                     if level > 0 and level <= title_level:  # 遇到同级或更高级标题,停止
                         for i in range(0, t):
                             context_blocks.append(block["blocks"][i])
@@ -509,6 +516,8 @@ def get_context_blocks(content_list_file, pdf_info, page_idx, inter_index):
                             text_content += span["content"]
 
                     level, match = predict_header_level(text_content)
+                    if level == 1 and max_title_level >= 3:
+                        level = -100
                     if level > 0 and level <= title_level:  # 遇到同级或更高级标题,停止
                         return context_blocks
 
@@ -522,6 +531,8 @@ def get_context_blocks(content_list_file, pdf_info, page_idx, inter_index):
                                     text_content += span["content"]
 
                             level, match = predict_header_level(text_content)
+                            if level == 1 and max_title_level >= 3:
+                                level = -100
                             if (
                                 level > 0 and level <= title_level
                             ):  # 遇到同级或更高级标题,停止
@@ -744,43 +755,34 @@ def extract_image_and_context(pdf_file):
                 ):
                     cur_block_have_image_caption = True
                     break
-            cur_image_center = (
-                (cur_image_block["max_bbox"][0] + cur_image_block["max_bbox"][2]) / 2,
-                (cur_image_block["max_bbox"][1] + cur_image_block["max_bbox"][3]) / 2,
-            )
+            final_bbox = list(cur_image_block["max_bbox"])
+            has_any_caption = cur_block_have_image_caption
 
-            if len(image_blocks) > 0:
+            # 支持同行 2 张及以上（如 a/b/c）复合子图连锁合并
+            while len(image_blocks) > 0:
+                cur_center_y = (final_bbox[1] + final_bbox[3]) / 2
                 next_image_block = image_blocks.popleft()
                 next_image_bbox = next_image_block["max_bbox"]
-
-                if (
-                    cur_image_center[1] < next_image_bbox[3]
-                    and cur_image_center[1] > next_image_bbox[1]
-                ):
+                if next_image_bbox[1] < cur_center_y < next_image_bbox[3]:
                     final_bbox = [
-                        min(cur_image_block["max_bbox"][0], next_image_bbox[0]),
-                        min(cur_image_block["max_bbox"][1], next_image_bbox[1]),
-                        max(cur_image_block["max_bbox"][2], next_image_bbox[2]),
-                        max(cur_image_block["max_bbox"][3], next_image_bbox[3]),
+                        min(final_bbox[0], next_image_bbox[0]),
+                        min(final_bbox[1], next_image_bbox[1]),
+                        max(final_bbox[2], next_image_bbox[2]),
+                        max(final_bbox[3], next_image_bbox[3]),
                     ]
-                    # 需要合并，判断下一个block的image_block是否有image_caption
                     for block in next_image_block["blocks"]:
                         if (
                             block["type"] == "image_caption"
                             or block["type"] == "image_footnote"
                         ):
-                            next_block_have_image_caption = True
+                            has_any_caption = True
                             break
-
                 else:
-                    final_bbox = cur_image_block["max_bbox"]
                     image_blocks.appendleft(next_image_block)
-            else:
-                final_bbox = cur_image_block["max_bbox"]
+                    break
 
-            # 如果当前图片块没有image_caption
-            # 如果两张图片需要合并，并且都没有image_caption，则不生成对应的描述信息
-            if not cur_block_have_image_caption and not next_block_have_image_caption:
+            # 如果合并后的图像块整体均无 image_caption/footnote，则过滤掉无用装饰图
+            if not has_any_caption:
                 continue
             page = doc[page_idx]
             output_path = Path(

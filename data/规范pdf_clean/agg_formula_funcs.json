@@ -1,0 +1,1257 @@
+[
+  {
+    "formula_index": "GB51251-3.4.5-1",
+    "GB_number": "GB 51251-2017",
+    "formula_name": "楼梯间机械加压送风量",
+    "tier": "basic",
+    "latex": "\\mathrm {L} _ {j} = \\mathrm {L} _ {1} + \\mathrm {L} _ {2} \\tag {3.4.5-1}",
+    "clause_context": "3.4.5 楼梯间或前室的机械加压送风量应按公式(3.4.5-1)计算。式中：L_j——楼梯间的机械加压送风量(m³/s)；L1——门开启时达到规定风速值所需的送风量(m³/s)；L2——门开启时规定风速值下其他门缝漏风总量(m³/s)。",
+    "params": [
+      "L1",
+      "L2"
+    ],
+    "python_code": "def calc_stair_pressurization_airflow(L1, L2):\n    \"\"\"\n    计算楼梯间机械加压送风量。\n\n    参数:\n        L1: 门开启时达到规定风速值所需的送风量，m³/s\n        L2: 门开启时规定风速值下其他门缝漏风总量，m³/s\n\n    返回:\n        楼梯间机械加压送风量 Lj，m³/s\n    \"\"\"\n    return L1 + L2",
+    "verified_pass_at_1": true,
+    "func_name": "calc_stair_pressurization_airflow",
+    "formula_tag": "GB51251-3.4.5-1",
+    "latex_section": "楼梯间机械加压送风量 | \\mathrm {L} _ {j} = \\mathrm {L} _ {1} + \\mathrm {L} _ {2} \\tag {3.4.5-1}",
+    "final_py_func": "def calc_stair_pressurization_airflow(L1, L2):\n    \"\"\"\n    计算楼梯间机械加压送风量。\n\n    参数:\n        L1: 门开启时达到规定风速值所需的送风量，m³/s\n        L2: 门开启时规定风速值下其他门缝漏风总量，m³/s\n\n    返回:\n        楼梯间机械加压送风量 Lj，m³/s\n    \"\"\"\n    return L1 + L2",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "calc_stair_pressurization_airflow",
+        "params": [
+          {
+            "name": "L1",
+            "type": null
+          },
+          {
+            "name": "L2",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "楼梯间机械加压送风量"
+      }
+    },
+    "final_python_func": "def calc_stair_pressurization_airflow(L1, L2):\n    \"\"\"\n    计算楼梯间机械加压送风量。\n\n    参数:\n        L1: 门开启时达到规定风速值所需的送风量，m³/s\n        L2: 门开启时规定风速值下其他门缝漏风总量，m³/s\n\n    返回:\n        楼梯间机械加压送风量 Lj，m³/s\n    \"\"\"\n    return L1 + L2",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB51251-3.4.6",
+    "GB_number": "GB 51251-2017",
+    "formula_name": "门开启所需加压送风量",
+    "tier": "basic",
+    "latex": "\\mathrm {L} _ {1} = \\mathrm {A v N} _ {1} \\tag {3.4.6}",
+    "clause_context": "3.4.6 门开启时，达到规定风速值所需的送风量应按公式(3.4.6)计算。式中：A——单个门的开启面积(m²)；v——门洞断面风速(m/s)，楼梯间取0.7，前室取0.7~1.0；N1——设计疏散门开启的楼层数量(整数)。",
+    "params": [
+      "A",
+      "v",
+      "N1"
+    ],
+    "python_code": "def calculate_L1(A, v, N1):\n    \"\"\"\n    按《规范》公式(3.4.6)计算门开启时达到规定风速值所需的送风量：\n        L1 = A * v * N1\n    参数：\n        A  : 单个门开启面积，m²\n        v  : 门洞断面风速，m/s\n        N1 : 设计疏散门开启的楼层数量，整数\n    返回：\n        L1 : 送风量，m³/s\n    \"\"\"\n    A_val = float(A)\n    v_val = float(v)\n    N1_float = float(N1)\n    N1_val = int(N1_float)\n\n    if N1_float != float(N1_val):\n        raise ValueError(\"N1 必须为整数（设计疏散门开启的楼层数量）\")\n    if A_val < 0.0 or v_val < 0.0 or N1_val < 0:\n        raise ValueError(\"A、v、N1 均不应为负值\")\n\n    return A_val * v_val * N1_val",
+    "verified_pass_at_1": true,
+    "func_name": "calculate_L1",
+    "formula_tag": "GB51251-3.4.6",
+    "latex_section": "门开启所需加压送风量 | \\mathrm {L} _ {1} = \\mathrm {A v N} _ {1} \\tag {3.4.6}",
+    "final_py_func": "def calculate_L1(A, v, N1):\n    \"\"\"\n    按《规范》公式(3.4.6)计算门开启时达到规定风速值所需的送风量：\n        L1 = A * v * N1\n    参数：\n        A  : 单个门开启面积，m²\n        v  : 门洞断面风速，m/s\n        N1 : 设计疏散门开启的楼层数量，整数\n    返回：\n        L1 : 送风量，m³/s\n    \"\"\"\n    A_val = float(A)\n    v_val = float(v)\n    N1_float = float(N1)\n    N1_val = int(N1_float)\n\n    if N1_float != float(N1_val):\n        raise ValueError(\"N1 必须为整数（设计疏散门开启的楼层数量）\")\n    if A_val < 0.0 or v_val < 0.0 or N1_val < 0:\n        raise ValueError(\"A、v、N1 均不应为负值\")\n\n    return A_val * v_val * N1_val",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "calculate_L1",
+        "params": [
+          {
+            "name": "A",
+            "type": null
+          },
+          {
+            "name": "v",
+            "type": null
+          },
+          {
+            "name": "N1",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "门开启所需加压送风量"
+      }
+    },
+    "final_python_func": "def calculate_L1(A, v, N1):\n    \"\"\"\n    按《规范》公式(3.4.6)计算门开启时达到规定风速值所需的送风量：\n        L1 = A * v * N1\n    参数：\n        A  : 单个门开启面积，m²\n        v  : 门洞断面风速，m/s\n        N1 : 设计疏散门开启的楼层数量，整数\n    返回：\n        L1 : 送风量，m³/s\n    \"\"\"\n    A_val = float(A)\n    v_val = float(v)\n    N1_float = float(N1)\n    N1_val = int(N1_float)\n\n    if N1_float != float(N1_val):\n        raise ValueError(\"N1 必须为整数（设计疏散门开启的楼层数量）\")\n    if A_val < 0.0 or v_val < 0.0 or N1_val < 0:\n        raise ValueError(\"A、v、N1 均不应为负值\")\n\n    return A_val * v_val * N1_val",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB51251-3.4.8",
+    "GB_number": "GB 51251-2017",
+    "formula_name": "未开启常闭送风阀漏风总量",
+    "tier": "basic",
+    "latex": "L _ {3} = 0. 0 8 3 \\times A N _ {3} \\tag {3.4.8}",
+    "clause_context": "3.4.8 未开启的常闭送风阀的漏风总量应按下式计算：L_3 = 0.083 * A * N_3 (3.4.8)。式中：A——单个常闭送风阀的公称面积(m²)；N_3——漏风阀门的数量(楼层数-3，整数)。",
+    "params": [
+      "A",
+      "N3"
+    ],
+    "python_code": "def L3(A, N3):\n    \"\"\"\n    计算未开启常闭送风阀的漏风总量。\n\n    参数:\n        A  : 单个常闭送风阀的公称面积，m^2\n        N3 : 漏风阀门数量，应为非负整数（楼层数 - 3）\n\n    返回:\n        L3 : 未开启常闭送风阀的漏风总量，m^3/s\n    \"\"\"\n    if A < 0:\n        raise ValueError(\"A 必须为非负数\")\n    if N3 < 0:\n        raise ValueError(\"N3 必须为非负数\")\n\n    return 0.083 * A * N3",
+    "verified_pass_at_1": true,
+    "func_name": "L3",
+    "formula_tag": "GB51251-3.4.8",
+    "latex_section": "未开启常闭送风阀漏风总量 | L _ {3} = 0. 0 8 3 \\times A N _ {3} \\tag {3.4.8}",
+    "final_py_func": "def L3(A, N3):\n    \"\"\"\n    计算未开启常闭送风阀的漏风总量。\n\n    参数:\n        A  : 单个常闭送风阀的公称面积，m^2\n        N3 : 漏风阀门数量，应为非负整数（楼层数 - 3）\n\n    返回:\n        L3 : 未开启常闭送风阀的漏风总量，m^3/s\n    \"\"\"\n    if A < 0:\n        raise ValueError(\"A 必须为非负数\")\n    if N3 < 0:\n        raise ValueError(\"N3 必须为非负数\")\n\n    return 0.083 * A * N3",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "L3",
+        "params": [
+          {
+            "name": "A",
+            "type": null
+          },
+          {
+            "name": "N3",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "未开启常闭送风阀漏风总量"
+      }
+    },
+    "final_python_func": "def L3(A, N3):\n    \"\"\"\n    计算未开启常闭送风阀的漏风总量。\n\n    参数:\n        A  : 单个常闭送风阀的公称面积，m^2\n        N3 : 漏风阀门数量，应为非负整数（楼层数 - 3）\n\n    返回:\n        L3 : 未开启常闭送风阀的漏风总量，m^3/s\n    \"\"\"\n    if A < 0:\n        raise ValueError(\"A 必须为非负数\")\n    if N3 < 0:\n        raise ValueError(\"N3 必须为非负数\")\n\n    return 0.083 * A * N3",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB51251-4.6.10",
+    "GB_number": "GB 51251-2017",
+    "formula_name": "火灾热释放速率t平方模型",
+    "tier": "basic",
+    "latex": "Q = \\alpha \\cdot t ^ {2} \\tag {4.6.10}",
+    "clause_context": "4.6.10 非稳态火灾热释放速率应按下式计算：Q = alpha * t^2 (4.6.10)。式中：Q——火灾热释放速率(kW)；alpha——火灾增长系数(kW/s²)，取值0.0029~0.1876；t——火灾发展时间(s)。",
+    "params": [
+      "alpha",
+      "t"
+    ],
+    "python_code": "def calc_fire_heat_release_rate(alpha, t):\n    \"\"\"\n    按规范 4.6.10 计算非稳态火灾热释放速率：\n        Q = alpha * t^2\n\n    参数：\n        alpha: 火灾增长系数，单位 kW/s^2，工程取值范围 0.0029~0.1876\n        t: 火灾发展时间，单位 s，应满足 t >= 0\n\n    返回：\n        Q: 火灾热释放速率，单位 kW\n    \"\"\"\n    if alpha < 0:\n        raise ValueError(\"alpha 必须为非负数，单位 kW/s^2\")\n    if t < 0:\n        raise ValueError(\"t 必须为非负数，单位 s\")\n\n    return alpha * t * t",
+    "verified_pass_at_1": true,
+    "func_name": "calc_fire_heat_release_rate",
+    "formula_tag": "GB51251-4.6.10",
+    "latex_section": "火灾热释放速率t平方模型 | Q = \\alpha \\cdot t ^ {2} \\tag {4.6.10}",
+    "final_py_func": "def calc_fire_heat_release_rate(alpha, t):\n    \"\"\"\n    按规范 4.6.10 计算非稳态火灾热释放速率：\n        Q = alpha * t^2\n\n    参数：\n        alpha: 火灾增长系数，单位 kW/s^2，工程取值范围 0.0029~0.1876\n        t: 火灾发展时间，单位 s，应满足 t >= 0\n\n    返回：\n        Q: 火灾热释放速率，单位 kW\n    \"\"\"\n    if alpha < 0:\n        raise ValueError(\"alpha 必须为非负数，单位 kW/s^2\")\n    if t < 0:\n        raise ValueError(\"t 必须为非负数，单位 s\")\n\n    return alpha * t * t",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "calc_fire_heat_release_rate",
+        "params": [
+          {
+            "name": "alpha",
+            "type": null
+          },
+          {
+            "name": "t",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "火灾热释放速率t平方模型"
+      }
+    },
+    "final_python_func": "def calc_fire_heat_release_rate(alpha, t):\n    \"\"\"\n    按规范 4.6.10 计算非稳态火灾热释放速率：\n        Q = alpha * t^2\n\n    参数：\n        alpha: 火灾增长系数，单位 kW/s^2，工程取值范围 0.0029~0.1876\n        t: 火灾发展时间，单位 s，应满足 t >= 0\n\n    返回：\n        Q: 火灾热释放速率，单位 kW\n    \"\"\"\n    if alpha < 0:\n        raise ValueError(\"alpha 必须为非负数，单位 kW/s^2\")\n    if t < 0:\n        raise ValueError(\"t 必须为非负数，单位 s\")\n\n    return alpha * t * t",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB50084-9.1.1",
+    "GB_number": "GB 50084-2017",
+    "formula_name": "洒水喷头出流量",
+    "tier": "basic",
+    "latex": "\\mathrm {q} = \\mathrm {K} \\sqrt {1 0 \\mathrm {P}} \\tag {9.1.1}",
+    "clause_context": "9.1.1 喷头的流量应按下式计算：q = K * sqrt(10 * P) (9.1.1)。式中：q——喷头流量(L/min)；P——喷头处的工作压力(MPa)；K——喷头流量系数(如80、115、161)。",
+    "params": [
+      "K",
+      "P"
+    ],
+    "python_code": "import math\n\n\ndef sprinkler_flow(K: float, P: float) -> float:\n    \"\"\"\n    按《自动喷水灭火系统设计规范》式(9.1.1)计算喷头流量。\n\n    参数:\n        K: 喷头流量系数，通常为正数，如 80、115、161。\n        P: 喷头处工作压力，单位 MPa，应不小于 0。\n\n    返回:\n        喷头流量 q，单位 L/min。\n    \"\"\"\n    if P < 0:\n        raise ValueError(\"P must be non-negative (MPa).\")\n    if K < 0:\n        raise ValueError(\"K must be non-negative.\")\n\n    return K * math.sqrt(10.0 * P)",
+    "verified_pass_at_1": true,
+    "func_name": "sprinkler_flow",
+    "formula_tag": "GB50084-9.1.1",
+    "latex_section": "洒水喷头出流量 | \\mathrm {q} = \\mathrm {K} \\sqrt {1 0 \\mathrm {P}} \\tag {9.1.1}",
+    "final_py_func": "import math\n\n\ndef sprinkler_flow(K: float, P: float) -> float:\n    \"\"\"\n    按《自动喷水灭火系统设计规范》式(9.1.1)计算喷头流量。\n\n    参数:\n        K: 喷头流量系数，通常为正数，如 80、115、161。\n        P: 喷头处工作压力，单位 MPa，应不小于 0。\n\n    返回:\n        喷头流量 q，单位 L/min。\n    \"\"\"\n    if P < 0:\n        raise ValueError(\"P must be non-negative (MPa).\")\n    if K < 0:\n        raise ValueError(\"K must be non-negative.\")\n\n    return K * math.sqrt(10.0 * P)",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "sprinkler_flow",
+        "params": [
+          {
+            "name": "K",
+            "type": "float"
+          },
+          {
+            "name": "P",
+            "type": "float"
+          }
+        ],
+        "return_type": "float"
+      },
+      "docstring": {
+        "short_description": "洒水喷头出流量"
+      }
+    },
+    "final_python_func": "import math\n\n\ndef sprinkler_flow(K: float, P: float) -> float:\n    \"\"\"\n    按《自动喷水灭火系统设计规范》式(9.1.1)计算喷头流量。\n\n    参数:\n        K: 喷头流量系数，通常为正数，如 80、115、161。\n        P: 喷头处工作压力，单位 MPa，应不小于 0。\n\n    返回:\n        喷头流量 q，单位 L/min。\n    \"\"\"\n    if P < 0:\n        raise ValueError(\"P must be non-negative (MPa).\")\n    if K < 0:\n        raise ValueError(\"K must be non-negative.\")\n\n    return K * math.sqrt(10.0 * P)",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB50974-3.4.9",
+    "GB_number": "GB 50974-2014",
+    "formula_name": "着火油船冷却范围面积",
+    "tier": "basic",
+    "latex": "F = 3 L _ {\\max } B _ {\\max } - f _ {\\max } \\tag {3.4.9}",
+    "clause_context": "3.4.9 着火油船冷却范围应按下式计算：F = 3 * L_max * B_max - f_max (3.4.9)。式中：F——冷却范围面积(m²)；L_max——油船最大船长(m)；B_max——油船最大船宽(m)；f_max——油船甲板最大投影面积(m²)。",
+    "params": [
+      "L_max",
+      "B_max",
+      "f_max"
+    ],
+    "python_code": "def calculate_cooling_area(L_max, B_max, f_max):\n    \"\"\"\n    按《规范》式(3.4.9)计算着火油船冷却范围面积。\n\n    参数:\n        L_max: 油船最大船长 (m)\n        B_max: 油船最大船宽 (m)\n        f_max: 油船甲板最大投影面积 (m²)\n\n    返回:\n        冷却范围面积 F (m²)\n    \"\"\"\n    return 3.0 * L_max * B_max - f_max",
+    "verified_pass_at_1": true,
+    "func_name": "calculate_cooling_area",
+    "formula_tag": "GB50974-3.4.9",
+    "latex_section": "着火油船冷却范围面积 | F = 3 L _ {\\max } B _ {\\max } - f _ {\\max } \\tag {3.4.9}",
+    "final_py_func": "def calculate_cooling_area(L_max, B_max, f_max):\n    \"\"\"\n    按《规范》式(3.4.9)计算着火油船冷却范围面积。\n\n    参数:\n        L_max: 油船最大船长 (m)\n        B_max: 油船最大船宽 (m)\n        f_max: 油船甲板最大投影面积 (m²)\n\n    返回:\n        冷却范围面积 F (m²)\n    \"\"\"\n    return 3.0 * L_max * B_max - f_max",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "calculate_cooling_area",
+        "params": [
+          {
+            "name": "L_max",
+            "type": null
+          },
+          {
+            "name": "B_max",
+            "type": null
+          },
+          {
+            "name": "f_max",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "着火油船冷却范围面积"
+      }
+    },
+    "final_python_func": "def calculate_cooling_area(L_max, B_max, f_max):\n    \"\"\"\n    按《规范》式(3.4.9)计算着火油船冷却范围面积。\n\n    参数:\n        L_max: 油船最大船长 (m)\n        B_max: 油船最大船宽 (m)\n        f_max: 油船甲板最大投影面积 (m²)\n\n    返回:\n        冷却范围面积 F (m²)\n    \"\"\"\n    return 3.0 * L_max * B_max - f_max",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB50974-4.3.5",
+    "GB_number": "GB 50974-2014",
+    "formula_name": "天然水源取水口进水流量",
+    "tier": "basic",
+    "latex": "q _ {f} = 3 6 0 0 A u \\tag {4.3.5}",
+    "clause_context": "4.3.5 消防水池或天然水源进水管流量应按下式计算：q_f = 3600 * A * u (4.3.5)。式中：q_f——进水流量(m³/h)；A——管道过水断面积(m²)；u——流速(m/s)。",
+    "params": [
+      "A",
+      "u"
+    ],
+    "python_code": "import math\n\n\ndef calc_inflow_rate(A, u):\n    \"\"\"\n    计算消防水池或天然水源进水管流量。\n\n    公式：q_f = 3600 * A * u\n\n    参数：\n        A: 管道过水断面积，单位 m²\n        u: 流速，单位 m/s\n\n    返回：\n        进水流量 q_f，单位 m³/h\n    \"\"\"\n    A = float(A)\n    u = float(u)\n\n    if not math.isfinite(A) or not math.isfinite(u):\n        raise ValueError(\"管道过水断面积 A 和流速 u 必须为有限数值\")\n\n    if A < 0 or u < 0:\n        raise ValueError(\"管道过水断面积 A 和流速 u 不能为负值\")\n\n    if A == 0.0 or u == 0.0:\n        return 0.0\n\n    return 3600.0 * A * u",
+    "verified_pass_at_1": true,
+    "func_name": "calc_inflow_rate",
+    "formula_tag": "GB50974-4.3.5",
+    "latex_section": "天然水源取水口进水流量 | q _ {f} = 3 6 0 0 A u \\tag {4.3.5}",
+    "final_py_func": "import math\n\n\ndef calc_inflow_rate(A, u):\n    \"\"\"\n    计算消防水池或天然水源进水管流量。\n\n    公式：q_f = 3600 * A * u\n\n    参数：\n        A: 管道过水断面积，单位 m²\n        u: 流速，单位 m/s\n\n    返回：\n        进水流量 q_f，单位 m³/h\n    \"\"\"\n    A = float(A)\n    u = float(u)\n\n    if not math.isfinite(A) or not math.isfinite(u):\n        raise ValueError(\"管道过水断面积 A 和流速 u 必须为有限数值\")\n\n    if A < 0 or u < 0:\n        raise ValueError(\"管道过水断面积 A 和流速 u 不能为负值\")\n\n    if A == 0.0 or u == 0.0:\n        return 0.0\n\n    return 3600.0 * A * u",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "calc_inflow_rate",
+        "params": [
+          {
+            "name": "A",
+            "type": null
+          },
+          {
+            "name": "u",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "天然水源取水口进水流量"
+      }
+    },
+    "final_python_func": "import math\n\n\ndef calc_inflow_rate(A, u):\n    \"\"\"\n    计算消防水池或天然水源进水管流量。\n\n    公式：q_f = 3600 * A * u\n\n    参数：\n        A: 管道过水断面积，单位 m²\n        u: 流速，单位 m/s\n\n    返回：\n        进水流量 q_f，单位 m³/h\n    \"\"\"\n    A = float(A)\n    u = float(u)\n\n    if not math.isfinite(A) or not math.isfinite(u):\n        raise ValueError(\"管道过水断面积 A 和流速 u 必须为有限数值\")\n\n    if A < 0 or u < 0:\n        raise ValueError(\"管道过水断面积 A 和流速 u 不能为负值\")\n\n    if A == 0.0 or u == 0.0:\n        return 0.0\n\n    return 3600.0 * A * u",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB50370-3.3.14-2",
+    "GB_number": "GB 50370-2005",
+    "formula_name": "七氟丙烷过热蒸气比容",
+    "tier": "basic",
+    "latex": "\\mathrm {S} = 0. 1 2 6 9 + 0. 0 0 0 5 1 3 \\cdot \\mathrm {T} \\tag {3.3.14-2}",
+    "clause_context": "3.3.14 七氟丙烷灭火剂过热蒸气在101kPa大气压和防护区最低环境温度下的比容应按下式计算：S = 0.1269 + 0.000513 * T (3.3.14-2)。式中：S——比容(m³/kg)；T——防护区最低环境温度(℃)。",
+    "params": [
+      "T"
+    ],
+    "python_code": "def calc_specific_volume(T):\n    \"\"\"\n    七氟丙烷灭火剂过热蒸气在 101kPa 大气压和防护区最低环境温度下的比容。\n\n    公式 (3.3.14-2): S = 0.1269 + 0.000513 * T\n\n    参数:\n        T : 防护区最低环境温度，单位 ℃（数值或可转换为数值的对象）\n\n    返回:\n        S : 比容，单位 m³/kg\n    \"\"\"\n    # 数值类型转换与合法性检查（不使用 isinstance，仅依赖内置函数）\n    try:\n        t = float(T)\n    except (TypeError, ValueError):\n        raise ValueError(\n            \"T 必须为数值，表示防护区最低环境温度（℃，例如 -10、0、20）\"\n        )\n\n    # 公式计算（T 以 ℃ 直接代入，系数已匹配 ℃ 单位）\n    S = 0.1269 + 0.000513 * t\n\n    # 物理有效性检查：比容必须为正\n    if S <= 0.0:\n        raise ValueError(\n            \"输入温度过低（T <= -247.4 ℃），导致比容 S 非正，无物理意义\"\n        )\n\n    return S",
+    "verified_pass_at_1": true,
+    "func_name": "calc_specific_volume",
+    "formula_tag": "GB50370-3.3.14-2",
+    "latex_section": "七氟丙烷过热蒸气比容 | \\mathrm {S} = 0. 1 2 6 9 + 0. 0 0 0 5 1 3 \\cdot \\mathrm {T} \\tag {3.3.14-2}",
+    "final_py_func": "def calc_specific_volume(T):\n    \"\"\"\n    七氟丙烷灭火剂过热蒸气在 101kPa 大气压和防护区最低环境温度下的比容。\n\n    公式 (3.3.14-2): S = 0.1269 + 0.000513 * T\n\n    参数:\n        T : 防护区最低环境温度，单位 ℃（数值或可转换为数值的对象）\n\n    返回:\n        S : 比容，单位 m³/kg\n    \"\"\"\n    # 数值类型转换与合法性检查（不使用 isinstance，仅依赖内置函数）\n    try:\n        t = float(T)\n    except (TypeError, ValueError):\n        raise ValueError(\n            \"T 必须为数值，表示防护区最低环境温度（℃，例如 -10、0、20）\"\n        )\n\n    # 公式计算（T 以 ℃ 直接代入，系数已匹配 ℃ 单位）\n    S = 0.1269 + 0.000513 * t\n\n    # 物理有效性检查：比容必须为正\n    if S <= 0.0:\n        raise ValueError(\n            \"输入温度过低（T <= -247.4 ℃），导致比容 S 非正，无物理意义\"\n        )\n\n    return S",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "calc_specific_volume",
+        "params": [
+          {
+            "name": "T",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "七氟丙烷过热蒸气比容"
+      }
+    },
+    "final_python_func": "def calc_specific_volume(T):\n    \"\"\"\n    七氟丙烷灭火剂过热蒸气在 101kPa 大气压和防护区最低环境温度下的比容。\n\n    公式 (3.3.14-2): S = 0.1269 + 0.000513 * T\n\n    参数:\n        T : 防护区最低环境温度，单位 ℃（数值或可转换为数值的对象）\n\n    返回:\n        S : 比容，单位 m³/kg\n    \"\"\"\n    # 数值类型转换与合法性检查（不使用 isinstance，仅依赖内置函数）\n    try:\n        t = float(T)\n    except (TypeError, ValueError):\n        raise ValueError(\n            \"T 必须为数值，表示防护区最低环境温度（℃，例如 -10、0、20）\"\n        )\n\n    # 公式计算（T 以 ℃ 直接代入，系数已匹配 ℃ 单位）\n    S = 0.1269 + 0.000513 * t\n\n    # 物理有效性检查：比容必须为正\n    if S <= 0.0:\n        raise ValueError(\n            \"输入温度过低（T <= -247.4 ℃），导致比容 S 非正，无物理意义\"\n        )\n\n    return S",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB50370-3.3.15-1",
+    "GB_number": "GB 50370-2005",
+    "formula_name": "七氟丙烷主干管平均设计流量",
+    "tier": "basic",
+    "latex": "Q _ {\\mathrm {w}} = \\frac {W}{t} \\tag {3.3.15-1}",
+    "clause_context": "3.3.15-1 主干管平均设计流量应按下式计算：Q_w = W / t (3.3.15-1)。式中：Q_w——主干管平均设计流量(kg/s)；W——灭火设计用量(kg)；t——灭火剂喷放时间(s)，通常8~10s。",
+    "params": [
+      "W",
+      "t"
+    ],
+    "python_code": "def calc_Qw(W, t):\n    \"\"\"\n    计算主干管平均设计流量 Q_w = W / t。\n\n    参数:\n        W: 灭火设计用量，单位 kg\n        t: 灭火剂喷放时间，单位 s，应大于 0\n\n    返回:\n        主干管平均设计流量，单位 kg/s\n    \"\"\"\n    try:\n        W_value = float(W)\n        t_value = float(t)\n    except (TypeError, ValueError):\n        raise ValueError(\"W 和 t 必须为数值\")\n\n    if t_value <= 0.0:\n        raise ValueError(\"灭火剂喷放时间 t 必须大于 0\")\n\n    if W_value < 0.0:\n        raise ValueError(\"灭火设计用量 W 不能为负值\")\n\n    return W_value / t_value",
+    "verified_pass_at_1": true,
+    "func_name": "calc_Qw",
+    "formula_tag": "GB50370-3.3.15-1",
+    "latex_section": "七氟丙烷主干管平均设计流量 | Q _ {\\mathrm {w}} = \\frac {W}{t} \\tag {3.3.15-1}",
+    "final_py_func": "def calc_Qw(W, t):\n    \"\"\"\n    计算主干管平均设计流量 Q_w = W / t。\n\n    参数:\n        W: 灭火设计用量，单位 kg\n        t: 灭火剂喷放时间，单位 s，应大于 0\n\n    返回:\n        主干管平均设计流量，单位 kg/s\n    \"\"\"\n    try:\n        W_value = float(W)\n        t_value = float(t)\n    except (TypeError, ValueError):\n        raise ValueError(\"W 和 t 必须为数值\")\n\n    if t_value <= 0.0:\n        raise ValueError(\"灭火剂喷放时间 t 必须大于 0\")\n\n    if W_value < 0.0:\n        raise ValueError(\"灭火设计用量 W 不能为负值\")\n\n    return W_value / t_value",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "calc_Qw",
+        "params": [
+          {
+            "name": "W",
+            "type": null
+          },
+          {
+            "name": "t",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "七氟丙烷主干管平均设计流量"
+      }
+    },
+    "final_python_func": "def calc_Qw(W, t):\n    \"\"\"\n    计算主干管平均设计流量 Q_w = W / t。\n\n    参数:\n        W: 灭火设计用量，单位 kg\n        t: 灭火剂喷放时间，单位 s，应大于 0\n\n    返回:\n        主干管平均设计流量，单位 kg/s\n    \"\"\"\n    try:\n        W_value = float(W)\n        t_value = float(t)\n    except (TypeError, ValueError):\n        raise ValueError(\"W 和 t 必须为数值\")\n\n    if t_value <= 0.0:\n        raise ValueError(\"灭火剂喷放时间 t 必须大于 0\")\n\n    if W_value < 0.0:\n        raise ValueError(\"灭火设计用量 W 不能为负值\")\n\n    return W_value / t_value",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB50219-7.1.2",
+    "GB_number": "GB 50219-2014",
+    "formula_name": "水雾喷头数量计算",
+    "tier": "basic",
+    "latex": "N = \\frac {S W}{q} \\tag {7.1.2}",
+    "clause_context": "7.1.2 保护对象的水雾喷头计算数量应按下式计算：N = (S * W) / q (7.1.2)。式中：N——水雾喷头的计算数量(浮点数，不强制取整)；S——保护对象的保护面积(m²)；W——保护对象的设计供给强度(L/(min·m²))；q——单个水雾喷头的流量(L/min)。",
+    "params": [
+      "S",
+      "W",
+      "q"
+    ],
+    "python_code": "def water_mist_nozzle_count(S, W, q):\n    if S < 0 or W < 0:\n        raise ValueError(\"S and W must be non-negative\")\n    if q <= 0:\n        raise ValueError(\"q must be positive\")\n    if S == 0 or W == 0:\n        return 0.0\n    return (S * W) / q",
+    "verified_pass_at_1": true,
+    "func_name": "water_mist_nozzle_count",
+    "formula_tag": "GB50219-7.1.2",
+    "latex_section": "水雾喷头数量计算 | N = \\frac {S W}{q} \\tag {7.1.2}",
+    "final_py_func": "def water_mist_nozzle_count(S, W, q):\n    if S < 0 or W < 0:\n        raise ValueError(\"S and W must be non-negative\")\n    if q <= 0:\n        raise ValueError(\"q must be positive\")\n    if S == 0 or W == 0:\n        return 0.0\n    return (S * W) / q",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "water_mist_nozzle_count",
+        "params": [
+          {
+            "name": "S",
+            "type": null
+          },
+          {
+            "name": "W",
+            "type": null
+          },
+          {
+            "name": "q",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "水雾喷头数量计算"
+      }
+    },
+    "final_python_func": "def water_mist_nozzle_count(S, W, q):\n    if S < 0 or W < 0:\n        raise ValueError(\"S and W must be non-negative\")\n    if q <= 0:\n        raise ValueError(\"q must be positive\")\n    if S == 0 or W == 0:\n        return 0.0\n    return (S * W) / q",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB51251-3.4.7",
+    "GB_number": "GB 51251-2017",
+    "formula_name": "其他门缝漏风总量",
+    "tier": "complex",
+    "latex": "L _ {2} = 0. 8 2 7 \\times A \\times \\Delta P ^ {\\frac {1}{n}} \\times 1. 2 5 \\times N _ {2} \\tag {3.4.7}",
+    "clause_context": "3.4.7 门开启时，规定风速值下的其他门缝漏风总量应按公式(3.4.7)计算。式中：A——每个疏散门的有效漏风面积(m²)；delta_P——计算漏风量的平均压力差(Pa)；n——指数(一般取2)；N2——漏风疏散门的数量(整数)。",
+    "params": [
+      "A",
+      "delta_P",
+      "n",
+      "N2"
+    ],
+    "python_code": "import math\n\n\ndef calculate_L2(A, delta_P, n, N2):\n    \"\"\"\n    按公式(3.4.7)计算门开启时其他门缝漏风总量 L2。\n\n    参数:\n        A: 每个疏散门的有效漏风面积，m²，需 >= 0\n        delta_P: 计算漏风量的平均压力差，Pa，需 >= 0\n        n: 指数，通常取 2，需 > 0\n        N2: 漏风疏散门数量，整数，需 >= 0\n\n    返回:\n        L2: 漏风总量，m³/s\n    \"\"\"\n    if A < 0:\n        raise ValueError(\"A 必须大于或等于 0\")\n    if delta_P < 0:\n        raise ValueError(\"delta_P 必须大于或等于 0\")\n    if n <= 0:\n        raise ValueError(\"n 必须大于 0\")\n    if N2 < 0 or int(N2) != N2:\n        raise ValueError(\"N2 必须是非负整数\")\n\n    if delta_P == 0 or A == 0 or N2 == 0:\n        return 0.0\n\n    return 0.827 * A * math.pow(delta_P, 1.0 / n) * 1.25 * N2",
+    "verified_pass_at_1": true,
+    "func_name": "calculate_L2",
+    "formula_tag": "GB51251-3.4.7",
+    "latex_section": "其他门缝漏风总量 | L _ {2} = 0. 8 2 7 \\times A \\times \\Delta P ^ {\\frac {1}{n}} \\times 1. 2 5 \\times N _ {2} \\tag {3.4.7}",
+    "final_py_func": "import math\n\n\ndef calculate_L2(A, delta_P, n, N2):\n    \"\"\"\n    按公式(3.4.7)计算门开启时其他门缝漏风总量 L2。\n\n    参数:\n        A: 每个疏散门的有效漏风面积，m²，需 >= 0\n        delta_P: 计算漏风量的平均压力差，Pa，需 >= 0\n        n: 指数，通常取 2，需 > 0\n        N2: 漏风疏散门数量，整数，需 >= 0\n\n    返回:\n        L2: 漏风总量，m³/s\n    \"\"\"\n    if A < 0:\n        raise ValueError(\"A 必须大于或等于 0\")\n    if delta_P < 0:\n        raise ValueError(\"delta_P 必须大于或等于 0\")\n    if n <= 0:\n        raise ValueError(\"n 必须大于 0\")\n    if N2 < 0 or int(N2) != N2:\n        raise ValueError(\"N2 必须是非负整数\")\n\n    if delta_P == 0 or A == 0 or N2 == 0:\n        return 0.0\n\n    return 0.827 * A * math.pow(delta_P, 1.0 / n) * 1.25 * N2",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "calculate_L2",
+        "params": [
+          {
+            "name": "A",
+            "type": null
+          },
+          {
+            "name": "delta_P",
+            "type": null
+          },
+          {
+            "name": "n",
+            "type": null
+          },
+          {
+            "name": "N2",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "其他门缝漏风总量"
+      }
+    },
+    "final_python_func": "import math\n\n\ndef calculate_L2(A, delta_P, n, N2):\n    \"\"\"\n    按公式(3.4.7)计算门开启时其他门缝漏风总量 L2。\n\n    参数:\n        A: 每个疏散门的有效漏风面积，m²，需 >= 0\n        delta_P: 计算漏风量的平均压力差，Pa，需 >= 0\n        n: 指数，通常取 2，需 > 0\n        N2: 漏风疏散门数量，整数，需 >= 0\n\n    返回:\n        L2: 漏风总量，m³/s\n    \"\"\"\n    if A < 0:\n        raise ValueError(\"A 必须大于或等于 0\")\n    if delta_P < 0:\n        raise ValueError(\"delta_P 必须大于或等于 0\")\n    if n <= 0:\n        raise ValueError(\"n 必须大于 0\")\n    if N2 < 0 or int(N2) != N2:\n        raise ValueError(\"N2 必须是非负整数\")\n\n    if delta_P == 0 or A == 0 or N2 == 0:\n        return 0.0\n\n    return 0.827 * A * math.pow(delta_P, 1.0 / n) * 1.25 * N2",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB51251-4.6.11-4",
+    "GB_number": "GB 51251-2017",
+    "formula_name": "阳台溢出型烟羽流质量流量",
+    "tier": "complex",
+    "latex": "M _ {\\rho} = 0. 3 6 \\left(Q W ^ {2}\\right) ^ {\\frac {1}{3}} \\left(Z _ {\\mathrm {b}} + 0. 2 5 H _ {1}\\right) \\tag {4.6.11-4}",
+    "clause_context": "4.6.11 阳台溢出型烟羽流质量流量应按下式计算：M_p = 0.36 * (Q * W^2)^(1/3) * (Z_b + 0.25 * H_1) (4.6.11-4)。式中：Q——火灾热释放速率(kW)；W——烟羽流扩散宽度(m)；Z_b——阳台下缘至烟层底部的高度(m)；H_1——燃料面至阳台下缘的高度(m)。",
+    "params": [
+      "Q",
+      "W",
+      "Z_b",
+      "H_1"
+    ],
+    "python_code": "import math\n\n\ndef balcony_spill_plume_mass_flow(Q, W, Z_b, H_1):\n    \"\"\"\n    阳台溢出型烟羽流质量流量计算，公式 (4.6.11-4)。\n\n    参数：\n        Q   : 火灾热释放速率，kW\n        W   : 烟羽流扩散宽度，m\n        Z_b : 阳台下缘至烟层底部的高度，m\n        H_1 : 燃料面至阳台下缘的高度，m\n\n    返回：\n        质量流量，kg/s\n    \"\"\"\n    if Q < 0:\n        raise ValueError(\"Q 不能为负值\")\n    if W < 0:\n        raise ValueError(\"W 不能为负值\")\n\n    base = Q * W * W\n    if base == 0.0:\n        cube_root = 0.0\n    else:\n        cube_root = math.pow(base, 1.0 / 3.0)\n\n    return 0.36 * cube_root * (Z_b + 0.25 * H_1)",
+    "verified_pass_at_1": true,
+    "func_name": "balcony_spill_plume_mass_flow",
+    "formula_tag": "GB51251-4.6.11-4",
+    "latex_section": "阳台溢出型烟羽流质量流量 | M _ {\\rho} = 0. 3 6 \\left(Q W ^ {2}\\right) ^ {\\frac {1}{3}} \\left(Z _ {\\mathrm {b}} + 0. 2 5 H _ {1}\\right) \\tag {4.6.11-4}",
+    "final_py_func": "import math\n\n\ndef balcony_spill_plume_mass_flow(Q, W, Z_b, H_1):\n    \"\"\"\n    阳台溢出型烟羽流质量流量计算，公式 (4.6.11-4)。\n\n    参数：\n        Q   : 火灾热释放速率，kW\n        W   : 烟羽流扩散宽度，m\n        Z_b : 阳台下缘至烟层底部的高度，m\n        H_1 : 燃料面至阳台下缘的高度，m\n\n    返回：\n        质量流量，kg/s\n    \"\"\"\n    if Q < 0:\n        raise ValueError(\"Q 不能为负值\")\n    if W < 0:\n        raise ValueError(\"W 不能为负值\")\n\n    base = Q * W * W\n    if base == 0.0:\n        cube_root = 0.0\n    else:\n        cube_root = math.pow(base, 1.0 / 3.0)\n\n    return 0.36 * cube_root * (Z_b + 0.25 * H_1)",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "balcony_spill_plume_mass_flow",
+        "params": [
+          {
+            "name": "Q",
+            "type": null
+          },
+          {
+            "name": "W",
+            "type": null
+          },
+          {
+            "name": "Z_b",
+            "type": null
+          },
+          {
+            "name": "H_1",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "阳台溢出型烟羽流质量流量"
+      }
+    },
+    "final_python_func": "import math\n\n\ndef balcony_spill_plume_mass_flow(Q, W, Z_b, H_1):\n    \"\"\"\n    阳台溢出型烟羽流质量流量计算，公式 (4.6.11-4)。\n\n    参数：\n        Q   : 火灾热释放速率，kW\n        W   : 烟羽流扩散宽度，m\n        Z_b : 阳台下缘至烟层底部的高度，m\n        H_1 : 燃料面至阳台下缘的高度，m\n\n    返回：\n        质量流量，kg/s\n    \"\"\"\n    if Q < 0:\n        raise ValueError(\"Q 不能为负值\")\n    if W < 0:\n        raise ValueError(\"W 不能为负值\")\n\n    base = Q * W * W\n    if base == 0.0:\n        cube_root = 0.0\n    else:\n        cube_root = math.pow(base, 1.0 / 3.0)\n\n    return 0.36 * cube_root * (Z_b + 0.25 * H_1)",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB50084-9.2.1",
+    "GB_number": "GB 50084-2017",
+    "formula_name": "海曾-威廉管道沿程水头损失",
+    "tier": "complex",
+    "latex": "i = 6. 0 5 \\left(\\frac {q _ {\\mathrm {g}} ^ {1 . 8 5}}{C _ {\\mathrm {h}} ^ {1 . 8 5} d _ {\\mathrm {j}} ^ {4 . 8 7}}\\right) \\times 1 0 ^ {5} \\tag {9.2.1}",
+    "clause_context": "9.2.1 管道沿程水头损失应按海曾-威廉公式计算：i = 6.05 * (q_g^1.85 / (C_h^1.85 * d_j^4.87)) * 10^5 (9.2.1)。式中：i——每米管道的水头损失(MPa/m)；q_g——管道内流量(L/min)；C_h——海曾-威廉系数(100~150)；d_j——管道计算内径(mm)。",
+    "params": [
+      "q_g",
+      "C_h",
+      "d_j"
+    ],
+    "python_code": "def head_loss_per_meter(q_g, C_h, d_j):\n    \"\"\"\n    按海曾-威廉公式计算每米管道水头损失。\n\n    参数：\n        q_g: 管道内流量，L/min\n        C_h: 海曾-威廉系数，无量纲，规范推荐 100~150\n        d_j: 管道计算内径，mm\n\n    返回：\n        i: 每米管道水头损失，MPa/m\n    \"\"\"\n    if q_g < 0:\n        raise ValueError(\"q_g 必须为非负值\")\n    if C_h <= 0:\n        raise ValueError(\"C_h 必须为正值\")\n    if d_j <= 0:\n        raise ValueError(\"d_j 必须为正值\")\n\n    if q_g == 0:\n        return 0.0\n\n    return 6.05 * (q_g ** 1.85 / (C_h ** 1.85 * d_j ** 4.87)) * 1e5",
+    "verified_pass_at_1": true,
+    "func_name": "head_loss_per_meter",
+    "formula_tag": "GB50084-9.2.1",
+    "latex_section": "海曾-威廉管道沿程水头损失 | i = 6. 0 5 \\left(\\frac {q _ {\\mathrm {g}} ^ {1 . 8 5}}{C _ {\\mathrm {h}} ^ {1 . 8 5} d _ {\\mathrm {j}} ^ {4 . 8 7}}\\right) \\times 1 0 ^ {5} \\tag {9.2.1}",
+    "final_py_func": "def head_loss_per_meter(q_g, C_h, d_j):\n    \"\"\"\n    按海曾-威廉公式计算每米管道水头损失。\n\n    参数：\n        q_g: 管道内流量，L/min\n        C_h: 海曾-威廉系数，无量纲，规范推荐 100~150\n        d_j: 管道计算内径，mm\n\n    返回：\n        i: 每米管道水头损失，MPa/m\n    \"\"\"\n    if q_g < 0:\n        raise ValueError(\"q_g 必须为非负值\")\n    if C_h <= 0:\n        raise ValueError(\"C_h 必须为正值\")\n    if d_j <= 0:\n        raise ValueError(\"d_j 必须为正值\")\n\n    if q_g == 0:\n        return 0.0\n\n    return 6.05 * (q_g ** 1.85 / (C_h ** 1.85 * d_j ** 4.87)) * 1e5",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "head_loss_per_meter",
+        "params": [
+          {
+            "name": "q_g",
+            "type": null
+          },
+          {
+            "name": "C_h",
+            "type": null
+          },
+          {
+            "name": "d_j",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "海曾-威廉管道沿程水头损失"
+      }
+    },
+    "final_python_func": "def head_loss_per_meter(q_g, C_h, d_j):\n    \"\"\"\n    按海曾-威廉公式计算每米管道水头损失。\n\n    参数：\n        q_g: 管道内流量，L/min\n        C_h: 海曾-威廉系数，无量纲，规范推荐 100~150\n        d_j: 管道计算内径，mm\n\n    返回：\n        i: 每米管道水头损失，MPa/m\n    \"\"\"\n    if q_g < 0:\n        raise ValueError(\"q_g 必须为非负值\")\n    if C_h <= 0:\n        raise ValueError(\"C_h 必须为正值\")\n    if d_j <= 0:\n        raise ValueError(\"d_j 必须为正值\")\n\n    if q_g == 0:\n        return 0.0\n\n    return 6.05 * (q_g ** 1.85 / (C_h ** 1.85 * d_j ** 4.87)) * 1e5",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB50084-9.3.4",
+    "GB_number": "GB 50084-2017",
+    "formula_name": "节流管水头损失",
+    "tier": "complex",
+    "latex": "H _ {\\mathrm {g}} = \\zeta \\frac {V _ {\\mathrm {g}} ^ {2}}{2 g} + 0. 0 0 1 0 7 \\cdot L \\cdot \\frac {V _ {\\mathrm {g}} ^ {2}}{d _ {\\mathrm {g}} ^ {1 . 3}} \\tag {9.3.4}",
+    "clause_context": "9.3.4 节流管的水头损失应按下式计算：H_g = zeta * V_g^2 / (2 * g) + 0.00107 * L * V_g^2 / (d_g^1.3) (9.3.4)。式中：zeta——局部阻力系数之和(取值0.7)；V_g——节流管内水的平均流速(m/s)；g——重力加速度(取9.81 m/s²)；L——节流管长度(m)；d_g——节流管计算内径(m)。请将 g 作为入参（或默认9.81）。",
+    "params": [
+      "zeta",
+      "V_g",
+      "g",
+      "L",
+      "d_g"
+    ],
+    "python_code": "def throttle_pipe_head_loss(zeta, V_g, g, L, d_g):\n    if g <= 0:\n        raise ValueError(\"g must be positive\")\n    if d_g <= 0:\n        raise ValueError(\"d_g must be positive\")\n\n    v2 = V_g * V_g\n    local_loss = zeta * v2 / (2.0 * g)\n    friction_loss = 0.00107 * L * v2 / (d_g ** 1.3)\n    return local_loss + friction_loss",
+    "verified_pass_at_1": true,
+    "func_name": "throttle_pipe_head_loss",
+    "formula_tag": "GB50084-9.3.4",
+    "latex_section": "节流管水头损失 | H _ {\\mathrm {g}} = \\zeta \\frac {V _ {\\mathrm {g}} ^ {2}}{2 g} + 0. 0 0 1 0 7 \\cdot L \\cdot \\frac {V _ {\\mathrm {g}} ^ {2}}{d _ {\\mathrm {g}} ^ {1 . 3}} \\tag {9.3.4}",
+    "final_py_func": "def throttle_pipe_head_loss(zeta, V_g, g, L, d_g):\n    if g <= 0:\n        raise ValueError(\"g must be positive\")\n    if d_g <= 0:\n        raise ValueError(\"d_g must be positive\")\n\n    v2 = V_g * V_g\n    local_loss = zeta * v2 / (2.0 * g)\n    friction_loss = 0.00107 * L * v2 / (d_g ** 1.3)\n    return local_loss + friction_loss",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "throttle_pipe_head_loss",
+        "params": [
+          {
+            "name": "zeta",
+            "type": null
+          },
+          {
+            "name": "V_g",
+            "type": null
+          },
+          {
+            "name": "g",
+            "type": null
+          },
+          {
+            "name": "L",
+            "type": null
+          },
+          {
+            "name": "d_g",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "节流管水头损失"
+      }
+    },
+    "final_python_func": "def throttle_pipe_head_loss(zeta, V_g, g, L, d_g):\n    if g <= 0:\n        raise ValueError(\"g must be positive\")\n    if d_g <= 0:\n        raise ValueError(\"d_g must be positive\")\n\n    v2 = V_g * V_g\n    local_loss = zeta * v2 / (2.0 * g)\n    friction_loss = 0.00107 * L * v2 / (d_g ** 1.3)\n    return local_loss + friction_loss",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB50084-D.0.1",
+    "GB_number": "GB 50084-2017",
+    "formula_name": "减压孔板局部阻力系数",
+    "tier": "complex",
+    "latex": "\\xi = \\left[ \\frac {1}{0. 6 2 + 0. 3 8 \\left(\\frac {d _ {\\mathrm {k}}}{d _ {\\mathrm {j}}}\\right) ^ {3}} \\cdot \\frac {d _ {\\mathrm {j}} ^ {2}}{d _ {\\mathrm {k}} ^ {2}} - 1 \\right] ^ {2}",
+    "clause_context": "GB 50084-2017 条文说明9.3.3 减压孔板的局部阻力系数应按附图及上式计算。式中：d_k——减压孔板的孔口直径(m)；d_j——管道计算内径(m)，且满足 0 < d_k < d_j。",
+    "params": [
+      "d_k",
+      "d_j"
+    ],
+    "python_code": "def pressure_reducing_orifice_local_resistance(d_k, d_j):\n    \"\"\"\n    计算 GB 50084-2017 条文说明 9.3.3 中减压孔板的局部阻力系数。\n\n    参数:\n        d_k: 减压孔板孔口直径，与 d_j 使用相同长度单位\n        d_j: 管道计算内径，与 d_k 使用相同长度单位\n\n    返回:\n        减压孔板局部阻力系数 xi，无量纲\n\n    有效条件:\n        0 < d_k < d_j\n    \"\"\"\n    if d_k <= 0 or d_j <= 0:\n        raise ValueError(\"d_k 和 d_j 必须大于 0\")\n    if d_k >= d_j:\n        raise ValueError(\"必须满足 0 < d_k < d_j\")\n\n    ratio = d_k / d_j\n    diameter_ratio_squared = (d_j / d_k) ** 2\n\n    xi = (\n        (1.0 / (0.62 + 0.38 * ratio ** 3)) * diameter_ratio_squared - 1.0\n    ) ** 2\n\n    return xi",
+    "verified_pass_at_1": true,
+    "func_name": "pressure_reducing_orifice_local_resistance",
+    "formula_tag": "GB50084-D.0.1",
+    "latex_section": "减压孔板局部阻力系数 | \\xi = \\left[ \\frac {1}{0. 6 2 + 0. 3 8 \\left(\\frac {d _ {\\mathrm {k}}}{d _ {\\mathrm {j}}}\\right) ^ {3}} \\cdot \\frac {d _ {\\mathrm {j}} ^ {2}}{d _ {\\mathrm {k}} ^ {2}} - 1 \\right] ^ {2}",
+    "final_py_func": "def pressure_reducing_orifice_local_resistance(d_k, d_j):\n    \"\"\"\n    计算 GB 50084-2017 条文说明 9.3.3 中减压孔板的局部阻力系数。\n\n    参数:\n        d_k: 减压孔板孔口直径，与 d_j 使用相同长度单位\n        d_j: 管道计算内径，与 d_k 使用相同长度单位\n\n    返回:\n        减压孔板局部阻力系数 xi，无量纲\n\n    有效条件:\n        0 < d_k < d_j\n    \"\"\"\n    if d_k <= 0 or d_j <= 0:\n        raise ValueError(\"d_k 和 d_j 必须大于 0\")\n    if d_k >= d_j:\n        raise ValueError(\"必须满足 0 < d_k < d_j\")\n\n    ratio = d_k / d_j\n    diameter_ratio_squared = (d_j / d_k) ** 2\n\n    xi = (\n        (1.0 / (0.62 + 0.38 * ratio ** 3)) * diameter_ratio_squared - 1.0\n    ) ** 2\n\n    return xi",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "pressure_reducing_orifice_local_resistance",
+        "params": [
+          {
+            "name": "d_k",
+            "type": null
+          },
+          {
+            "name": "d_j",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "减压孔板局部阻力系数"
+      }
+    },
+    "final_python_func": "def pressure_reducing_orifice_local_resistance(d_k, d_j):\n    \"\"\"\n    计算 GB 50084-2017 条文说明 9.3.3 中减压孔板的局部阻力系数。\n\n    参数:\n        d_k: 减压孔板孔口直径，与 d_j 使用相同长度单位\n        d_j: 管道计算内径，与 d_k 使用相同长度单位\n\n    返回:\n        减压孔板局部阻力系数 xi，无量纲\n\n    有效条件:\n        0 < d_k < d_j\n    \"\"\"\n    if d_k <= 0 or d_j <= 0:\n        raise ValueError(\"d_k 和 d_j 必须大于 0\")\n    if d_k >= d_j:\n        raise ValueError(\"必须满足 0 < d_k < d_j\")\n\n    ratio = d_k / d_j\n    diameter_ratio_squared = (d_j / d_k) ** 2\n\n    xi = (\n        (1.0 / (0.62 + 0.38 * ratio ** 3)) * diameter_ratio_squared - 1.0\n    ) ** 2\n\n    return xi",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB50974-5.5.11-2",
+    "GB_number": "GB 50974-2014",
+    "formula_name": "水锤压力波传播速度",
+    "tier": "complex",
+    "latex": "c = \\frac {c _ {0}}{\\sqrt {1 + \\frac {K}{E} \\frac {d _ {i}}{\\delta}}} \\tag {5.5.11-2}",
+    "clause_context": "5.5.11 水锤压力波传播速度应按下式计算：c = c_0 / sqrt(1 + (K / E) * (d_i / delta)) (5.5.11-2)。式中：c_0——水中声波速度(m/s，约1425)；K——水的体积弹性模量(MPa)；E——管壁材料的弹性模量(MPa)；d_i——管道内径(mm)；delta——管壁厚度(mm)。",
+    "params": [
+      "c_0",
+      "K",
+      "E",
+      "d_i",
+      "delta"
+    ],
+    "python_code": "import math\n\n\ndef water_hammer_wave_speed(c_0, K, E, d_i, delta):\n    # 规范 5.5.11-2：c = c_0 / sqrt(1 + (K/E)*(d_i/delta))\n    # 单位：K、E 均为 MPa；d_i、delta 均为 mm -> 比值无量纲；\n    #       c_0、c 均为 m/s，无需额外换算。\n    c0 = float(c_0)\n    k = float(K)\n    e = float(E)\n    di = float(d_i)\n    d = float(delta)\n\n    # 管壁刚度项：(K/E)*(d_i/delta)\n    # E<=0 或 delta<=0 时分母不可用，按管壁刚度不起作用的极限处理（比值取 0）。\n    if e > 0.0 and d > 0.0:\n        ratio = (k / e) * (di / d)\n    else:\n        ratio = 0.0\n\n    # 退化/异常情形：ratio 为负或 NaN（K=0、d_i=0、0*inf 等）时，波速退化为 c_0\n    if not (ratio > 0.0) or math.isnan(ratio):\n        ratio = 0.0\n\n    radicand = 1.0 + ratio\n\n    # 根号内必须为正；否则回退",
+    "verified_pass_at_1": false,
+    "func_name": "water_hammer_wave_speed",
+    "formula_tag": "GB50974-5.5.11-2",
+    "latex_section": "水锤压力波传播速度 | c = \\frac {c _ {0}}{\\sqrt {1 + \\frac {K}{E} \\frac {d _ {i}}{\\delta}}} \\tag {5.5.11-2}",
+    "final_py_func": "import math\n\n\ndef water_hammer_wave_speed(c_0, K, E, d_i, delta):\n    # 规范 5.5.11-2：c = c_0 / sqrt(1 + (K/E)*(d_i/delta))\n    # 单位：K、E 均为 MPa；d_i、delta 均为 mm -> 比值无量纲；\n    #       c_0、c 均为 m/s，无需额外换算。\n    c0 = float(c_0)\n    k = float(K)\n    e = float(E)\n    di = float(d_i)\n    d = float(delta)\n\n    # 管壁刚度项：(K/E)*(d_i/delta)\n    # E<=0 或 delta<=0 时分母不可用，按管壁刚度不起作用的极限处理（比值取 0）。\n    if e > 0.0 and d > 0.0:\n        ratio = (k / e) * (di / d)\n    else:\n        ratio = 0.0\n\n    # 退化/异常情形：ratio 为负或 NaN（K=0、d_i=0、0*inf 等）时，波速退化为 c_0\n    if not (ratio > 0.0) or math.isnan(ratio):\n        ratio = 0.0\n\n    radicand = 1.0 + ratio\n\n    # 根号内必须为正；否则回退",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "water_hammer_wave_speed",
+        "params": [
+          {
+            "name": "c_0",
+            "type": null
+          },
+          {
+            "name": "K",
+            "type": null
+          },
+          {
+            "name": "E",
+            "type": null
+          },
+          {
+            "name": "d_i",
+            "type": null
+          },
+          {
+            "name": "delta",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "水锤压力波传播速度"
+      }
+    },
+    "final_python_func": "import math\n\n\ndef water_hammer_wave_speed(c_0, K, E, d_i, delta):\n    # 规范 5.5.11-2：c = c_0 / sqrt(1 + (K/E)*(d_i/delta))\n    # 单位：K、E 均为 MPa；d_i、delta 均为 mm -> 比值无量纲；\n    #       c_0、c 均为 m/s，无需额外换算。\n    c0 = float(c_0)\n    k = float(K)\n    e = float(E)\n    di = float(d_i)\n    d = float(delta)\n\n    # 管壁刚度项：(K/E)*(d_i/delta)\n    # E<=0 或 delta<=0 时分母不可用，按管壁刚度不起作用的极限处理（比值取 0）。\n    if e > 0.0 and d > 0.0:\n        ratio = (k / e) * (di / d)\n    else:\n        ratio = 0.0\n\n    # 退化/异常情形：ratio 为负或 NaN（K=0、d_i=0、0*inf 等）时，波速退化为 c_0\n    if not (ratio > 0.0) or math.isnan(ratio):\n        ratio = 0.0\n\n    radicand = 1.0 + ratio\n\n    # 根号内必须为正；否则回退",
+    "verification_status": "needs_review"
+  },
+  {
+    "formula_index": "GB50370-3.3.14-1",
+    "GB_number": "GB 50370-2005",
+    "formula_name": "七氟丙烷灭火设计用量",
+    "tier": "complex",
+    "latex": "W = K \\cdot \\frac {V}{S} \\cdot \\frac {C _ {1}}{\\left(1 0 0 - C _ {1}\\right)} \\tag {3.3.14-1}",
+    "clause_context": "3.3.14 七氟丙烷灭火设计用量应按下式计算：W = K * (V / S) * (C_1 / (100 - C_1)) (3.3.14-1)。式中：W——灭火设计用量(kg)；K——海拔高度修正系数(一般取1.0)；V——防护区净容积(m³)；S——过热蒸气比容(m³/kg)；C_1——灭火设计浓度(%)，取值范围 7.0~12.0 (<100)。",
+    "params": [
+      "K",
+      "V",
+      "S",
+      "C_1"
+    ],
+    "python_code": "def calculate_W(K, V, S, C_1):\n    \"\"\"\n    计算七氟丙烷灭火设计用量 W (kg)。\n\n    公式 (3.3.14-1):\n        W = K * (V / S) * (C_1 / (100 - C_1))\n\n    参数:\n        K   : 海拔高度修正系数（无量纲，一般取 1.0）\n        V   : 防护区净容积 (m^3)\n        S   : 七氟丙烷过热蒸气比容 (m^3/kg)，必须 > 0\n        C_1 : 灭火设计浓度（百分数数值，如 8 表示 8%），规范取值 7.0~12.0（闭区间）\n\n    返回:\n        W   : 灭火设计用量 (kg)\n    \"\"\"\n    K = float(K)\n    V = float(V)\n    S = float(S)\n    C_1 = float(C_1)\n\n    # 比容必须为正，否则 V/S 无物理意义（除零或负值）\n    if S <= 0.0:\n        raise ValueError(\"过热蒸气比容 S 必须大于 0 m^3/kg\")\n\n    # 规范取值范围 7.0~12.0，为闭区间，端点均合法\n    if C_1 < 7.0 or C_1 > 12.0:\n        raise ValueError(\"灭火设计浓度 C_1 应在 [7.0, 12.0] 范围内（单位：%）\")\n\n    # 冗余保护：保证分母 100 - C_1 为正（上述检查已保证，但显式声明物理含义）\n    if C_1 >= 100.0:\n        raise ValueError(\"灭火设计浓度 C_1 必须小于 100 %\")\n\n    # 量纲：V/S -> kg ; C_1/(100-C_1) 为无量纲浓度修正系数\n    W = K * (V / S) * (C_1 / (100.0 - C_1))\n    return W",
+    "verified_pass_at_1": true,
+    "func_name": "calculate_W",
+    "formula_tag": "GB50370-3.3.14-1",
+    "latex_section": "七氟丙烷灭火设计用量 | W = K \\cdot \\frac {V}{S} \\cdot \\frac {C _ {1}}{\\left(1 0 0 - C _ {1}\\right)} \\tag {3.3.14-1}",
+    "final_py_func": "def calculate_W(K, V, S, C_1):\n    \"\"\"\n    计算七氟丙烷灭火设计用量 W (kg)。\n\n    公式 (3.3.14-1):\n        W = K * (V / S) * (C_1 / (100 - C_1))\n\n    参数:\n        K   : 海拔高度修正系数（无量纲，一般取 1.0）\n        V   : 防护区净容积 (m^3)\n        S   : 七氟丙烷过热蒸气比容 (m^3/kg)，必须 > 0\n        C_1 : 灭火设计浓度（百分数数值，如 8 表示 8%），规范取值 7.0~12.0（闭区间）\n\n    返回:\n        W   : 灭火设计用量 (kg)\n    \"\"\"\n    K = float(K)\n    V = float(V)\n    S = float(S)\n    C_1 = float(C_1)\n\n    # 比容必须为正，否则 V/S 无物理意义（除零或负值）\n    if S <= 0.0:\n        raise ValueError(\"过热蒸气比容 S 必须大于 0 m^3/kg\")\n\n    # 规范取值范围 7.0~12.0，为闭区间，端点均合法\n    if C_1 < 7.0 or C_1 > 12.0:\n        raise ValueError(\"灭火设计浓度 C_1 应在 [7.0, 12.0] 范围内（单位：%）\")\n\n    # 冗余保护：保证分母 100 - C_1 为正（上述检查已保证，但显式声明物理含义）\n    if C_1 >= 100.0:\n        raise ValueError(\"灭火设计浓度 C_1 必须小于 100 %\")\n\n    # 量纲：V/S -> kg ; C_1/(100-C_1) 为无量纲浓度修正系数\n    W = K * (V / S) * (C_1 / (100.0 - C_1))\n    return W",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "calculate_W",
+        "params": [
+          {
+            "name": "K",
+            "type": null
+          },
+          {
+            "name": "V",
+            "type": null
+          },
+          {
+            "name": "S",
+            "type": null
+          },
+          {
+            "name": "C_1",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "七氟丙烷灭火设计用量"
+      }
+    },
+    "final_python_func": "def calculate_W(K, V, S, C_1):\n    \"\"\"\n    计算七氟丙烷灭火设计用量 W (kg)。\n\n    公式 (3.3.14-1):\n        W = K * (V / S) * (C_1 / (100 - C_1))\n\n    参数:\n        K   : 海拔高度修正系数（无量纲，一般取 1.0）\n        V   : 防护区净容积 (m^3)\n        S   : 七氟丙烷过热蒸气比容 (m^3/kg)，必须 > 0\n        C_1 : 灭火设计浓度（百分数数值，如 8 表示 8%），规范取值 7.0~12.0（闭区间）\n\n    返回:\n        W   : 灭火设计用量 (kg)\n    \"\"\"\n    K = float(K)\n    V = float(V)\n    S = float(S)\n    C_1 = float(C_1)\n\n    # 比容必须为正，否则 V/S 无物理意义（除零或负值）\n    if S <= 0.0:\n        raise ValueError(\"过热蒸气比容 S 必须大于 0 m^3/kg\")\n\n    # 规范取值范围 7.0~12.0，为闭区间，端点均合法\n    if C_1 < 7.0 or C_1 > 12.0:\n        raise ValueError(\"灭火设计浓度 C_1 应在 [7.0, 12.0] 范围内（单位：%）\")\n\n    # 冗余保护：保证分母 100 - C_1 为正（上述检查已保证，但显式声明物理含义）\n    if C_1 >= 100.0:\n        raise ValueError(\"灭火设计浓度 C_1 必须小于 100 %\")\n\n    # 量纲：V/S -> kg ; C_1/(100-C_1) 为无量纲浓度修正系数\n    W = K * (V / S) * (C_1 / (100.0 - C_1))\n    return W",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB50370-3.3.15-3",
+    "GB_number": "GB 50370-2005",
+    "formula_name": "过程中点储存容器内压力",
+    "tier": "complex",
+    "latex": "P _ {\\mathrm {m}} = \\frac {P _ {0} V _ {0}}{V _ {0} + \\frac {W}{2 \\gamma} + V _ {\\mathrm {p}}} \\tag {3.3.15-3}",
+    "clause_context": "3.3.15-3 过程中点时储存容器内压力宜按下式计算：P_m = (P_0 * V_0) / (V_0 + W / (2 * gamma) + V_p) (3.3.15-3)。式中：P_0——增压压力(MPa)；V_0——喷放前气相总容积(m³)；W——设计用量(kg)；gamma——七氟丙烷液体密度(kg/m³，约1407)；V_p——管网内容积(m³)。",
+    "params": [
+      "P_0",
+      "V_0",
+      "W",
+      "gamma",
+      "V_p"
+    ],
+    "python_code": "def calc_midpoint_pressure(P_0, V_0, W, gamma, V_p):\n    \"\"\"\n    计算七氟丙烷灭火系统喷放过程中点时储存容器内压力。\n\n    参数:\n        P_0   : 增压压力，MPa\n        V_0   : 喷放前气相总容积，m^3\n        W     : 设计用量，kg\n        gamma : 七氟丙烷液体密度，kg/m^3（常取约 1407）\n        V_p   : 管网内容积，m^3\n\n    返回:\n        P_m   : 过程中点时储存容器内压力，MPa\n    \"\"\"\n    if V_0 <= 0:\n        raise ValueError(\"V_0 必须大于 0\")\n    if gamma <= 0:\n        raise ValueError(\"gamma 必须大于 0\")\n    if P_0 < 0:\n        raise ValueError(\"P_0 不能小于 0\")\n    if W < 0:\n        raise ValueError(\"W 不能小于 0\")\n    if V_p < 0:\n        raise ValueError(\"V_p 不能小于 0\")\n\n    denominator = V_0 + W / (2.0 * gamma) + V_p\n    if denominator <= 0:\n        raise ValueError(\"公式分母必须大于 0\")\n\n    P_m = (P_0 * V_0) / denominator\n    return P_m",
+    "verified_pass_at_1": true,
+    "func_name": "calc_midpoint_pressure",
+    "formula_tag": "GB50370-3.3.15-3",
+    "latex_section": "过程中点储存容器内压力 | P _ {\\mathrm {m}} = \\frac {P _ {0} V _ {0}}{V _ {0} + \\frac {W}{2 \\gamma} + V _ {\\mathrm {p}}} \\tag {3.3.15-3}",
+    "final_py_func": "def calc_midpoint_pressure(P_0, V_0, W, gamma, V_p):\n    \"\"\"\n    计算七氟丙烷灭火系统喷放过程中点时储存容器内压力。\n\n    参数:\n        P_0   : 增压压力，MPa\n        V_0   : 喷放前气相总容积，m^3\n        W     : 设计用量，kg\n        gamma : 七氟丙烷液体密度，kg/m^3（常取约 1407）\n        V_p   : 管网内容积，m^3\n\n    返回:\n        P_m   : 过程中点时储存容器内压力，MPa\n    \"\"\"\n    if V_0 <= 0:\n        raise ValueError(\"V_0 必须大于 0\")\n    if gamma <= 0:\n        raise ValueError(\"gamma 必须大于 0\")\n    if P_0 < 0:\n        raise ValueError(\"P_0 不能小于 0\")\n    if W < 0:\n        raise ValueError(\"W 不能小于 0\")\n    if V_p < 0:\n        raise ValueError(\"V_p 不能小于 0\")\n\n    denominator = V_0 + W / (2.0 * gamma) + V_p\n    if denominator <= 0:\n        raise ValueError(\"公式分母必须大于 0\")\n\n    P_m = (P_0 * V_0) / denominator\n    return P_m",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "calc_midpoint_pressure",
+        "params": [
+          {
+            "name": "P_0",
+            "type": null
+          },
+          {
+            "name": "V_0",
+            "type": null
+          },
+          {
+            "name": "W",
+            "type": null
+          },
+          {
+            "name": "gamma",
+            "type": null
+          },
+          {
+            "name": "V_p",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "过程中点储存容器内压力"
+      }
+    },
+    "final_python_func": "def calc_midpoint_pressure(P_0, V_0, W, gamma, V_p):\n    \"\"\"\n    计算七氟丙烷灭火系统喷放过程中点时储存容器内压力。\n\n    参数:\n        P_0   : 增压压力，MPa\n        V_0   : 喷放前气相总容积，m^3\n        W     : 设计用量，kg\n        gamma : 七氟丙烷液体密度，kg/m^3（常取约 1407）\n        V_p   : 管网内容积，m^3\n\n    返回:\n        P_m   : 过程中点时储存容器内压力，MPa\n    \"\"\"\n    if V_0 <= 0:\n        raise ValueError(\"V_0 必须大于 0\")\n    if gamma <= 0:\n        raise ValueError(\"gamma 必须大于 0\")\n    if P_0 < 0:\n        raise ValueError(\"P_0 不能小于 0\")\n    if W < 0:\n        raise ValueError(\"W 不能小于 0\")\n    if V_p < 0:\n        raise ValueError(\"V_p 不能小于 0\")\n\n    denominator = V_0 + W / (2.0 * gamma) + V_p\n    if denominator <= 0:\n        raise ValueError(\"公式分母必须大于 0\")\n\n    P_m = (P_0 * V_0) / denominator\n    return P_m",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB50370-3.3.15-5",
+    "GB_number": "GB 50370-2005",
+    "formula_name": "七氟丙烷管道单位长度阻力损失",
+    "tier": "complex",
+    "latex": "\\frac {\\Delta P}{L} = \\frac {5 . 7 5 \\times 1 0 ^ {5} Q ^ {2}}{\\left\\{1 . 7 4 + 2 \\times \\lg \\frac {D}{0 . 1 2} \\right\\} ^ {2} D ^ {5}} \\tag {3.3.15-5}",
+    "clause_context": "3.3.15-5 七氟丙烷管道单位长度的阻力损失 ΔP/L 应按公式(3.3.15-5)计算。式中：Q——管道设计流量(kg/s)；D——管道内径(mm)。",
+    "params": [
+      "Q",
+      "D"
+    ],
+    "python_code": "import math\n\ndef seven_fluoropropane_pipe_resistance_per_length(Q, D):\n    \"\"\"\n    计算七氟丙烷管道单位长度阻力损失 ΔP/L。\n\n    参数:\n        Q: 管道设计流量，单位 kg/s\n        D: 管道内径，单位 mm\n\n    返回:\n        ΔP/L: 管道单位长度阻力损失，单位 MPa/m\n    \"\"\"\n    Q = float(Q)\n    D = float(D)\n\n    if Q < 0.0:\n        raise ValueError(\"Q 不能为负数\")\n    if D <= 0.0:\n        raise ValueError(\"D 必须大于 0\")\n    if Q == 0.0:\n        return 0.0\n\n    log_term = 1.74 + 2.0 * math.log10(D / 0.12)\n\n    if log_term == 0.0:\n        raise ValueError(\"分母为零：1.74 + 2*lg(D/0.12) 不能为 0\")\n\n    numerator = 5.75e5 * Q * Q\n    denominator = (log_term * log_term) * (D ** 5)\n\n    return numerator / denominator",
+    "verified_pass_at_1": true,
+    "func_name": "seven_fluoropropane_pipe_resistance_per_length",
+    "formula_tag": "GB50370-3.3.15-5",
+    "latex_section": "七氟丙烷管道单位长度阻力损失 | \\frac {\\Delta P}{L} = \\frac {5 . 7 5 \\times 1 0 ^ {5} Q ^ {2}}{\\left\\{1 . 7 4 + 2 \\times \\lg \\frac {D}{0 . 1 2} \\right\\} ^ {2} D ^ {5}} \\tag {3.3.15-5}",
+    "final_py_func": "import math\n\ndef seven_fluoropropane_pipe_resistance_per_length(Q, D):\n    \"\"\"\n    计算七氟丙烷管道单位长度阻力损失 ΔP/L。\n\n    参数:\n        Q: 管道设计流量，单位 kg/s\n        D: 管道内径，单位 mm\n\n    返回:\n        ΔP/L: 管道单位长度阻力损失，单位 MPa/m\n    \"\"\"\n    Q = float(Q)\n    D = float(D)\n\n    if Q < 0.0:\n        raise ValueError(\"Q 不能为负数\")\n    if D <= 0.0:\n        raise ValueError(\"D 必须大于 0\")\n    if Q == 0.0:\n        return 0.0\n\n    log_term = 1.74 + 2.0 * math.log10(D / 0.12)\n\n    if log_term == 0.0:\n        raise ValueError(\"分母为零：1.74 + 2*lg(D/0.12) 不能为 0\")\n\n    numerator = 5.75e5 * Q * Q\n    denominator = (log_term * log_term) * (D ** 5)\n\n    return numerator / denominator",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "seven_fluoropropane_pipe_resistance_per_length",
+        "params": [
+          {
+            "name": "Q",
+            "type": null
+          },
+          {
+            "name": "D",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "七氟丙烷管道单位长度阻力损失"
+      }
+    },
+    "final_python_func": "import math\n\ndef seven_fluoropropane_pipe_resistance_per_length(Q, D):\n    \"\"\"\n    计算七氟丙烷管道单位长度阻力损失 ΔP/L。\n\n    参数:\n        Q: 管道设计流量，单位 kg/s\n        D: 管道内径，单位 mm\n\n    返回:\n        ΔP/L: 管道单位长度阻力损失，单位 MPa/m\n    \"\"\"\n    Q = float(Q)\n    D = float(D)\n\n    if Q < 0.0:\n        raise ValueError(\"Q 不能为负数\")\n    if D <= 0.0:\n        raise ValueError(\"D 必须大于 0\")\n    if Q == 0.0:\n        return 0.0\n\n    log_term = 1.74 + 2.0 * math.log10(D / 0.12)\n\n    if log_term == 0.0:\n        raise ValueError(\"分母为零：1.74 + 2*lg(D/0.12) 不能为 0\")\n\n    numerator = 5.75e5 * Q * Q\n    denominator = (log_term * log_term) * (D ** 5)\n\n    return numerator / denominator",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB50015-3.7.5-2",
+    "GB_number": "GB 50015-2019",
+    "formula_name": "给水设计秒流量出流概率",
+    "tier": "complex",
+    "latex": "U = 100\\frac{1 + \\alpha_{\\mathrm{c}}(N_{\\mathrm{g}} - 1)^{0.49}}{\\sqrt{N_{\\mathrm{g}}}} \\tag{3.7.5 - 2}",
+    "clause_context": "3.7.5-2 住宅生活给水管道卫生器具给水当量同时出流概率 U(%) 应按下式计算：U = 100 * (1 + alpha_c * (N_g - 1)^0.49) / sqrt(N_g) (3.7.5-2)。式中：alpha_c——对应于不同U_0的系数；N_g——计算管段卫生器具给水当量总数(N_g >= 1)。",
+    "params": [
+      "alpha_c",
+      "N_g"
+    ],
+    "python_code": "import math\n\ndef calculate_U(alpha_c, N_g):\n    \"\"\"\n    按公式 (3.7.5-2) 计算住宅生活给水管道卫生器具给水当量同时出流概率 U(%)。\n\n    参数:\n        alpha_c: 对应于不同 U_0 的系数，无量纲\n        N_g: 计算管段卫生器具给水当量总数，要求 N_g >= 1\n\n    返回:\n        U: 同时出流概率，单位 %\n    \"\"\"\n    if N_g < 1:\n        raise ValueError(\"N_g 必须满足 N_g >= 1\")\n\n    if N_g == 1:\n        return 100.0\n\n    term = (N_g - 1.0) ** 0.49\n    return 100.0 * (1.0 + alpha_c * term) / math.sqrt(N_g)",
+    "verified_pass_at_1": true,
+    "func_name": "calculate_U",
+    "formula_tag": "GB50015-3.7.5-2",
+    "latex_section": "给水设计秒流量出流概率 | U = 100\\frac{1 + \\alpha_{\\mathrm{c}}(N_{\\mathrm{g}} - 1)^{0.49}}{\\sqrt{N_{\\mathrm{g}}}} \\tag{3.7.5 - 2}",
+    "final_py_func": "import math\n\ndef calculate_U(alpha_c, N_g):\n    \"\"\"\n    按公式 (3.7.5-2) 计算住宅生活给水管道卫生器具给水当量同时出流概率 U(%)。\n\n    参数:\n        alpha_c: 对应于不同 U_0 的系数，无量纲\n        N_g: 计算管段卫生器具给水当量总数，要求 N_g >= 1\n\n    返回:\n        U: 同时出流概率，单位 %\n    \"\"\"\n    if N_g < 1:\n        raise ValueError(\"N_g 必须满足 N_g >= 1\")\n\n    if N_g == 1:\n        return 100.0\n\n    term = (N_g - 1.0) ** 0.49\n    return 100.0 * (1.0 + alpha_c * term) / math.sqrt(N_g)",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "calculate_U",
+        "params": [
+          {
+            "name": "alpha_c",
+            "type": null
+          },
+          {
+            "name": "N_g",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "给水设计秒流量出流概率"
+      }
+    },
+    "final_python_func": "import math\n\ndef calculate_U(alpha_c, N_g):\n    \"\"\"\n    按公式 (3.7.5-2) 计算住宅生活给水管道卫生器具给水当量同时出流概率 U(%)。\n\n    参数:\n        alpha_c: 对应于不同 U_0 的系数，无量纲\n        N_g: 计算管段卫生器具给水当量总数，要求 N_g >= 1\n\n    返回:\n        U: 同时出流概率，单位 %\n    \"\"\"\n    if N_g < 1:\n        raise ValueError(\"N_g 必须满足 N_g >= 1\")\n\n    if N_g == 1:\n        return 100.0\n\n    term = (N_g - 1.0) ** 0.49\n    return 100.0 * (1.0 + alpha_c * term) / math.sqrt(N_g)",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB51251-4.6.9",
+    "GB_number": "GB 51251-2017",
+    "formula_name": "最小清晰高度分段计算",
+    "tier": "conditional",
+    "latex": "H _ {\\mathrm {q}} = 1. 6 + 0. 1 \\cdot H ^ {\\prime} \\tag {4.6.9}",
+    "clause_context": "4.6.9 走道、室内空间净高不大于3m的区域，其最小清晰高度不宜小于其净高的1/2（即 0.5 * H）；其他区域（净高大于3m）的最小清晰高度应按下式计算：H_q = 1.6 + 0.1 * H (4.6.9)。式中：H——对于单层空间，取排烟空间的建筑净高度(m)。请实现完整的分段计算函数。",
+    "params": [
+      "H"
+    ],
+    "python_code": "def min_clear_height(H):\n    \"\"\"\n    计算排烟空间的最小清晰高度。\n\n    参数:\n        H: 排烟空间建筑净高度，单位 m。\n\n    返回:\n        最小清晰高度，单位 m。\n    \"\"\"\n    if H <= 3.0:\n        return 0.5 * H\n    return 1.6 + 0.1 * H",
+    "verified_pass_at_1": true,
+    "func_name": "min_clear_height",
+    "formula_tag": "GB51251-4.6.9",
+    "latex_section": "最小清晰高度分段计算 | H _ {\\mathrm {q}} = 1. 6 + 0. 1 \\cdot H ^ {\\prime} \\tag {4.6.9}",
+    "final_py_func": "def min_clear_height(H):\n    \"\"\"\n    计算排烟空间的最小清晰高度。\n\n    参数:\n        H: 排烟空间建筑净高度，单位 m。\n\n    返回:\n        最小清晰高度，单位 m。\n    \"\"\"\n    if H <= 3.0:\n        return 0.5 * H\n    return 1.6 + 0.1 * H",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "min_clear_height",
+        "params": [
+          {
+            "name": "H",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "最小清晰高度分段计算"
+      }
+    },
+    "final_python_func": "def min_clear_height(H):\n    \"\"\"\n    计算排烟空间的最小清晰高度。\n\n    参数:\n        H: 排烟空间建筑净高度，单位 m。\n\n    返回:\n        最小清晰高度，单位 m。\n    \"\"\"\n    if H <= 3.0:\n        return 0.5 * H\n    return 1.6 + 0.1 * H",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB51251-4.6.11-12",
+    "GB_number": "GB 51251-2017",
+    "formula_name": "轴对称型烟羽流质量流量分段计算",
+    "tier": "conditional",
+    "latex": "Z > Z_{1}: M_{p} = 0.071 Q_{c}^{\\frac{1}{3}} Z^{\\frac{5}{3}} + 0.0018 Q_{c}; \\; Z \\le Z_{1}: M_{p} = 0.032 Q_{c}^{\\frac{3}{5}} Z; \\; Z_{1} = 0.166 Q_{c}^{\\frac{2}{5}}",
+    "clause_context": "4.6.11 轴对称型烟羽流质量流量 M_p(kg/s) 分段计算：先计算火焰极限高度 Z_1 = 0.166 * Q_c^(2/5)。当 Z > Z_1 时，M_p = 0.071 * Q_c^(1/3) * Z^(5/3) + 0.0018 * Q_c (4.6.11-1)；当 Z <= Z_1 时，M_p = 0.032 * Q_c^(3/5) * Z (4.6.11-2)。式中：Q_c——火灾热释放速率的对流部分(kW)；Z——燃料面到烟层底部的高度(m)。",
+    "params": [
+      "Q_c",
+      "Z"
+    ],
+    "python_code": "def axisymmetric_plume_mass_flow(Q_c, Z):\n    \"\"\"\n    计算轴对称型烟羽流质量流量 M_p (kg/s)。\n\n    参数:\n        Q_c: 火灾热释放速率的对流部分 (kW)，应为非负数\n        Z:   燃料面到烟层底部的高度 (m)，应为非负数\n\n    返回:\n        M_p: 轴对称型烟羽流质量流量 (kg/s)\n    \"\"\"\n    if Q_c < 0:\n        raise ValueError(\"Q_c 必须为非负数\")\n    if Z < 0:\n        raise ValueError(\"Z 必须为非负数\")\n\n    # 火焰极限高度\n    Z_1 = 0.166 * (Q_c ** (2.0 / 5.0))\n\n    if Z > Z_1:\n        # 式 (4.6.11-1)\n        return 0.071 * (Q_c ** (1.0 / 3.0)) * (Z ** (5.0 / 3.0)) + 0.0018 * Q_c\n    else:\n        # 式 (4.6.11-2)，包含 Z == Z_1 的情况\n        return 0.032 * (Q_c ** (3.0 / 5.0)) * Z",
+    "verified_pass_at_1": true,
+    "func_name": "axisymmetric_plume_mass_flow",
+    "formula_tag": "GB51251-4.6.11-12",
+    "latex_section": "轴对称型烟羽流质量流量分段计算 | Z > Z_{1}: M_{p} = 0.071 Q_{c}^{\\frac{1}{3}} Z^{\\frac{5}{3}} + 0.0018 Q_{c}; \\; Z \\le Z_{1}: M_{p} = 0.032 Q_{c}^{\\frac{3}{5}} Z; \\; Z_{1} = 0.166 Q_{c}^{\\frac{2}{5}}",
+    "final_py_func": "def axisymmetric_plume_mass_flow(Q_c, Z):\n    \"\"\"\n    计算轴对称型烟羽流质量流量 M_p (kg/s)。\n\n    参数:\n        Q_c: 火灾热释放速率的对流部分 (kW)，应为非负数\n        Z:   燃料面到烟层底部的高度 (m)，应为非负数\n\n    返回:\n        M_p: 轴对称型烟羽流质量流量 (kg/s)\n    \"\"\"\n    if Q_c < 0:\n        raise ValueError(\"Q_c 必须为非负数\")\n    if Z < 0:\n        raise ValueError(\"Z 必须为非负数\")\n\n    # 火焰极限高度\n    Z_1 = 0.166 * (Q_c ** (2.0 / 5.0))\n\n    if Z > Z_1:\n        # 式 (4.6.11-1)\n        return 0.071 * (Q_c ** (1.0 / 3.0)) * (Z ** (5.0 / 3.0)) + 0.0018 * Q_c\n    else:\n        # 式 (4.6.11-2)，包含 Z == Z_1 的情况\n        return 0.032 * (Q_c ** (3.0 / 5.0)) * Z",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "axisymmetric_plume_mass_flow",
+        "params": [
+          {
+            "name": "Q_c",
+            "type": null
+          },
+          {
+            "name": "Z",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "轴对称型烟羽流质量流量分段计算"
+      }
+    },
+    "final_python_func": "def axisymmetric_plume_mass_flow(Q_c, Z):\n    \"\"\"\n    计算轴对称型烟羽流质量流量 M_p (kg/s)。\n\n    参数:\n        Q_c: 火灾热释放速率的对流部分 (kW)，应为非负数\n        Z:   燃料面到烟层底部的高度 (m)，应为非负数\n\n    返回:\n        M_p: 轴对称型烟羽流质量流量 (kg/s)\n    \"\"\"\n    if Q_c < 0:\n        raise ValueError(\"Q_c 必须为非负数\")\n    if Z < 0:\n        raise ValueError(\"Z 必须为非负数\")\n\n    # 火焰极限高度\n    Z_1 = 0.166 * (Q_c ** (2.0 / 5.0))\n\n    if Z > Z_1:\n        # 式 (4.6.11-1)\n        return 0.071 * (Q_c ** (1.0 / 3.0)) * (Z ** (5.0 / 3.0)) + 0.0018 * Q_c\n    else:\n        # 式 (4.6.11-2)，包含 Z == Z_1 的情况\n        return 0.032 * (Q_c ** (3.0 / 5.0)) * Z",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB51251-3.4.6-N1",
+    "GB_number": "GB 51251-2017",
+    "formula_name": "地上地下楼梯间开启门数量及送风量分段计算",
+    "tier": "conditional",
+    "latex": "\\mathrm {L} _ {1} = \\mathrm {A v N} _ {1} \\tag {3.4.6}",
+    "clause_context": "3.4.6 楼梯间采用常开风口时，门开启送风量 L_1 = A * v * N_1。其中开启楼层数 N_1 按建筑高度 H(m) 及地上/地下(is_underground: bool)分段取值：当为地下楼梯间(is_underground=True)时取 N_1 = 1；当地上楼梯间且 H < 24m 时取 N_1 = 2；当地上楼梯间且 H >= 24m 时取 N_1 = 3。",
+    "params": [
+      "A",
+      "v",
+      "H",
+      "is_underground"
+    ],
+    "python_code": "def calc_l1(A, v, H, is_underground):\n    \"\"\"\n    计算楼梯间采用常开风口时的门开启送风量 L1。\n\n    参数:\n        A: 开启门洞面积, m^2\n        v: 门洞平均风速, m/s\n        H: 楼梯间建筑高度, m\n        is_underground: 是否为地下楼梯间, bool\n\n    返回:\n        L1: 门开启送风量, m^3/s\n    \"\"\"\n    if is_underground:\n        N1 = 1\n    elif H < 24:\n        N1 = 2\n    else:\n        N1 = 3\n\n    return A * v * N1",
+    "verified_pass_at_1": true,
+    "func_name": "calc_l1",
+    "formula_tag": "GB51251-3.4.6-N1",
+    "latex_section": "地上地下楼梯间开启门数量及送风量分段计算 | \\mathrm {L} _ {1} = \\mathrm {A v N} _ {1} \\tag {3.4.6}",
+    "final_py_func": "def calc_l1(A, v, H, is_underground):\n    \"\"\"\n    计算楼梯间采用常开风口时的门开启送风量 L1。\n\n    参数:\n        A: 开启门洞面积, m^2\n        v: 门洞平均风速, m/s\n        H: 楼梯间建筑高度, m\n        is_underground: 是否为地下楼梯间, bool\n\n    返回:\n        L1: 门开启送风量, m^3/s\n    \"\"\"\n    if is_underground:\n        N1 = 1\n    elif H < 24:\n        N1 = 2\n    else:\n        N1 = 3\n\n    return A * v * N1",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "calc_l1",
+        "params": [
+          {
+            "name": "A",
+            "type": null
+          },
+          {
+            "name": "v",
+            "type": null
+          },
+          {
+            "name": "H",
+            "type": null
+          },
+          {
+            "name": "is_underground",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "地上地下楼梯间开启门数量及送风量分段计算"
+      }
+    },
+    "final_python_func": "def calc_l1(A, v, H, is_underground):\n    \"\"\"\n    计算楼梯间采用常开风口时的门开启送风量 L1。\n\n    参数:\n        A: 开启门洞面积, m^2\n        v: 门洞平均风速, m/s\n        H: 楼梯间建筑高度, m\n        is_underground: 是否为地下楼梯间, bool\n\n    返回:\n        L1: 门开启送风量, m^3/s\n    \"\"\"\n    if is_underground:\n        N1 = 1\n    elif H < 24:\n        N1 = 2\n    else:\n        N1 = 3\n\n    return A * v * N1",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB50084-9.1.3",
+    "GB_number": "GB 50084-2017",
+    "formula_name": "自动喷水系统设计流量求和",
+    "tier": "conditional",
+    "latex": "Q = \\frac {1}{6 0} \\sum_ {i = 1} ^ {n} q _ {i} \\tag {9.1.3}",
+    "clause_context": "9.1.3 自动喷水灭火系统的设计流量应按最不利点处作用面积内各喷头节点流量之和计算：Q = (1/60) * sum(q_list) (9.1.3)。式中：Q——系统设计流量(L/s)；q_list——作用面积内各喷头流量列表(L/min)。",
+    "params": [
+      "q_list"
+    ],
+    "python_code": "def design_flow(q_list):\n    \"\"\"\n    计算自动喷水灭火系统设计流量 Q (L/s)。\n\n    参数:\n        q_list: 作用面积内各喷头流量列表，单位 L/min\n\n    返回:\n        系统设计流量，单位 L/s\n    \"\"\"\n    if not q_list:\n        return 0.0\n    return sum(q_list) / 60.0",
+    "verified_pass_at_1": true,
+    "func_name": "design_flow",
+    "formula_tag": "GB50084-9.1.3",
+    "latex_section": "自动喷水系统设计流量求和 | Q = \\frac {1}{6 0} \\sum_ {i = 1} ^ {n} q _ {i} \\tag {9.1.3}",
+    "final_py_func": "def design_flow(q_list):\n    \"\"\"\n    计算自动喷水灭火系统设计流量 Q (L/s)。\n\n    参数:\n        q_list: 作用面积内各喷头流量列表，单位 L/min\n\n    返回:\n        系统设计流量，单位 L/s\n    \"\"\"\n    if not q_list:\n        return 0.0\n    return sum(q_list) / 60.0",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "design_flow",
+        "params": [
+          {
+            "name": "q_list",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "自动喷水系统设计流量求和"
+      }
+    },
+    "final_python_func": "def design_flow(q_list):\n    \"\"\"\n    计算自动喷水灭火系统设计流量 Q (L/s)。\n\n    参数:\n        q_list: 作用面积内各喷头流量列表，单位 L/min\n\n    返回:\n        系统设计流量，单位 L/s\n    \"\"\"\n    if not q_list:\n        return 0.0\n    return sum(q_list) / 60.0",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB50974-3.6.1-2",
+    "GB_number": "GB 50974-2014",
+    "formula_name": "室外或室内消防用水量配对求和",
+    "tier": "conditional",
+    "latex": "V _ {1} = 3. 6 \\sum_ {i = 1} ^ {i = n} q _ {1 i} t _ {1 i} \\tag {3.6.1-2}",
+    "clause_context": "3.6.1 一起火灾灭火所需消防用水量应按下式计算：V_1 = 3.6 * sum(q_i * t_i for q_i, t_i in zip(q_list, t_list)) (3.6.1-2)。式中：V_1——消防用水量(m³)；q_list——各消防给水系统设计流量列表(L/s)；t_list——对应的火灾延续时间列表(h)。",
+    "params": [
+      "q_list",
+      "t_list"
+    ],
+    "python_code": "def calculate_fire_water_volume(q_list, t_list):\n    \"\"\"\n    按公式 3.6.1-2 计算一起火灾灭火所需消防用水量。\n\n    参数:\n        q_list: 各消防给水系统设计流量列表，单位 L/s\n        t_list: 对应火灾延续时间列表，单位 h\n\n    返回:\n        消防用水量 V1，单位 m³\n    \"\"\"\n    if len(q_list) != len(t_list):\n        raise ValueError(\"q_list 与 t_list 长度必须一致\")\n\n    total = 0.0\n    for q_i, t_i in zip(q_list, t_list):\n        total += q_i * t_i\n\n    return 3.6 * total",
+    "verified_pass_at_1": true,
+    "func_name": "calculate_fire_water_volume",
+    "formula_tag": "GB50974-3.6.1-2",
+    "latex_section": "室外或室内消防用水量配对求和 | V _ {1} = 3. 6 \\sum_ {i = 1} ^ {i = n} q _ {1 i} t _ {1 i} \\tag {3.6.1-2}",
+    "final_py_func": "def calculate_fire_water_volume(q_list, t_list):\n    \"\"\"\n    按公式 3.6.1-2 计算一起火灾灭火所需消防用水量。\n\n    参数:\n        q_list: 各消防给水系统设计流量列表，单位 L/s\n        t_list: 对应火灾延续时间列表，单位 h\n\n    返回:\n        消防用水量 V1，单位 m³\n    \"\"\"\n    if len(q_list) != len(t_list):\n        raise ValueError(\"q_list 与 t_list 长度必须一致\")\n\n    total = 0.0\n    for q_i, t_i in zip(q_list, t_list):\n        total += q_i * t_i\n\n    return 3.6 * total",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "calculate_fire_water_volume",
+        "params": [
+          {
+            "name": "q_list",
+            "type": null
+          },
+          {
+            "name": "t_list",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "室外或室内消防用水量配对求和"
+      }
+    },
+    "final_python_func": "def calculate_fire_water_volume(q_list, t_list):\n    \"\"\"\n    按公式 3.6.1-2 计算一起火灾灭火所需消防用水量。\n\n    参数:\n        q_list: 各消防给水系统设计流量列表，单位 L/s\n        t_list: 对应火灾延续时间列表，单位 h\n\n    返回:\n        消防用水量 V1，单位 m³\n    \"\"\"\n    if len(q_list) != len(t_list):\n        raise ValueError(\"q_list 与 t_list 长度必须一致\")\n\n    total = 0.0\n    for q_i, t_i in zip(q_list, t_list):\n        total += q_i * t_i\n\n    return 3.6 * total",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB50974-10.1.2-8",
+    "GB_number": "GB 50974-2014",
+    "formula_name": "谢才系数指数y分段经验公式",
+    "tier": "conditional",
+    "latex": "0. 1 \\leq R \\leq 3. 0 \\text {且} 0. 0 1 1 \\leq n _ {\\varepsilon} \\leq 0. 0 4 0 \\text {时 ，} y = 2. 5 \\sqrt {n _ {\\varepsilon}} - 0. 1 3 - 0. 7 5 \\sqrt {R} (\\sqrt {n _ {\\varepsilon}} - 0. 1 0)",
+    "clause_context": "10.1.2-8 谢才公式中的指数 y 按巴甫洛夫斯基公式分段计算：当 R <= 1.0 时，y = 1.5 * sqrt(n_e)；当 R > 1.0 时（准确式：0.1<=R<=3.0时取巴氏完整式，这里简化约定：当 R <= 1.0 且不满足完整式条件外，统一按本条标准分段——当 R < 0.1 时取 1.5*sqrt(n_e)，当 0.1 <= R <= 3.0 时取 y = 2.5*sqrt(n_e) - 0.13 - 0.75*sqrt(R)*(sqrt(n_e) - 0.10)，当 R > 3.0 时取 1.3*sqrt(n_e)）。式中：R——水力半径(m)；n_e——管壁粗糙系数(0.011~0.040)。",
+    "params": [
+      "R",
+      "n_e"
+    ],
+    "python_code": "import math\n\n\ndef pavlovsky_exponent(R, n_e):\n    \"\"\"\n    计算谢才公式中的指数 y（巴甫洛夫斯基公式分段）。\n\n    参数:\n        R   : 水力半径 (m)，应 > 0\n        n_e : 管壁粗糙系数 (无量纲)，规范适用 0.011 ~ 0.040\n\n    返回:\n        y   : 谢才公式指数 (无量纲)\n    \"\"\"\n    if R <= 0:\n        raise ValueError(\"水力半径 R 必须大于 0\")\n    if n_e <= 0:\n        raise ValueError(\"管壁粗糙系数 n_e 必须大于 0\")\n\n    sqrt_ne = math.sqrt(n_e)\n\n    if R < 0.1:\n        # 完整式适用范围之外（R < 0.1）\n        y = 1.5 * sqrt_ne\n    elif R <= 3.0:\n        # 巴甫洛夫斯基完整式：0.1 <= R <= 3.0\n        y = 2.5 * sqrt_ne - 0.13 - 0.75 * math.sqrt(R) * (sqrt_ne - 0.10)\n    else:\n        # R > 3.0\n        y = 1.3 * sqrt_ne\n\n    return y",
+    "verified_pass_at_1": true,
+    "func_name": "pavlovsky_exponent",
+    "formula_tag": "GB50974-10.1.2-8",
+    "latex_section": "谢才系数指数y分段经验公式 | 0. 1 \\leq R \\leq 3. 0 \\text {且} 0. 0 1 1 \\leq n _ {\\varepsilon} \\leq 0. 0 4 0 \\text {时 ，} y = 2. 5 \\sqrt {n _ {\\varepsilon}} - 0. 1 3 - 0. 7 5 \\sqrt {R} (\\sqrt {n _ {\\varepsilon}} - 0. 1 0)",
+    "final_py_func": "import math\n\n\ndef pavlovsky_exponent(R, n_e):\n    \"\"\"\n    计算谢才公式中的指数 y（巴甫洛夫斯基公式分段）。\n\n    参数:\n        R   : 水力半径 (m)，应 > 0\n        n_e : 管壁粗糙系数 (无量纲)，规范适用 0.011 ~ 0.040\n\n    返回:\n        y   : 谢才公式指数 (无量纲)\n    \"\"\"\n    if R <= 0:\n        raise ValueError(\"水力半径 R 必须大于 0\")\n    if n_e <= 0:\n        raise ValueError(\"管壁粗糙系数 n_e 必须大于 0\")\n\n    sqrt_ne = math.sqrt(n_e)\n\n    if R < 0.1:\n        # 完整式适用范围之外（R < 0.1）\n        y = 1.5 * sqrt_ne\n    elif R <= 3.0:\n        # 巴甫洛夫斯基完整式：0.1 <= R <= 3.0\n        y = 2.5 * sqrt_ne - 0.13 - 0.75 * math.sqrt(R) * (sqrt_ne - 0.10)\n    else:\n        # R > 3.0\n        y = 1.3 * sqrt_ne\n\n    return y",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "pavlovsky_exponent",
+        "params": [
+          {
+            "name": "R",
+            "type": null
+          },
+          {
+            "name": "n_e",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "谢才系数指数y分段经验公式"
+      }
+    },
+    "final_python_func": "import math\n\n\ndef pavlovsky_exponent(R, n_e):\n    \"\"\"\n    计算谢才公式中的指数 y（巴甫洛夫斯基公式分段）。\n\n    参数:\n        R   : 水力半径 (m)，应 > 0\n        n_e : 管壁粗糙系数 (无量纲)，规范适用 0.011 ~ 0.040\n\n    返回:\n        y   : 谢才公式指数 (无量纲)\n    \"\"\"\n    if R <= 0:\n        raise ValueError(\"水力半径 R 必须大于 0\")\n    if n_e <= 0:\n        raise ValueError(\"管壁粗糙系数 n_e 必须大于 0\")\n\n    sqrt_ne = math.sqrt(n_e)\n\n    if R < 0.1:\n        # 完整式适用范围之外（R < 0.1）\n        y = 1.5 * sqrt_ne\n    elif R <= 3.0:\n        # 巴甫洛夫斯基完整式：0.1 <= R <= 3.0\n        y = 2.5 * sqrt_ne - 0.13 - 0.75 * math.sqrt(R) * (sqrt_ne - 0.10)\n    else:\n        # R > 3.0\n        y = 1.3 * sqrt_ne\n\n    return y",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB50370-3.3.15-6",
+    "GB_number": "GB 50370-2005",
+    "formula_name": "七氟丙烷初选管径分段中值公式",
+    "tier": "conditional",
+    "latex": "Q \\le 6.0: D = 16 \\sqrt{Q}; \\; Q > 6.0: D = 13 \\sqrt{Q}",
+    "clause_context": "3.3.15-6 初选管径 D(mm) 按管道设计流量 Q(kg/s) 分段计算（规范给区间系数，本函数取推荐中值）：当 Q <= 6.0 kg/s 时，取 D = 16.0 * sqrt(Q)；当 Q > 6.0 kg/s 时，取 D = 13.0 * sqrt(Q)。",
+    "params": [
+      "Q"
+    ],
+    "python_code": "import math\n\n\ndef calc_initial_pipe_diameter(Q):\n    \"\"\"\n    按规范条文 3.3.15-6 初选管径 D(mm)。\n\n    参数:\n        Q (float): 管道设计流量，单位 kg/s。\n\n    返回:\n        float: 初选管径 D，单位 mm。\n    \"\"\"\n    if Q < 0:\n        raise ValueError(\"管道设计流量 Q 不能为负值\")\n\n    if Q <= 6.0:\n        return 16.0 * math.sqrt(Q)\n    else:\n        return 13.0 * math.sqrt(Q)",
+    "verified_pass_at_1": true,
+    "func_name": "calc_initial_pipe_diameter",
+    "formula_tag": "GB50370-3.3.15-6",
+    "latex_section": "七氟丙烷初选管径分段中值公式 | Q \\le 6.0: D = 16 \\sqrt{Q}; \\; Q > 6.0: D = 13 \\sqrt{Q}",
+    "final_py_func": "import math\n\n\ndef calc_initial_pipe_diameter(Q):\n    \"\"\"\n    按规范条文 3.3.15-6 初选管径 D(mm)。\n\n    参数:\n        Q (float): 管道设计流量，单位 kg/s。\n\n    返回:\n        float: 初选管径 D，单位 mm。\n    \"\"\"\n    if Q < 0:\n        raise ValueError(\"管道设计流量 Q 不能为负值\")\n\n    if Q <= 6.0:\n        return 16.0 * math.sqrt(Q)\n    else:\n        return 13.0 * math.sqrt(Q)",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "calc_initial_pipe_diameter",
+        "params": [
+          {
+            "name": "Q",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "七氟丙烷初选管径分段中值公式"
+      }
+    },
+    "final_python_func": "import math\n\n\ndef calc_initial_pipe_diameter(Q):\n    \"\"\"\n    按规范条文 3.3.15-6 初选管径 D(mm)。\n\n    参数:\n        Q (float): 管道设计流量，单位 kg/s。\n\n    返回:\n        float: 初选管径 D，单位 mm。\n    \"\"\"\n    if Q < 0:\n        raise ValueError(\"管道设计流量 Q 不能为负值\")\n\n    if Q <= 6.0:\n        return 16.0 * math.sqrt(Q)\n    else:\n        return 13.0 * math.sqrt(Q)",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB50015-3.7.5-4",
+    "GB_number": "GB 50015-2019",
+    "formula_name": "加权平均同时出流概率",
+    "tier": "conditional",
+    "latex": "\\overline {{U}} _ {\\mathrm {o}} = \\frac {\\sum U _ {\\mathrm {o i}} N _ {\\mathrm {g i}}}{\\sum N _ {\\mathrm {g i}}} \\tag {3.7.5-4}",
+    "clause_context": "3.7.5-4 多栋或不同类型住宅合用给水干管时，平均出流概率按加权平均计算：U_avg = sum(u * n for u, n in zip(U_list, N_list)) / sum(N_list) (3.7.5-4)。式中：U_list——各支管最大用水时卫生器具给水当量平均出流概率列表；N_list——对应各支管的卫生器具给水当量总数列表。",
+    "params": [
+      "U_list",
+      "N_list"
+    ],
+    "python_code": "def average_outflow_probability(U_list, N_list):\n    \"\"\"\n    按规范公式 3.7.5-4 计算多栋或不同类型住宅合用给水干管时\n    卫生器具给水当量平均出流概率的加权平均值。\n\n    参数:\n        U_list: 各支管最大用水时卫生器具给水当量平均出流概率列表\n        N_list: 对应各支管的卫生器具给水当量总数列表\n\n    返回:\n        float: 加权平均出流概率，单位与 U_list 一致\n    \"\"\"\n    U = list(U_list)\n    N = list(N_list)\n\n    if len(U) != len(N):\n        raise ValueError(\"U_list 与 N_list 长度必须一致\")\n    if len(U) == 0:\n        raise ValueError(\"输入列表不能为空\")\n\n    for u in U:\n        if u < 0:\n            raise ValueError(\"出流概率不能为负值\")\n\n    for n in N:\n        if n < 0:\n            raise ValueError(\"卫生器具给水当量总数不能为负值\")\n\n    total_N = sum(N)\n    if total_N <= 0:\n        raise ValueError(\"卫生器具给水当量总数之和必须大于 0\")\n\n    weighted_sum = sum(u * n for u, n in zip(U, N))\n    return weighted_sum / total_N",
+    "verified_pass_at_1": true,
+    "func_name": "average_outflow_probability",
+    "formula_tag": "GB50015-3.7.5-4",
+    "latex_section": "加权平均同时出流概率 | \\overline {{U}} _ {\\mathrm {o}} = \\frac {\\sum U _ {\\mathrm {o i}} N _ {\\mathrm {g i}}}{\\sum N _ {\\mathrm {g i}}} \\tag {3.7.5-4}",
+    "final_py_func": "def average_outflow_probability(U_list, N_list):\n    \"\"\"\n    按规范公式 3.7.5-4 计算多栋或不同类型住宅合用给水干管时\n    卫生器具给水当量平均出流概率的加权平均值。\n\n    参数:\n        U_list: 各支管最大用水时卫生器具给水当量平均出流概率列表\n        N_list: 对应各支管的卫生器具给水当量总数列表\n\n    返回:\n        float: 加权平均出流概率，单位与 U_list 一致\n    \"\"\"\n    U = list(U_list)\n    N = list(N_list)\n\n    if len(U) != len(N):\n        raise ValueError(\"U_list 与 N_list 长度必须一致\")\n    if len(U) == 0:\n        raise ValueError(\"输入列表不能为空\")\n\n    for u in U:\n        if u < 0:\n            raise ValueError(\"出流概率不能为负值\")\n\n    for n in N:\n        if n < 0:\n            raise ValueError(\"卫生器具给水当量总数不能为负值\")\n\n    total_N = sum(N)\n    if total_N <= 0:\n        raise ValueError(\"卫生器具给水当量总数之和必须大于 0\")\n\n    weighted_sum = sum(u * n for u, n in zip(U, N))\n    return weighted_sum / total_N",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "average_outflow_probability",
+        "params": [
+          {
+            "name": "U_list",
+            "type": null
+          },
+          {
+            "name": "N_list",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "加权平均同时出流概率"
+      }
+    },
+    "final_python_func": "def average_outflow_probability(U_list, N_list):\n    \"\"\"\n    按规范公式 3.7.5-4 计算多栋或不同类型住宅合用给水干管时\n    卫生器具给水当量平均出流概率的加权平均值。\n\n    参数:\n        U_list: 各支管最大用水时卫生器具给水当量平均出流概率列表\n        N_list: 对应各支管的卫生器具给水当量总数列表\n\n    返回:\n        float: 加权平均出流概率，单位与 U_list 一致\n    \"\"\"\n    U = list(U_list)\n    N = list(N_list)\n\n    if len(U) != len(N):\n        raise ValueError(\"U_list 与 N_list 长度必须一致\")\n    if len(U) == 0:\n        raise ValueError(\"输入列表不能为空\")\n\n    for u in U:\n        if u < 0:\n            raise ValueError(\"出流概率不能为负值\")\n\n    for n in N:\n        if n < 0:\n            raise ValueError(\"卫生器具给水当量总数不能为负值\")\n\n    total_N = sum(N)\n    if total_N <= 0:\n        raise ValueError(\"卫生器具给水当量总数之和必须大于 0\")\n\n    weighted_sum = sum(u * n for u, n in zip(U, N))\n    return weighted_sum / total_N",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB50219-3.2.4",
+    "GB_number": "GB 50219-2014",
+    "formula_name": "水雾喷头雾化角水雾锥底圆半径",
+    "tier": "conditional",
+    "latex": "R = B \\tan \\frac {\\theta}{2} \\tag {3.2.4}",
+    "clause_context": "3.2.4 水雾喷头在保护对象表面形成的水雾锥底圆半径 R(m) 应按公式(3.2.4)计算。式中：B——喷头与保护对象的距离(m)；theta_deg——水雾喷头的雾化角(度，如60°、90°、120°)。",
+    "params": [
+      "B",
+      "theta_deg"
+    ],
+    "python_code": "import math\n\ndef water_mist_cone_radius(B, theta_deg):\n    \"\"\"\n    计算水雾喷头在保护对象表面形成的水雾锥底圆半径。\n\n    公式：\n        R = B * tan(theta / 2)\n\n    参数：\n        B: 喷头与保护对象的距离，单位 m\n        theta_deg: 水雾喷头雾化角，单位 度\n\n    返回：\n        水雾锥底圆半径 R，单位 m\n    \"\"\"\n    if B <= 0.0:\n        return 0.0\n\n    if theta_deg <= 0.0:\n        return 0.0\n\n    if theta_deg >= 180.0:\n        return float('inf')\n\n    half_angle_rad = math.radians(theta_deg / 2.0)\n    return B * math.tan(half_angle_rad)",
+    "verified_pass_at_1": true,
+    "func_name": "water_mist_cone_radius",
+    "formula_tag": "GB50219-3.2.4",
+    "latex_section": "水雾喷头雾化角水雾锥底圆半径 | R = B \\tan \\frac {\\theta}{2} \\tag {3.2.4}",
+    "final_py_func": "import math\n\ndef water_mist_cone_radius(B, theta_deg):\n    \"\"\"\n    计算水雾喷头在保护对象表面形成的水雾锥底圆半径。\n\n    公式：\n        R = B * tan(theta / 2)\n\n    参数：\n        B: 喷头与保护对象的距离，单位 m\n        theta_deg: 水雾喷头雾化角，单位 度\n\n    返回：\n        水雾锥底圆半径 R，单位 m\n    \"\"\"\n    if B <= 0.0:\n        return 0.0\n\n    if theta_deg <= 0.0:\n        return 0.0\n\n    if theta_deg >= 180.0:\n        return float('inf')\n\n    half_angle_rad = math.radians(theta_deg / 2.0)\n    return B * math.tan(half_angle_rad)",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "water_mist_cone_radius",
+        "params": [
+          {
+            "name": "B",
+            "type": null
+          },
+          {
+            "name": "theta_deg",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "水雾喷头雾化角水雾锥底圆半径"
+      }
+    },
+    "final_python_func": "import math\n\ndef water_mist_cone_radius(B, theta_deg):\n    \"\"\"\n    计算水雾喷头在保护对象表面形成的水雾锥底圆半径。\n\n    公式：\n        R = B * tan(theta / 2)\n\n    参数：\n        B: 喷头与保护对象的距离，单位 m\n        theta_deg: 水雾喷头雾化角，单位 度\n\n    返回：\n        水雾锥底圆半径 R，单位 m\n    \"\"\"\n    if B <= 0.0:\n        return 0.0\n\n    if theta_deg <= 0.0:\n        return 0.0\n\n    if theta_deg >= 180.0:\n        return float('inf')\n\n    half_angle_rad = math.radians(theta_deg / 2.0)\n    return B * math.tan(half_angle_rad)",
+    "verification_status": "unanimous"
+  },
+  {
+    "formula_index": "GB51251-4.6.2",
+    "GB_number": "GB 51251-2017",
+    "formula_name": "储烟仓最小厚度分段与下限约束",
+    "tier": "conditional",
+    "latex": "h_{\\min} = \\max(0.20 H, 0.5) \\text{ (自然排烟)}; \\; \\max(0.10 H, 0.5) \\text{ (机械排烟)}",
+    "clause_context": "4.6.2 储烟仓最小厚度 h_min(m) 分段与下限约束：当采用自然排烟方式(is_natural=True)时，储烟仓厚度不应小于空间净高 H(m) 的20%且不应小于500mm(0.5m)，即 max(0.20 * H, 0.5)；当采用机械排烟方式(is_natural=False)时，不应小于空间净高 H 的10%且不应小于0.5m，即 max(0.10 * H, 0.5)。",
+    "params": [
+      "H",
+      "is_natural"
+    ],
+    "python_code": "def h_min(H, is_natural):\n    \"\"\"\n    计算储烟仓最小厚度 h_min（单位：m）。\n\n    参数:\n        H: 空间净高（m）\n        is_natural: True 表示自然排烟，False 表示机械排烟\n\n    返回:\n        储烟仓最小厚度（m）\n    \"\"\"\n    if is_natural:\n        return max(0.20 * H, 0.5)\n    else:\n        return max(0.10 * H, 0.5)",
+    "verified_pass_at_1": true,
+    "func_name": "h_min",
+    "formula_tag": "GB51251-4.6.2",
+    "latex_section": "储烟仓最小厚度分段与下限约束 | h_{\\min} = \\max(0.20 H, 0.5) \\text{ (自然排烟)}; \\; \\max(0.10 H, 0.5) \\text{ (机械排烟)}",
+    "final_py_func": "def h_min(H, is_natural):\n    \"\"\"\n    计算储烟仓最小厚度 h_min（单位：m）。\n\n    参数:\n        H: 空间净高（m）\n        is_natural: True 表示自然排烟，False 表示机械排烟\n\n    返回:\n        储烟仓最小厚度（m）\n    \"\"\"\n    if is_natural:\n        return max(0.20 * H, 0.5)\n    else:\n        return max(0.10 * H, 0.5)",
+    "final_py_func_params": {
+      "signature": {
+        "func_name": "h_min",
+        "params": [
+          {
+            "name": "H",
+            "type": null
+          },
+          {
+            "name": "is_natural",
+            "type": null
+          }
+        ],
+        "return_type": null
+      },
+      "docstring": {
+        "short_description": "储烟仓最小厚度分段与下限约束"
+      }
+    },
+    "final_python_func": "def h_min(H, is_natural):\n    \"\"\"\n    计算储烟仓最小厚度 h_min（单位：m）。\n\n    参数:\n        H: 空间净高（m）\n        is_natural: True 表示自然排烟，False 表示机械排烟\n\n    返回:\n        储烟仓最小厚度（m）\n    \"\"\"\n    if is_natural:\n        return max(0.20 * H, 0.5)\n    else:\n        return max(0.10 * H, 0.5)",
+    "verification_status": "unanimous"
+  }
+]

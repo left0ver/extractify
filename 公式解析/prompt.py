@@ -42,3 +42,31 @@ other_model_generate_code_prompt_template = ChatPromptTemplate.from_messages(
         },
     ],
 )
+
+generate_test_cases_prompt = """## 需求
+你是一位建筑消防与给排水工程数值测试专家。请根据给定的公式条款文本、Python 函数签名及参数物理含义（docstring），生成 {{num_test_cases}} 组**合法且覆盖典型工程工况与有效边界条件**的测试用例输入。
+## 约束
+1. 必须严格遵守每个参数的名称与数据类型（float / int 等）。
+2. 所有取值必须满足物理意义与数学定义域（例如管道直径大于 0、避免分母为零、避免负数开方等）。
+3. 尽可能涵盖常规工况值与接近合法边界的取值，以检验公式实现的数值准确性。
+## 输出格式
+请以 JSON 格式返回，不要输出额外解释：
+```json
+{
+  "test_cases": [
+    {"param1": 1.0, "param2": 2.0}
+  ]
+}
+```
+"""
+
+generate_test_cases_prompt_template = ChatPromptTemplate.from_messages(
+    template_format="mustache",
+    messages=[
+        {"role": "system", "content": generate_test_cases_prompt},
+        {
+            "role": "human",
+            "content": "公式条款文本:\n{{section_content}}\n\n函数签名:\n{{signature}}\n\n参数物理含义:\n{{docstring}}",
+        },
+    ],
+)

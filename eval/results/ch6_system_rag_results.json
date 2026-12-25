@@ -1,0 +1,207 @@
+{
+  "table_6_4_batch_stats": [
+    {
+      "gb_code": "GB 50016-2014(2018)",
+      "title": "建筑设计防火规范",
+      "pdf_pages": 102,
+      "raw_tables": 140,
+      "merged_tables": 78,
+      "raw_image_blocks": 0,
+      "valid_figures": 0,
+      "extracted_formulas": 1,
+      "local_index_sec": 0.018
+    },
+    {
+      "gb_code": "GB 51309-2018",
+      "title": "消防应急照明和疏散指示系统技术标准",
+      "pdf_pages": 230,
+      "raw_tables": 74,
+      "merged_tables": 11,
+      "raw_image_blocks": 18,
+      "valid_figures": 18,
+      "extracted_formulas": 0,
+      "local_index_sec": 0.014
+    },
+    {
+      "gb_code": "GB 50015-2019",
+      "title": "建筑给水排水设计标准",
+      "pdf_pages": 559,
+      "raw_tables": 102,
+      "merged_tables": 73,
+      "raw_image_blocks": 20,
+      "valid_figures": 16,
+      "extracted_formulas": 67,
+      "local_index_sec": 0.016
+    },
+    {
+      "gb_code": "GB 51251-2017",
+      "title": "建筑防烟排烟系统技术标准",
+      "pdf_pages": 241,
+      "raw_tables": 29,
+      "merged_tables": 27,
+      "raw_image_blocks": 25,
+      "valid_figures": 24,
+      "extracted_formulas": 49,
+      "local_index_sec": 0.008
+    },
+    {
+      "gb_code": "GB 50084-2017",
+      "title": "自动喷水灭火系统设计规范",
+      "pdf_pages": 279,
+      "raw_tables": 55,
+      "merged_tables": 40,
+      "raw_image_blocks": 38,
+      "valid_figures": 31,
+      "extracted_formulas": 23,
+      "local_index_sec": 0.009
+    },
+    {
+      "gb_code": "GB 50974-2014",
+      "title": "消防给水及消火栓系统技术规范",
+      "pdf_pages": 274,
+      "raw_tables": 51,
+      "merged_tables": 41,
+      "raw_image_blocks": 9,
+      "valid_figures": 7,
+      "extracted_formulas": 27,
+      "local_index_sec": 0.011
+    }
+  ],
+  "table_6_5_rag_gain": {
+    "plain_text_rag": {
+      "table_acc": 66.67,
+      "figure_acc": 66.67,
+      "formula_acc": 53.33,
+      "overall_recall_at_5": 60.0,
+      "overall_acc": 62.22
+    },
+    "mineru_native_rag": {
+      "table_acc": 60.0,
+      "figure_acc": 66.67,
+      "formula_acc": 53.33,
+      "overall_recall_at_5": 60.0,
+      "overall_acc": 60.0
+    },
+    "ours_firedocparse_rag": {
+      "table_acc": 66.67,
+      "figure_acc": 100.0,
+      "formula_acc": 100.0,
+      "overall_recall_at_5": 100.0,
+      "overall_acc": 88.89
+    }
+  },
+  "rag_question_counts": {
+    "total": 45,
+    "table": 15,
+    "figure": 15,
+    "formula": 15
+  },
+  "flask_api_demo": {
+    "table_api": {
+      "status": 200,
+      "latency_ms": 3.38,
+      "response": {
+        "data": {
+          "GB_number": "GB 50084-2017",
+          "html": "<table><colgroup><col/><col/><col/><col/><col/><col/></colgroup><thead><tr><th colspan=\"2\">适用场所</th><th>最大净空高度h(m)</th><th>喷水强度 [<span class=\"math inline\"><em>L</em>/(<em>m</em><em>i</em><em>n</em> ⋅ <em>m</em><sup>2</sup>)</span>]</th><th>作用面积 (m²)</th><th>喷头间距S(m)</th></tr></thead><tbody><tr><td rowspan=\"4\">民用建筑</td><td rowspan=\"2\">中庭、体育馆、航站 楼等</td><td>8&lt;h≤12</td><td>12</td><td rowspan=\"6\">160</td><td rowspan=\"6\">1.8≤S≤3.0</td></tr><tr><td>12&lt;h≤18</td><td>15</td></tr><tr><td rowspan=\"2\">影剧院、音乐厅、会展中心等</td><td>8&lt;h≤12</td><td>15</td></tr><tr><td>12&lt;h≤18</td><td>20</td></tr><tr><td rowspan=\"2\">厂房</td><td>制衣制鞋、玩具、木器、电子生产车间等</td><td rowspan=\"2\">8&lt;h≤12</td><td>15</td></tr><tr><td>棉纺厂、麻纺厂、泡沫 塑料生产车间等</td><td>20</td></tr></tbody></table>",
+          "summary": "本表格规定了民用建筑和厂房高大空间场所采用湿式系统的设计参数，包括适用场所、最大净空高度、喷水强度、作用面积和喷头间距。作用面积统一为160 m²，喷头间距统一为1.8至3.0米。喷水强度根据场所类型和高度范围变化：民用建筑的中庭、体育馆等场所，高度8-12m时为12 L/(min·m²)，高度12-18m时为15 L/(min·m²)；民用建筑的影剧院、音乐厅等场所，高度8-12m时为15 L/(min·m²)，高度12-18m时为20 L/(min·m²)；厂房的制衣、电子等车间，高度8-12m时为15 L/(min·m²)；厂房的棉纺、泡沫塑料等车间，高度8-12m时为20 L/(min·m²)。",
+          "table_desc": [
+            "对于民用建筑中的中庭、体育馆、航站楼等场所，当最大净空高度大于8米且不超过12米时，喷水强度应为12升每分钟每平方米，作用面积为160平方米，喷头间距应在1.8米至3.0米之间。",
+            "对于民用建筑中的中庭、体育馆、航站楼等场所，当最大净空高度大于12米且不超过18米时，喷水强度应为15升每分钟每平方米，作用面积为160平方米，喷头间距应在1.8米至3.0米之间。",
+            "对于民用建筑中的影剧院、音乐厅、会展中心等场所，当最大净空高度大于8米且不超过12米时，喷水强度应为15升每分钟每平方米，作用面积为160平方米，喷头间距应在1.8米至3.0米之间。",
+            "对于民用建筑中的影剧院、音乐厅、会展中心等场所，当最大净空高度大于12米且不超过18米时，喷水强度应为20升每分钟每平方米，作用面积为160平方米，喷头间距应在1.8米至3.0米之间。",
+            "对于厂房中的制衣制鞋、玩具、木器、电子生产车间等场所，当最大净空高度大于8米且不超过12米时，喷水强度应为15升每分钟每平方米，作用面积为160平方米，喷头间距应在1.8米至3.0米之间。",
+            "对于厂房中的棉纺厂、麻纺厂、泡沫塑料生产车间等场所，当最大净空高度大于8米且不超过12米时，喷水强度应为20升每分钟每平方米，作用面积为160平方米，喷头间距应在1.8米至3.0米之间。"
+          ],
+          "table_index": "表5.0.2",
+          "table_name": "民用建筑和厂房高大空间场所采用湿式系统的设计基本参数"
+        },
+        "status": "success"
+      }
+    },
+    "fig_api": {
+      "status": 200,
+      "latency_ms": 0.38,
+      "response": {
+        "data": {
+          "GB_number": "GB 50084-2017",
+          "fig_name": "喷头与梁、通风管道等障碍物的距离",
+          "fig_number": "图7.2.1",
+          "image_desc": "该示意图描绘了一个剖面视图，其中包含顶板（1）、一个直立型喷头（2）以及一个梁或通风管道形式的障碍物（3）。图中用字母'a'标注了喷头中心线到障碍物侧边的水平距离，用字母'b'标注了喷头溅水盘下缘到障碍物底部的垂直距离。此图旨在说明为保证喷头的洒水效果不受影响，其安装时需要与周边的梁或管道等障碍物保持一定的安全间距。",
+          "image_summary": "该图为消防喷淋系统设计的示意图，展示了在存在梁、通风管道等障碍物的情况下，喷头的安装位置与障碍物之间的距离关系。"
+        },
+        "status": "success"
+      }
+    },
+    "formula_lookup_api": {
+      "status": 200,
+      "latency_ms": 0.98,
+      "response": {
+        "data": {
+          "GB_number": "GB 50084-2017",
+          "clause_context": "GB 50084-2017 条文说明9.3.3 减压孔板的局部阻力系数应按附图及上式计算。式中：d_k——减压孔板的孔口直径(m)；d_j——管道计算内径(m)，且满足 0 < d_k < d_j。",
+          "final_py_func": "def pressure_reducing_orifice_local_resistance(d_k, d_j):\n    \"\"\"\n    计算 GB 50084-2017 条文说明 9.3.3 中减压孔板的局部阻力系数。\n\n    参数:\n        d_k: 减压孔板孔口直径，与 d_j 使用相同长度单位\n        d_j: 管道计算内径，与 d_k 使用相同长度单位\n\n    返回:\n        减压孔板局部阻力系数 xi，无量纲\n\n    有效条件:\n        0 < d_k < d_j\n    \"\"\"\n    if d_k <= 0 or d_j <= 0:\n        raise ValueError(\"d_k 和 d_j 必须大于 0\")\n    if d_k >= d_j:\n        raise ValueError(\"必须满足 0 < d_k < d_j\")\n\n    ratio = d_k / d_j\n    diameter_ratio_squared = (d_j / d_k) ** 2\n\n    xi = (\n        (1.0 / (0.62 + 0.38 * ratio ** 3)) * diameter_ratio_squared - 1.0\n    ) ** 2\n\n    return xi",
+          "final_py_func_params": {
+            "docstring": {
+              "short_description": "减压孔板局部阻力系数"
+            },
+            "signature": {
+              "func_name": "pressure_reducing_orifice_local_resistance",
+              "params": [
+                {
+                  "name": "d_k",
+                  "type": null
+                },
+                {
+                  "name": "d_j",
+                  "type": null
+                }
+              ],
+              "return_type": null
+            }
+          },
+          "final_python_func": "def pressure_reducing_orifice_local_resistance(d_k, d_j):\n    \"\"\"\n    计算 GB 50084-2017 条文说明 9.3.3 中减压孔板的局部阻力系数。\n\n    参数:\n        d_k: 减压孔板孔口直径，与 d_j 使用相同长度单位\n        d_j: 管道计算内径，与 d_k 使用相同长度单位\n\n    返回:\n        减压孔板局部阻力系数 xi，无量纲\n\n    有效条件:\n        0 < d_k < d_j\n    \"\"\"\n    if d_k <= 0 or d_j <= 0:\n        raise ValueError(\"d_k 和 d_j 必须大于 0\")\n    if d_k >= d_j:\n        raise ValueError(\"必须满足 0 < d_k < d_j\")\n\n    ratio = d_k / d_j\n    diameter_ratio_squared = (d_j / d_k) ** 2\n\n    xi = (\n        (1.0 / (0.62 + 0.38 * ratio ** 3)) * diameter_ratio_squared - 1.0\n    ) ** 2\n\n    return xi",
+          "formula_index": "GB50084-D.0.1",
+          "formula_name": "减压孔板局部阻力系数",
+          "formula_tag": "GB50084-D.0.1",
+          "func_name": "pressure_reducing_orifice_local_resistance",
+          "latex": "\\xi = \\left[ \\frac {1}{0. 6 2 + 0. 3 8 \\left(\\frac {d _ {\\mathrm {k}}}{d _ {\\mathrm {j}}}\\right) ^ {3}} \\cdot \\frac {d _ {\\mathrm {j}} ^ {2}}{d _ {\\mathrm {k}} ^ {2}} - 1 \\right] ^ {2}",
+          "latex_section": "减压孔板局部阻力系数 | \\xi = \\left[ \\frac {1}{0. 6 2 + 0. 3 8 \\left(\\frac {d _ {\\mathrm {k}}}{d _ {\\mathrm {j}}}\\right) ^ {3}} \\cdot \\frac {d _ {\\mathrm {j}} ^ {2}}{d _ {\\mathrm {k}} ^ {2}} - 1 \\right] ^ {2}",
+          "params": [
+            "d_k",
+            "d_j"
+          ],
+          "python_code": "def pressure_reducing_orifice_local_resistance(d_k, d_j):\n    \"\"\"\n    计算 GB 50084-2017 条文说明 9.3.3 中减压孔板的局部阻力系数。\n\n    参数:\n        d_k: 减压孔板孔口直径，与 d_j 使用相同长度单位\n        d_j: 管道计算内径，与 d_k 使用相同长度单位\n\n    返回:\n        减压孔板局部阻力系数 xi，无量纲\n\n    有效条件:\n        0 < d_k < d_j\n    \"\"\"\n    if d_k <= 0 or d_j <= 0:\n        raise ValueError(\"d_k 和 d_j 必须大于 0\")\n    if d_k >= d_j:\n        raise ValueError(\"必须满足 0 < d_k < d_j\")\n\n    ratio = d_k / d_j\n    diameter_ratio_squared = (d_j / d_k) ** 2\n\n    xi = (\n        (1.0 / (0.62 + 0.38 * ratio ** 3)) * diameter_ratio_squared - 1.0\n    ) ** 2\n\n    return xi",
+          "tier": "complex",
+          "verification_status": "unanimous",
+          "verified_pass_at_1": true
+        },
+        "status": "success"
+      }
+    },
+    "formula_execute_api": {
+      "status": 200,
+      "latency_ms": 0.83,
+      "response": {
+        "data": {
+          "GB_number": "GB 50084-2017",
+          "func_name": "pressure_reducing_orifice_local_resistance",
+          "input_params": {
+            "d_j": 0.1,
+            "d_k": 0.05
+          },
+          "result": 24.92514974259704,
+          "verification_status": "unanimous"
+        },
+        "status": "success"
+      }
+    },
+    "sandbox_security_check": {
+      "status": 200,
+      "response": {
+        "status": "error",
+        "error": "ImportError: 受限公式沙箱禁止导入模块: os"
+      }
+    }
+  }
+}
