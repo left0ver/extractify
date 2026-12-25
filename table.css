@@ -1,0 +1,17 @@
+/* style.css */
+table {
+  border-collapse: collapse; /* 合并边框，让表格更好看 */
+  width: 100%;               /* 可选：让表格占满宽度 */
+  margin-bottom: 1em;
+}
+
+th, td {
+  border: 1px solid black;   /* 核心：加上1像素的黑色实线边框 */
+  padding: 8px;              /* 加点内边距，不让字贴着线 */
+  text-align: left;
+}
+
+th {
+  background-color: #f2f2f2; /* 可选：给表头加个淡灰色背景 */
+  font-weight: bold;
+}
