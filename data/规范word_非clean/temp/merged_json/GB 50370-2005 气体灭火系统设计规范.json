@@ -1,0 +1,266 @@
+[
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/><col/></colgroup><tbody><tr><td>主要起草人：东靖飞</td><td><p>谢德隆</p></td><td><p>杜兰萍</p></td><td><p>马 恒</p></td><td>刘连喜</td></tr><tr><td><p>李根敬</p></td><td><p>宋 波</p></td><td><p>许春元</p></td><td><p>刘跃红</p></td><td>伍建许</td></tr><tr><td><p>王宝伟</p></td><td><p>万 旭</p></td><td><p>李深梁</p></td><td><p>常 欣</p></td><td>王元荣</td></tr><tr><td><p>靳玉广</p></td><td><p>郭鸿宝</p></td><td><p>陆 曦</p></td><td></td><td></td></tr></tbody></table>",
+        "table_position": [
+            1403,
+            1924
+        ],
+        "pre_content": "<p>陕西省公安消防总队</p><p>深圳市公安局消防局</p><p>广东胜捷消防企业集团</p><p>浙江蓝天环保高科技股份有限公司 杭州新纪元消防科技有限公司</p><p>西安坚瑞化工有限责任公司</p>",
+        "post_content": "<p>目 次</p><p><span class=\"anchor\" id=\"bookmark1\"></span>1 总\n则 ( 1)</p><p><span class=\"anchor\" id=\"bookmark2\"></span>2 术语和符号 (2)</p><p><span class=\"anchor\" id=\"bookmark3\"></span>2.1 术语 (2)</p><p>2.2 符号 (3)</p><p><span class=\"anchor\" id=\"bookmark5\"></span>3 设 计\n要 求 (6)</p><p><span class=\"anchor\" id=\"bookmark6\"></span>3.1 一般规定 (6)</p><p><span class=\"anchor\" id=\"bookmark7\"></span>3.2 系统设置 (7)</p><p><span class=\"anchor\" id=\"bookmark8\"></span>3.3 七氟丙烷灭火系统 (8)</p><p><span class=\"anchor\" id=\"bookmark9\"></span>3.4 IG541混合气体灭火系统 (\n13)</p><p><span class=\"anchor\" id=\"bookmark10\"></span>3.5 热气溶胶预制灭火系统 (\n17)</p><p><span class=\"anchor\" id=\"bookmark11\"></span>4 系 统\n组 件 ( 19)</p><p><span class=\"anchor\" id=\"bookmark12\"></span>4.1 一般规定 ( 19)</p><p><span class=\"anchor\" id=\"bookmark13\"></span>4.2 七氟丙烷灭火系统组件专用要求\n(21)</p><p><span class=\"anchor\" id=\"bookmark14\"></span>4.3\nIG541混合气体灭火系统组件专用要求 (21)</p>",
+        "table_index": "",
+        "table_name": "",
+        "notes": ""
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/></colgroup><tbody><tr><td>1</td><td><p>一级增压储存容器的系统P.≥0.6(MPa,</p></td><td>绝对压力);</td></tr><tr><td></td><td><p>二级增压储存容器的系统P≥0.7(MPa,</p></td><td>绝对压力);</td></tr><tr><td></td><td><p>三级增压储存容器的系统P.≥0.8(MPa,</p></td><td>绝对压力)。</td></tr></tbody></table>",
+        "table_position": [
+            11926,
+            12237
+        ],
+        "pre_content": "<p><em>Ph=10- ⁶·yHg</em> (3.3.15-9)</p><p>式中 H—— 过程中点时，喷头高度相对储存容器内液面的位差</p><p>(m);</p><p>g—— 重力加速度(m/s²)。</p><p>3.3.16 七氟丙烷气体灭火系统的喷头工作压力的计算结果，应\n符合下列规定：</p>",
+        "post_content": "<p>2 P. ≥P(MPa,绝对压力)。</p><p>3.3.17 喷头等效孔口面积应按下式计算：</p><p>(3.3.17)</p><p>式中 Fc——喷头等效孔口面积(cm²);</p><p>qc——等效孔口单位面积喷射率[kg/(s·cm²)], 可按本</p><p>规范附录C 采用。</p><p>3.3.18 喷头的实际孔口面积，应经试验确定，喷头规格应符合本 规范附录D\n的规定。</p><p>3.4 IG541混合气体灭火系统</p><p>3.4.1 IG541 混合气体灭火系统的灭火设计浓度不应小于灭火\n浓度的1.3倍，惰化设计浓度不应小于灭火浓度的1.1倍。</p><p>3.4.2 固体表面火灾的灭火浓度为 28.1%,其他灭火浓度可按本 规范附录A 中\n表A-3 的规定取值，惰化浓度可按本规范附录A 中 表A-4\n的规定取值。本规范附录A 中未列出的，应经试验确定。</p><p>3.4.3 当 IG541 混合气体灭火剂喷放至设计用量的95%时，其\n喷放时间不应大于60s,且不应小于48s。</p><p>3.4.4 灭火浸渍时间应符合下列规定：</p><p>1 木材、纸张、织物等固体表面火灾，宜采用20min;</p><p>2 通讯机房、电子计算机房内的电气设备火灾，宜采用 10min;</p><p>3 其他固体表面火灾，宜采用10min。</p>",
+        "table_index": "",
+        "table_name": "",
+        "notes": ""
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/></colgroup><tbody><tr><td><p>可 燃 物</p></td><td><p>灭火浓度(%)</p></td><td><p>可 燃 物</p></td><td><p>灭火浓度(%)</p></td></tr><tr><td><p>甲烷</p></td><td><p>6.2</p></td><td><p>异丙醇</p></td><td><p>7.3</p></td></tr><tr><td><p>乙烷</p></td><td><p>7.5</p></td><td><p>丁醇</p></td><td><p>7.1</p></td></tr><tr><td><p>丙烷</p></td><td><p>6.3</p></td><td><p>甲乙酮</p></td><td><p>6.7</p></td></tr><tr><td><p>庚烷</p></td><td><p>5.8</p></td><td><p>甲基异丁酮</p></td><td><p>6.6</p></td></tr><tr><td><p>正庚烷</p></td><td><p>6.5</p></td><td><p>丙酮</p></td><td><p>6.5</p></td></tr><tr><td><p>硝基甲烷</p></td><td><p>10.1</p></td><td><p>环戊酮</p></td><td><p>6.7</p></td></tr><tr><td><p>甲苯</p></td><td><p>5.1</p></td><td><p>四氢呋喃</p></td><td><p>7.2</p></td></tr><tr><td><p>二甲苯</p></td><td><p>5.3</p></td><td><p>吗啉</p></td><td><p>7.3</p></td></tr><tr><td><p>乙腈</p></td><td><p>3.7</p></td><td><p>汽油(无铅，7.8%乙醇)</p></td><td><p>6.5</p></td></tr><tr><td><p>乙基醋酸酯</p></td><td><p>5.6</p></td><td><p>航空燃料汽油</p></td><td><p>6.7</p></td></tr><tr><td><p>丁基醋酸酯</p></td><td><p>6.6</p></td><td><p>2号柴油</p></td><td><p>6.7</p></td></tr><tr><td><p>甲醇</p></td><td><p>9.9</p></td><td><p>喷气式发动机燃料(-4)</p></td><td><p>6.6</p></td></tr><tr><td><p>乙醇</p></td><td><p>7.6</p></td><td><p>喷气式发动机燃料(-5)</p></td><td><p>6.6</p></td></tr><tr><td><p>乙二醇</p></td><td><p>7.8</p></td><td><p>变压器油</p></td><td><p>6.9</p></td></tr></tbody></table>",
+        "table_position": [
+            19769,
+            21381
+        ],
+        "pre_content": "<p>6.0.9\n灭火系统的手动控制与应急操作应有防止误操作的警示 显示与措施。</p><p>6.0.10 热气溶胶灭火系统装置的喷口前1.0m\n内，装置的背面、 侧面、顶部0.2m\n内不应设置或存放设备、器具等。</p><p>6.0.11\n设有气体灭火系统的场所，宜配置空气呼吸器。</p><p>附录A 灭火浓度和惰化浓度</p><p>七氟丙烷、IG541 的灭火浓度及惰化浓度见表A-1～\n表A-4。 表 A-1 七氟丙烷灭火浓度</p>",
+        "post_content": "<p>表A-2 七氟丙烷惰化浓度</p>",
+        "table_index": "表A-1",
+        "table_name": "七氟丙烷灭火浓度",
+        "notes": ""
+    },
+    {
+        "html": "<table><colgroup><col/><col/></colgroup><tbody><tr><td><p>可 燃 物</p></td><td><p>惰化浓度(%)</p></td></tr><tr><td><p>甲烷</p></td><td><p>8.0</p></td></tr><tr><td><p>二氯甲烷</p></td><td><p>3.5</p></td></tr><tr><td><p>1.1-二氟乙烷</p></td><td><p>8.6</p></td></tr><tr><td><p>1-氯-1.1-二氟乙烷</p></td><td><p>2.6</p></td></tr><tr><td><p>丙烷</p></td><td><p>11.6</p></td></tr><tr><td><p>1-丁烷</p></td><td><p>11.3</p></td></tr><tr><td><p>戊烷</p></td><td><p>11.6</p></td></tr><tr><td><p>乙烯氧化物</p></td><td><p>13.6</p></td></tr></tbody></table>",
+        "table_position": [
+            21403,
+            21993
+        ],
+        "pre_content": "<p>表A-2 七氟丙烷惰化浓度</p>",
+        "post_content": "<p>表 A-3 IG541 混合气体灭火浓度</p>",
+        "table_index": "表A-2",
+        "table_name": "七氟丙烷惰化浓度",
+        "notes": ""
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/></colgroup><tbody><tr><td><p>可 燃 物</p></td><td><p>灭火浓度(%)</p></td><td><p>可 燃 物</p></td><td><p>灭火浓度(%)</p></td></tr><tr><td><p>甲烷</p></td><td><p>15.4</p></td><td><p>丙酮</p></td><td><p>30.3</p></td></tr><tr><td><p>乙烷</p></td><td><p>29.5</p></td><td><p>丁酮</p></td><td><p>35.8</p></td></tr><tr><td><p>丙烷</p></td><td><p>32.3</p></td><td><p>甲基异丁酮</p></td><td><p>32.3</p></td></tr><tr><td><p>戊烷</p></td><td><p>37.2</p></td><td><p>环己酮</p></td><td><p>42.1</p></td></tr><tr><td><p>庚烷</p></td><td><p>31.1</p></td><td><p>甲醇</p></td><td><p>44.2</p></td></tr><tr><td><p>正庚烷</p></td><td><p>31.0</p></td><td><p>乙醇</p></td><td><p>35.0</p></td></tr><tr><td><p>辛烷</p></td><td><p>35.8</p></td><td><p>1-丁醇</p></td><td><p>37.2</p></td></tr><tr><td><p>乙烯</p></td><td><p>42.1</p></td><td><p>异丁醇</p></td><td><p>28.3</p></td></tr><tr><td><p>醋酸乙烯酯</p></td><td><p>34.4</p></td><td><p>普通汽油</p></td><td><p>35.8</p></td></tr><tr><td><p>醋酸乙酯</p></td><td><p>32.7</p></td><td><p>航空汽油100</p></td><td><p>29.5</p></td></tr><tr><td><p>二乙醚</p></td><td><p>34.9</p></td><td><p>Avtur(Jet A)</p></td><td><p>36.2</p></td></tr><tr><td><p>石油醚</p></td><td><p>35.0</p></td><td><p>2号柴油</p></td><td><p>35.8</p></td></tr><tr><td><p>甲苯</p></td><td><p>25.0</p></td><td><p>真空泵油</p></td><td><p>32.0</p></td></tr><tr><td><p>乙腈</p></td><td><p>26.7</p></td><td></td><td></td></tr></tbody></table>",
+        "table_position": [
+            22022,
+            23615
+        ],
+        "pre_content": "<p>表 A-3 IG541 混合气体灭火浓度</p>",
+        "post_content": "<p>表A-4 IG541混合气体惰化浓度</p>",
+        "table_index": "表A-3",
+        "table_name": "IG541 混合气体灭火浓度",
+        "notes": ""
+    },
+    {
+        "html": "<table><colgroup><col/><col/></colgroup><tbody><tr><td><p>可 燃 物</p></td><td><p>惰化浓度(%)</p></td></tr><tr><td><p>甲烷</p></td><td><p>43.0</p></td></tr><tr><td><p>丙烷</p></td><td><p>49.0</p></td></tr></tbody></table>",
+        "table_position": [
+            23642,
+            23883
+        ],
+        "pre_content": "<p>表A-4 IG541混合气体惰化浓度</p>",
+        "post_content": "<p>附录B 海拔高度修正系数</p><p>海拔高度修正系数见表B。</p><p>表B 海拔高度修正系数</p>",
+        "table_index": "表A-4",
+        "table_name": "IG541混合气体惰化浓度",
+        "notes": ""
+    },
+    {
+        "html": "<table><colgroup><col/><col/></colgroup><tbody><tr><td><p>海拔高度(m)</p></td><td><p>修正系数</p></td></tr><tr><td><p>-1000</p></td><td><p>1.130</p></td></tr><tr><td><p>0</p></td><td><p>1.000</p></td></tr><tr><td><p>1000</p></td><td><p>0.885</p></td></tr><tr><td><p>1500</p></td><td><p>0.830</p></td></tr><tr><td><p>2000</p></td><td><p>0.785</p></td></tr><tr><td><p>2500</p></td><td><p>0.735</p></td></tr><tr><td><p>3000</p></td><td><p>0.690</p></td></tr><tr><td><p>3500</p></td><td><p>0.650</p></td></tr><tr><td><p>4000</p></td><td><p>0.610</p></td></tr><tr><td><p>4500</p></td><td><p>0.565</p></td></tr></tbody></table>",
+        "table_position": [
+            23943,
+            24651
+        ],
+        "pre_content": "<p>附录B 海拔高度修正系数</p><p>海拔高度修正系数见表B。</p><p>表B 海拔高度修正系数</p>",
+        "post_content": "<p>附录C 七氟丙烷灭火系统喷头等效孔口</p><p>单位面积喷射率</p><p>七氟丙烷灭火系统喷头等效孔口单位面积喷射率见表C-1~ 表\nC-3。</p><p>表C-1\n增压压力为2.5MPa(表压)时七氟丙烷灭火系统喷头</p><p>等效孔口单位面积喷射率</p>",
+        "table_index": "表B",
+        "table_name": "海拔高度修正系数",
+        "notes": ""
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/></colgroup><tbody><tr><td><p>喷头入口压力 (MPa,绝对压力)</p></td><td><p>喷射率</p><p>[kg/(s ·cm²)]</p></td><td><p>喷头入口压力 (MPa,绝对压力)</p></td><td><p>喷射率</p><p>[kg/(s ·cm²)]</p></td></tr><tr><td><p>2.1</p></td><td><p>4.67</p></td><td><p>1.3</p></td><td><p>2.86</p></td></tr><tr><td><p>2.0</p></td><td><p>4.48</p></td><td><p>1.2</p></td><td><p>2.58</p></td></tr><tr><td><p>1.9</p></td><td><p>4.28</p></td><td><p>1.1</p></td><td><p>2.28</p></td></tr><tr><td><p>1.8</p></td><td><p>4.07</p></td><td><p>1.0</p></td><td><p>1.98</p></td></tr><tr><td><p>1.7</p></td><td><p>3.85</p></td><td><p>0.9</p></td><td><p>1.66</p></td></tr><tr><td><p>1.6</p></td><td><p>3.62</p></td><td><p>0.8</p></td><td><p>1.32</p></td></tr><tr><td><p>1.5</p></td><td><p>3.38</p></td><td><p>0.7</p></td><td><p>0.97</p></td></tr><tr><td><p>1.4</p></td><td><p>3.13</p></td><td><p>0.6</p></td><td><p>0.62</p></td></tr></tbody></table>",
+        "table_position": [
+            24793,
+            25854
+        ],
+        "pre_content": "<p>附录C 七氟丙烷灭火系统喷头等效孔口</p><p>单位面积喷射率</p><p>七氟丙烷灭火系统喷头等效孔口单位面积喷射率见表C-1~ 表\nC-3。</p><p>表C-1\n增压压力为2.5MPa(表压)时七氟丙烷灭火系统喷头</p><p>等效孔口单位面积喷射率</p>",
+        "post_content": "<p>注：等效孔口流量系数为 0.98。</p><p>表C-2\n增压压力为4.2MPa(表压)时七氟丙烷灭火系统喷头</p><p>等效孔口单位面积喷射率</p>",
+        "table_index": "表C-1",
+        "table_name": "增压压力为2.5MPa(表压)时七氟丙烷灭火系统喷头等效孔口单位面积喷射率",
+        "notes": ""
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/></colgroup><tbody><tr><td><p>喷头入口压力 (MPa,绝对压力)</p></td><td><p>喷射率</p><p>(kg/s ·cm²)]</p></td><td><p>喷头入口压力 (MPa,绝对压力)</p></td><td><p>喷射率</p><p>[kg/(s ·cm²)]</p></td></tr><tr><td><p>3.4</p></td><td><p>6.04</p></td><td><p>1.6</p></td><td><p>3.50</p></td></tr><tr><td><p>3.2</p></td><td><p>5.83</p></td><td><p>1.4</p></td><td><p>3.05</p></td></tr><tr><td><p>3.0</p></td><td><p>5.61</p></td><td><p>1.3</p></td><td><p>2.80</p></td></tr><tr><td><p>2.8</p></td><td><p>5.37</p></td><td><p>1.2</p></td><td><p>2.50</p></td></tr><tr><td><p>2.6</p></td><td><p>5.12</p></td><td><p>1.1</p></td><td><p>2.20</p></td></tr><tr><td><p>2.4</p></td><td><p>4.85</p></td><td><p>1.0</p></td><td><p>1.93</p></td></tr><tr><td><p>2.2</p></td><td><p>4.55</p></td><td><p>0.9</p></td><td><p>1.62</p></td></tr><tr><td><p>2.0</p></td><td><p>4.25</p></td><td><p>0.8</p></td><td><p>1.27</p></td></tr><tr><td><p>1.8</p></td><td><p>3.90</p></td><td><p>0.7</p></td><td><p>0.90</p></td></tr></tbody></table>",
+        "table_position": [
+            25938,
+            27098
+        ],
+        "pre_content": "<p>注：等效孔口流量系数为 0.98。</p><p>表C-2\n增压压力为4.2MPa(表压)时七氟丙烷灭火系统喷头</p><p>等效孔口单位面积喷射率</p>",
+        "post_content": "<p>注：等效孔口流量系数为 0.98。</p><p>表C-3 增压压力为5.6MPa\n(表压)时七氟丙烷灭火系统喷头</p><p>等效孔口单位面积喷射率</p>",
+        "table_index": "表C-2",
+        "table_name": "增压压力为4.2MPa(表压)时七氟丙烷灭火系统喷头等效孔口单位面积喷射率",
+        "notes": "注：等效孔口流量系数为 0.98。"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/></colgroup><tbody><tr><td><p>喷头入口压力 (MPa,绝对压力)</p></td><td><p>喷射率</p><p>[kg/(s ·cm²)]</p></td><td><p>喷头入口压力 (MPa,绝对压力)</p></td><td><p>喷射率</p><p>[kg/(s ·cm²)]</p></td></tr><tr><td><p>4.5</p></td><td><p>6.49</p></td><td><p>2.0</p></td><td><p>4.16</p></td></tr><tr><td><p>4.2</p></td><td><p>6.39</p></td><td><p>1.8</p></td><td><p>3.78</p></td></tr><tr><td><p>3.9</p></td><td><p>6.25</p></td><td><p>1.6</p></td><td><p>3.34</p></td></tr><tr><td><p>3.6</p></td><td><p>6.10</p></td><td><p>1.4</p></td><td><p>2.81</p></td></tr><tr><td><p>3.3</p></td><td><p>5.89</p></td><td><p>1.3</p></td><td><p>2.50</p></td></tr><tr><td><p>3.0</p></td><td><p>5.59</p></td><td><p>1.2</p></td><td><p>2.15</p></td></tr><tr><td><p>2.8</p></td><td><p>5.36</p></td><td><p>1.1</p></td><td><p>1.78</p></td></tr><tr><td><p>2.6</p></td><td><p>5.10</p></td><td><p>1.0</p></td><td><p>1.35</p></td></tr><tr><td><p>2.4</p></td><td><p>4.81</p></td><td><p>0.9</p></td><td><p>0.88</p></td></tr><tr><td><p>2.2</p></td><td><p>4.50</p></td><td><p>0.8</p></td><td><p>0.40</p></td></tr></tbody></table>",
+        "table_position": [
+            27183,
+            28446
+        ],
+        "pre_content": "<p>注：等效孔口流量系数为 0.98。</p><p>表C-3 增压压力为5.6MPa\n(表压)时七氟丙烷灭火系统喷头</p><p>等效孔口单位面积喷射率</p>",
+        "post_content": "<p>注：等效孔口流量系数为 0.98。</p><p>附录D 喷头规格和等效孔口面积</p><p>喷头规格和等效孔口面积见表D。</p><p>表D 喷头规格和等效孔口面积</p>",
+        "table_index": "表C-3",
+        "table_name": "增压压力为5.6MPa (表压)时七氟丙烷灭火系统喷头等效孔口单位面积喷射率",
+        "notes": "注：等效孔口流量系数为 0.98。"
+    },
+    {
+        "html": "<table><colgroup><col/><col/></colgroup><tbody><tr><td><p>喷头规格代号</p></td><td><p>等效孔口面积(cm²)</p></td></tr><tr><td><p>8</p></td><td><p>0.3168</p></td></tr><tr><td><p>9</p></td><td><p>0.4006</p></td></tr><tr><td><p>10</p></td><td><p>0.4948</p></td></tr><tr><td><p>11</p></td><td><p>0.5987</p></td></tr><tr><td><p>12</p></td><td><p>0.7129</p></td></tr><tr><td><p>14</p></td><td><p>0.9697</p></td></tr><tr><td><p>16</p></td><td><p>1.267</p></td></tr><tr><td><p>18</p></td><td><p>1.603</p></td></tr><tr><td><p>20</p></td><td><p>1.979</p></td></tr><tr><td><p>22</p></td><td><p>2.395</p></td></tr><tr><td><p>24</p></td><td><p>2.850</p></td></tr><tr><td><p>26</p></td><td><p>3.345</p></td></tr><tr><td><p>28</p></td><td><p>3.879</p></td></tr></tbody></table>",
+        "table_position": [
+            28540,
+            29408
+        ],
+        "pre_content": "<p>注：等效孔口流量系数为 0.98。</p><p>附录D 喷头规格和等效孔口面积</p><p>喷头规格和等效孔口面积见表D。</p><p>表D 喷头规格和等效孔口面积</p>",
+        "post_content": "<p>注：扩充喷头规格，应以等效孔口的单孔直径0.79375 mm\n的倍数设置。</p><p>附录E IG541 混合气体灭火系统管道</p><p>压力系数和密度系数</p><p>IG541 混合气体灭火系统管道压力系数和密度系数见表\nE-1、 表 E-2。</p><p>表E-1 一级充压(15.0MPa)IG541 混合气体灭火系统的</p><p>管道压力系数和密度系数</p>",
+        "table_index": "表D",
+        "table_name": "喷头规格和等效孔口面积",
+        "notes": "注：等效孔口流量系数为 0.98。"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/></colgroup><tbody><tr><td><p>压力(MPa,绝对压力)</p></td><td><p>Y(10-1MPa ·kg/m³)</p></td><td><p>Z</p></td></tr><tr><td><p>3.7</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>3.6</p></td><td><p>61</p></td><td><p>0.0366</p></td></tr><tr><td><p>3.5</p></td><td><p>120</p></td><td><p>0.0746</p></td></tr><tr><td><p>3.4</p></td><td><p>177</p></td><td><p>0.114</p></td></tr><tr><td><p>3.3</p></td><td><p>232</p></td><td><p>0.153</p></td></tr><tr><td><p>3.2</p></td><td><p>284</p></td><td><p>0.194</p></td></tr><tr><td><p>3.1</p></td><td><p>335</p></td><td><p>0.237</p></td></tr><tr><td><p>3.0</p></td><td><p>383</p></td><td><p>0.277</p></td></tr><tr><td><p>2.9</p></td><td><p>429</p></td><td><p>0.319</p></td></tr><tr><td><p>2.8</p></td><td><p>474</p></td><td><p>0.363</p></td></tr><tr><td><p>2.7</p></td><td><p>516</p></td><td><p>0.409</p></td></tr><tr><td><p>2.6</p></td><td><p>557</p></td><td><p>0.457</p></td></tr><tr><td><p>2.5</p></td><td><p>596</p></td><td><p>0.505</p></td></tr><tr><td><p>2.4</p></td><td><p>633</p></td><td><p>0.552</p></td></tr><tr><td><p>2.3</p></td><td><p>668</p></td><td><p>0.601</p></td></tr><tr><td><p>2.2</p></td><td><p>702</p></td><td><p>0.653</p></td></tr><tr><td><p>2.1</p></td><td><p>734</p></td><td><p>0.708</p></td></tr><tr><td><p>2.0</p></td><td><p>764</p></td><td><p>0.766</p></td></tr></tbody></table>",
+        "table_position": [
+            29606,
+            31198
+        ],
+        "pre_content": "<p>附录E IG541 混合气体灭火系统管道</p><p>压力系数和密度系数</p><p>IG541 混合气体灭火系统管道压力系数和密度系数见表\nE-1、 表 E-2。</p><p>表E-1 一级充压(15.0MPa)IG541 混合气体灭火系统的</p><p>管道压力系数和密度系数</p>",
+        "post_content": "<p>表E-2 二级充压(20.0MPa)IG541 混合气体灭火系统的</p><p>管道压力系数和密度系数</p>",
+        "table_index": "表E-1",
+        "table_name": "一级充压(15.0MPa)IG541 混合气体灭火系统的管道压力系数和密度系数",
+        "notes": ""
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/></colgroup><tbody><tr><td><p>压力(MPa,绝对压力)</p></td><td><p>Y(10-1MPa ·kg/m³)</p></td><td><p>Z</p></td></tr><tr><td><p>4.6</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>4.5</p></td><td><p>75</p></td><td><p>0.0284</p></td></tr><tr><td><p>4.4</p></td><td><p>148</p></td><td><p>0.0561</p></td></tr><tr><td><p>4.3</p></td><td><p>219</p></td><td><p>0.0862</p></td></tr><tr><td><p>4.2</p></td><td><p>288</p></td><td><p>0.114</p></td></tr><tr><td><p>4.1</p></td><td><p>355</p></td><td><p>0.144</p></td></tr><tr><td><p>4.0</p></td><td><p>420</p></td><td><p>0.174</p></td></tr><tr><td><p>3.9</p></td><td><p>483</p></td><td><p>0.206</p></td></tr><tr><td><p>3.8</p></td><td><p>544</p></td><td><p>0.236</p></td></tr><tr><td><p>3.7</p></td><td><p>604</p></td><td><p>0.269</p></td></tr><tr><td><p>3.6</p></td><td><p>661</p></td><td><p>0.301</p></td></tr><tr><td><p>3.5</p></td><td><p>717</p></td><td><p>0.336</p></td></tr><tr><td><p>3.4</p></td><td><p>770</p></td><td><p>0.370</p></td></tr><tr><td><p>3.3</p></td><td><p>822</p></td><td><p>0.405</p></td></tr><tr><td><p>3.2</p></td><td><p>872</p></td><td><p>0.439</p></td></tr><tr><td><p>3.08</p></td><td><p>930</p></td><td><p>0.483</p></td></tr><tr><td><p>2.94</p></td><td><p>995</p></td><td><p>0.539</p></td></tr><tr><td><p>2.8</p></td><td><p>1056</p></td><td><p>0.595</p></td></tr><tr><td><p>2.66</p></td><td><p>1114</p></td><td><p>0.652</p></td></tr><tr><td><p>2.52</p></td><td><p>1169</p></td><td><p>0.713</p></td></tr><tr><td><p>2.38</p></td><td><p>1221</p></td><td><p>0.778</p></td></tr><tr><td><p>2.24</p></td><td><p>1269</p></td><td><p>0.847</p></td></tr><tr><td><p>2.1</p></td><td><p>1314</p></td><td><p>0.918</p></td></tr></tbody></table>",
+        "table_position": [
+            31259,
+            33259
+        ],
+        "pre_content": "<p>表E-2 二级充压(20.0MPa)IG541 混合气体灭火系统的</p><p>管道压力系数和密度系数</p>",
+        "post_content": "<p>附录F IG541 混合气体灭火系统喷头</p><p>等效孔口单位面积喷射率</p><p>IG541 混合气体灭火系统喷头等效孔口单位面积喷射率见表\nF-1 、表 F-2。</p><p>表F-1 一级充压(15.0MPa)IG541\n混合气体灭火系统喷头</p><p>等效孔口单位面积喷射率</p>",
+        "table_index": "表E-2",
+        "table_name": "二级充压(20.0MPa)IG541 混合气体灭火系统的管道压力系数和密度系数",
+        "notes": ""
+    },
+    {
+        "html": "<table><colgroup><col/><col/></colgroup><tbody><tr><td><p>喷头入口压力(MPa,绝对压力)</p></td><td><p>喷射率[kg/(s ·cm²]</p></td></tr><tr><td><p>3.7</p></td><td><p>0.97</p></td></tr><tr><td><p>3.6</p></td><td><p>0.94</p></td></tr><tr><td><p>3.5</p></td><td><p>0.91</p></td></tr><tr><td><p>3.4</p></td><td><p>0.88</p></td></tr><tr><td><p>3.3</p></td><td><p>0.85</p></td></tr><tr><td><p>3.2</p></td><td><p>0.82</p></td></tr><tr><td><p>3.1</p></td><td><p>0.79</p></td></tr><tr><td><p>3.0</p></td><td><p>0.76</p></td></tr><tr><td><p>2.9</p></td><td><p>0.73</p></td></tr><tr><td><p>2.8</p></td><td><p>0.70</p></td></tr><tr><td><p>2.7</p></td><td><p>0.67</p></td></tr><tr><td><p>2.6</p></td><td><p>0.64</p></td></tr><tr><td><p>2.5</p></td><td><p>0.62</p></td></tr><tr><td><p>2.4</p></td><td><p>0.59</p></td></tr><tr><td><p>2.3</p></td><td><p>0.56</p></td></tr><tr><td><p>2.2</p></td><td><p>0.53</p></td></tr><tr><td><p>2.1</p></td><td><p>0.51</p></td></tr><tr><td><p>2.0</p></td><td><p>0.48</p></td></tr></tbody></table>",
+        "table_position": [
+            33417,
+            34576
+        ],
+        "pre_content": "<p>附录F IG541 混合气体灭火系统喷头</p><p>等效孔口单位面积喷射率</p><p>IG541 混合气体灭火系统喷头等效孔口单位面积喷射率见表\nF-1 、表 F-2。</p><p>表F-1 一级充压(15.0MPa)IG541\n混合气体灭火系统喷头</p><p>等效孔口单位面积喷射率</p>",
+        "post_content": "<p>注：等效孔口流量系数为 0.98。</p><p>表F-2 二级充压(20.0MPa)IG541\n混合气体灭火系统喷头</p><p>等效孔口单位面积喷射率</p>",
+        "table_index": "表F-1",
+        "table_name": "一级充压(15.0MPa)IG541 混合气体灭火系统喷头",
+        "notes": ""
+    },
+    {
+        "html": "<table><colgroup><col/><col/></colgroup><tbody><tr><td><p>喷头入口压力(MPa,绝对压力)</p></td><td><p>喷射率[kg/(s ·cm²]</p></td></tr><tr><td><p>4.6</p></td><td><p>1.21</p></td></tr><tr><td><p>4.5</p></td><td><p>1.18</p></td></tr><tr><td><p>4.4</p></td><td><p>1.15</p></td></tr><tr><td><p>4.3</p></td><td><p>1.12</p></td></tr><tr><td><p>4.2</p></td><td><p>1.09</p></td></tr><tr><td><p>4.1</p></td><td><p>1.06</p></td></tr><tr><td><p>4.0</p></td><td><p>1.03</p></td></tr><tr><td><p>3.9</p></td><td><p>1.00</p></td></tr><tr><td><p>3.8</p></td><td><p>0.97</p></td></tr><tr><td><p>3.7</p></td><td><p>0.95</p></td></tr><tr><td><p>3.6</p></td><td><p>0.92</p></td></tr><tr><td><p>3.5</p></td><td><p>0.89</p></td></tr><tr><td><p>3.4</p></td><td><p>0.86</p></td></tr><tr><td><p>3.3</p></td><td><p>0.83</p></td></tr><tr><td><p>3.2</p></td><td><p>0.80</p></td></tr><tr><td><p>3.08</p></td><td><p>0.77</p></td></tr><tr><td><p>2.94</p></td><td><p>0.73</p></td></tr><tr><td><p>2.8</p></td><td><p>0.69</p></td></tr><tr><td><p>2.66</p></td><td><p>0.65</p></td></tr><tr><td><p>2.52</p></td><td><p>0.62</p></td></tr><tr><td><p>2.38</p></td><td><p>0.58</p></td></tr><tr><td><p>2.24</p></td><td><p>0.54</p></td></tr><tr><td><p>2.1</p></td><td><p>0.50</p></td></tr></tbody></table>",
+        "table_position": [
+            34663,
+            36108
+        ],
+        "pre_content": "<p>注：等效孔口流量系数为 0.98。</p><p>表F-2 二级充压(20.0MPa)IG541\n混合气体灭火系统喷头</p><p>等效孔口单位面积喷射率</p>",
+        "post_content": "<p>注：等效孔口流量系数为 0.98。</p><p>附录G 无毒性反应(NO AEL)、\n有毒性反应</p><p>(LOAEL) 浓度和灭火剂技术性能</p><p>无毒性反应(NOAE\nL)、有毒性反应(LOAEL)浓度和灭火剂</p><p>技术性能见表G-1～ 表G-3。</p><p>表G-1 七氟丙烷和IG541 的NOAEL、LOAEL 浓度</p>",
+        "table_index": "表F-2",
+        "table_name": "二级充压(20.0MPa)IG541混合气体灭火系统喷头等效孔口单位面积喷射率",
+        "notes": "等效孔口流量系数为 0.98。"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/></colgroup><tbody><tr><td><p>项 目</p></td><td><p>七氟丙烷</p></td><td><p>IG541</p></td></tr><tr><td><p>N O AE L 浓度</p></td><td><p>9.0%</p></td><td><p>43%</p></td></tr><tr><td><p>LOAEL浓度</p></td><td><p>10.5%</p></td><td><p>52%</p></td></tr></tbody></table>",
+        "table_position": [
+            36295,
+            36622
+        ],
+        "pre_content": "<p>附录G 无毒性反应(NO AEL)、\n有毒性反应</p><p>(LOAEL) 浓度和灭火剂技术性能</p><p>无毒性反应(NOAE\nL)、有毒性反应(LOAEL)浓度和灭火剂</p><p>技术性能见表G-1～ 表G-3。</p><p>表G-1 七氟丙烷和IG541 的NOAEL、LOAEL 浓度</p>",
+        "post_content": "<p>表G-2 七氟丙烷灭火剂技术性能</p>",
+        "table_index": "表G-1",
+        "table_name": "七氟丙烷和IG541 的NOAEL、LOAEL 浓度",
+        "notes": ""
+    },
+    {
+        "html": "<table><colgroup><col/><col/></colgroup><tbody><tr><td><p>项 目</p></td><td><p>技术指标</p></td></tr><tr><td><p>纯度</p></td><td><p>≥99.6%(质量比)</p></td></tr><tr><td><p>酸度</p></td><td><p>≤3ppm(质量比)</p></td></tr><tr><td><p>水含量</p></td><td><p>≤10ppm(质量比)</p></td></tr><tr><td><p>不挥发残留物</p></td><td><p>≤0.01%(质量比)</p></td></tr><tr><td><p>悬浮或沉淀物</p></td><td><p>不可见</p></td></tr></tbody></table>",
+        "table_position": [
+            36647,
+            37083
+        ],
+        "pre_content": "<p>表G-2 七氟丙烷灭火剂技术性能</p>",
+        "post_content": "<p>表G-3 IG541\n混合气体灭火剂技术性能</p>",
+        "table_index": "表G-2",
+        "table_name": "七氟丙烷灭火剂技术性能",
+        "notes": ""
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/><col/><col/></colgroup><tbody><tr><td colspan=\"2\" rowspan=\"2\"><p>灭火剂名称</p></td><td colspan=\"4\"><p>主要技术指标</p></td></tr><tr><td>纯度(体积比)</td><td><p>比例(%)</p></td><td><p>氧含量</p></td><td><p>水含量</p></td></tr><tr><td rowspan=\"3\"><p>IG541</p></td><td><p>Ar</p></td><td><p>&gt;99.99%</p></td><td><p>40士4</p></td><td><p>&lt;3ppm</p></td><td><p>&lt;4ppm</p></td></tr><tr><td><p>N₂</p></td><td><p>&gt;99.99%</p></td><td><p>52士4</p></td><td><p>&lt;3ppm</p></td><td><p>&lt;5ppm</p></td></tr><tr><td><p>CO2</p></td><td><p>&gt;99.5%</p></td><td><p>8±1.0</p></td><td><p>&lt;10ppm</p></td><td><p>&lt;10ppm</p></td></tr><tr><td colspan=\"2\"><p>灭火剂名称</p></td><td colspan=\"2\"><p>其他成分最大含量(ppm)</p></td><td colspan=\"2\"><p>悬浮物或沉淀物</p></td></tr><tr><td rowspan=\"3\"><p>IG541</p></td><td><p>Ar</p></td><td colspan=\"2\" rowspan=\"3\"><p>&lt;10</p></td><td colspan=\"2\" rowspan=\"3\"><p>—</p></td></tr><tr><td><p>N₂</p></td></tr><tr><td><p>COz</p></td></tr></tbody></table>",
+        "table_position": [
+            37114,
+            38212
+        ],
+        "pre_content": "<p>表G-3 IG541\n混合气体灭火剂技术性能</p>",
+        "post_content": "<p>本规范用词说明</p><p>1 为便于在执行本规范条文时区别对待，对要求严格程度不\n同的用词说明如下：</p><p>1)表示很严格，非这样做不可的用词：</p><p>正面词采用“必须”,反面词采用“严禁”。</p><p>2)表示严格，在正常情况下均应这样做的用词：</p><p>正面词采用“应”,反面词采用“不应”或“不得”。</p><p>3) 表示允许稍有选择，在条件许可时首先应这样做的用词：\n正面词采用“宜”,反面词采用“不宜”;</p><p>表示有选择，在一定条件下可以这样做的用词，采用“可”。</p><p>2 本规范中指明应按其他有关标准、规范执行的写法为“应\n符合……的规定”或“应按……执行”。</p><p>中华人民共和国国家标准\n气体灭火系统设计规范</p><p>GB 50370-2005</p><p>条 文 说\n明</p><p>目 次</p><p><span class=\"anchor\" id=\"bookmark45\"></span>1\n总 则 (41)</p><p>2 术 语 和 符 号 (44)</p>",
+        "table_index": "表G-3",
+        "table_name": "IG541混合气体灭火剂技术性能",
+        "notes": ""
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/></colgroup><tbody><tr><td><p>规格 (mm)</p></td><td><p>20</p></td><td><p>25</p></td><td><p>32</p></td><td><p>40</p></td><td><p>50</p></td><td><p>65</p></td><td><p>80</p></td><td><p>法兰 100</p></td><td><p>法兰 125</p></td></tr><tr><td><p>当量长搜</p><p>(m)</p></td><td><p>0.67</p></td><td><p>0.85</p></td><td><p>1.13</p></td><td><p>1.31</p></td><td><p>1.68</p></td><td><p>2.01</p></td><td><p>2.50</p></td><td><p>1.70</p></td><td><p>2、10</p></td></tr></tbody></table>",
+        "table_position": [
+            55137,
+            55749
+        ],
+        "pre_content": "<p>失计算基本公式和阻力平方区的尼古拉茨公式，建立了本规范中\n的七氟丙烷管流的计算方法。</p><p>将这一计算方法转换为对卤代烷1211的计算，与美国《卤代烷\n1211灭火系统标准》NFPA 12B和英国《室内灭火装置与设备实施规 范 》BS 5306\n上的计算进行校核，得到基本一致的结果。</p><p>本款中所列式(3.3.15-5)和图2用于镀锌钢管七氟丙烷管流\n的阻力损失计算；当系统管道采用不锈钢管时，其阻力损失计算可\n参考使用。</p><p>有关管件的局部阻力损失当量长度见表1～表3.可供设计参 考使用。</p><p>表 1\n螺纹接口弯头局部损失当量长度</p>",
+        "post_content": "<p>表 2\n螺纹接口三通局部损失当量长度</p>",
+        "table_index": "表1",
+        "table_name": "螺纹接口弯头局部损失当量长度",
+        "notes": ""
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/></colgroup><tbody><tr><td><p>规格 (mm)</p></td><td colspan=\"3\"><p>20</p></td><td colspan=\"4\"><p>25</p></td><td colspan=\"2\"><p>32</p></td><td colspan=\"4\"><p>40</p></td><td colspan=\"3\"><p>50</p></td></tr><tr><td rowspan=\"2\"><p>当量长度</p><p>(n)</p></td><td><p>直路</p></td><td colspan=\"2\"><p>支路</p></td><td colspan=\"2\"><p>卢路</p></td><td colspan=\"2\"><p>支路</p></td><td><p>直路</p></td><td><p>支路</p></td><td colspan=\"2\"><p>直路</p></td><td colspan=\"2\"><p>支路</p></td><td colspan=\"2\"><p>在路</p></td><td><p>支路</p></td></tr><tr><td><p>0.27</p></td><td colspan=\"2\"><p>0.85</p></td><td colspan=\"2\"><p>0.34</p></td><td colspan=\"2\"><p>1.07</p></td><td><p>0.46</p></td><td><p>1.4</p></td><td colspan=\"2\"><p>0.52</p></td><td colspan=\"2\"><p>1.65</p></td><td colspan=\"2\"><p>0.67</p></td><td><p>2.上</p></td></tr><tr><td><p>规格 (mm)</p></td><td colspan=\"4\"><p>65</p></td><td colspan=\"4\"><p>80</p></td><td colspan=\"4\"><p>法兰 100</p></td><td colspan=\"4\"><p>法兰 125</p></td></tr><tr><td rowspan=\"2\"><p>当量长度</p><p>(m)</p></td><td colspan=\"2\"><p>点路</p></td><td colspan=\"2\"><p>支路</p></td><td colspan=\"2\"><p>直路</p></td><td colspan=\"2\"><p>支路</p></td><td colspan=\"2\"><p>直路</p></td><td colspan=\"2\"><p>支路</p></td><td colspan=\"2\"><p>直路</p></td><td colspan=\"2\"><p>支路</p></td></tr><tr><td colspan=\"2\"><p>0.82</p></td><td colspan=\"2\"><p>2.5</p></td><td colspan=\"2\"><p>E.01</p></td><td colspan=\"2\"><p>3.1]</p></td><td colspan=\"2\"><p>1.40</p></td><td colspan=\"2\"><p>4.1</p></td><td colspan=\"2\"><p>1.76</p></td><td colspan=\"2\"><p>5.1</p></td></tr></tbody></table>",
+        "table_position": [
+            55776,
+            57589
+        ],
+        "pre_content": "<p>表 2\n螺纹接口三通局部损失当量长度</p>",
+        "post_content": "<p>表 3\n螺纹接口缩径接头局部损失当量长度</p>",
+        "table_index": "表2",
+        "table_name": "螺纹接口三通局部损失当量长度",
+        "notes": ""
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/><col/><col/></colgroup><tbody><tr><td><p>规 格 ( mm )</p></td><td><p>25×20</p></td><td><p>32×25</p></td><td><p>32×20</p></td><td><p>40×32</p></td><td><p>40×25</p></td></tr><tr><td><p>当量长度(m)</p></td><td><p>0.2</p></td><td><p>0.2</p></td><td><p>0.4</p></td><td><p>0.3</p></td><td><p>0.4</p></td></tr><tr><td><p>规 格 ( mm )</p></td><td><p>50×40</p></td><td><p>50×32</p></td><td><p>65×50</p></td><td><p>65×40</p></td><td><p>80×65</p></td></tr><tr><td><p>当量长度(m)</p></td><td><p>0、3</p></td><td><p>0.5</p></td><td><p>0.4</p></td><td><p>0.6</p></td><td><p>0.5</p></td></tr><tr><td><p>规 格 ( mm )</p></td><td><p>80×50</p></td><td><p>法兰 100×80</p></td><td><p>法兰 100×65</p></td><td><p>法兰 125×100</p></td><td><p>法 兰 325×80</p></td></tr><tr><td><p>当量长度(m)</p></td><td><p>0.7</p></td><td><p>0.6</p></td><td><p>0.9</p></td><td><p>0.8</p></td><td><p>1.1</p></td></tr></tbody></table>",
+        "table_position": [
+            57618,
+            58655
+        ],
+        "pre_content": "<p>表 3\n螺纹接口缩径接头局部损失当量长度</p>",
+        "post_content": "<p>62 ·</p><p><span class=\"anchor\" id=\"bookmark50\"></span>3.3.16\n本条的规定，是为了保证七氟丙烷灭火系统的设计质量，\n满足七氟丙烷灭火系统灭火技术要求而设定的 。</p><p>最 小 P、值 是 参 照 实 验 结 果 确 定 的 。</p><p>P≥Pm/2(MPa, 绝 对 压 力 ) , 它 是 对 七 氟 丙 烷 系 统 设 计 通 过\n“简化计算”后精确性的检验；如果不符合，说明设定条件不满足， 应 该 调 整\n重 新 计 算 。</p><p>下面用 一 个实例，介绍七氟丙烷灭火系统设计的计算演算：</p><p>有 一 通讯机房，房高3 . 2m, 长 14 m, 宽7 m, 设 七 氟 丙 烷 灭 火 系\n统 进 行 保 护 ( 引 人 的 部 件 的 有 关 数 据 是 取 用 某 公 司 的\nZYJ-100 系 列产品)。</p><p>1)确定灭火设计浓度。</p><p>依据本规范中规定，取 C₁=8%。</p><p>2)计算保护空间实际容积。 V=3.2×14×7=313.6(m²)。</p><p>3)计算灭火剂设计用量。</p><p>依据本规范公式(3 . 3 . 14- 1):</p><p>其 中 ，K=1;</p><p>S=0.1269+-0.000513·T</p><p>=0.1269+0.000513×20 -0.13716(m³/kg);</p><p>(kg)。</p>",
+        "table_index": "表3",
+        "table_name": "螺纹接口缩径接头局部损失当量长度",
+        "notes": ""
+    },
+    {
+        "html": "<table><colgroup><col/><col/></colgroup><tbody><tr><td><p>建筑物类型</p></td><td><p>允许压强(Pa)</p></td></tr><tr><td><p>轻型和高层建筑</p></td><td><p>1200</p></td></tr><tr><td><p>标准建筑</p></td><td><p>2400</p></td></tr><tr><td><p>重型和地下建筑</p></td><td><p>4800</p></td></tr></tbody></table>",
+        "table_position": [
+            62316,
+            62625
+        ],
+        "pre_content": "<p>3.4 IG541 混 合 气 体 灭 火 系 统</p><p>3.4.6 泄 压 口 面 积 是 该 防 护 区 采 用 的 灭 火 剂 喷 放 速 率 及\n防 护 区 围护结构承受内压的允许压强的函数。喷放速率小，允许压强大，\n则泄压口面积小；反之，则泄压口面积大。泄压口面积可通过计算 得 出 。 由\n于IG541 灭 火 系 统 在 喷 放 过 程 中 ， 初 始 喷 放 压 力 高 于 平</p><p>均流量的喷放压力约1倍，故推算结果是，初始喷放的峰值流量约\n是平均流量的 √ 2倍。因此，条文中的计算公式是按平均流量的 √ 2\n倍求出的。</p><p>建筑物的内压允许压强，应由建筑结构设计给出。表4的数 据供参考：</p><p>表4 建筑物的内压允许压强</p>",
+        "post_content": "<p>3.4.7 第3款中，式(3.4.7-3)按系统设计用量完全释放时，以当时\n储瓶内温度和管网管道内平均温度计算 IG541 灭火剂密度而求得。</p><p>3.4.8 管网计算。</p><p>2 式(3 .4 .8- 3)是根据1 . 1 倍平均流量对应喷头容许最小压\n力下，以及释放近95%的设计用量，管网末端压力接近0 . 5MPa\n(表压)时，它们的末端流速皆小于临界流速而求得的。</p><p>计算选用时，在选用范围内，下游支管宜偏大选用；喷头接管\n按喷头接口尺寸选用。</p><p>4 式 ( 3 .4 . 8 - 4 ) 是 以 释 放 9 5 % 的 设 计 用 量 的 一 半 时 的\n系 统 状况，按绝热过程求出的。</p><p>5 减压孔板后的压力，应首选临界落压比进行计算，当由此\n计算出的喷头工作压力未能满足第3 . 4 . 9条的规定时，可改选落\n压比，但应在本款规定范围内选用。</p><p>6 式(3 .4 .8-6)是根据亚临界压差流量计算公式，即</p><p>其 中 T₁ 以 初始温度代入而求得。</p><p>Q 式的推导，是设定 IG541 喷放的系统流程为绝热过程，得</p><p>求取孔口和孔口前两截面的方程式，并以i=C,T+-APv 代入，得</p><p>相 对 于w₂,w₁ 相当小，从而忽略w² 项，得</p><p>又 △i=C(T₂-T₁)</p><p>最 终 即 可 求 出 Q 式 。</p><p>以上各式中，符号的含义如下： Q— 减 压 孔 板 气 休 流 量 ；</p><p>μ — — 减压孔板流量系数； F—— 减 压 孔 板 孔 口 面 积 ；</p>",
+        "table_index": "表4",
+        "table_name": "建筑物的内压允许压强",
+        "notes": ""
+    }
+]

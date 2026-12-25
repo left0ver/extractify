@@ -1,0 +1,186 @@
+[
+    {
+        "id": 1,
+        "section": "未知章节",
+        "table_name": "无",
+        "html": "<table style=\"width:77%;\">\n<colgroup>\n<col style=\"width: 28%\"/>\n<col style=\"width: 12%\"/>\n<col style=\"width: 12%\"/>\n<col style=\"width: 12%\"/>\n<col style=\"width: 11%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>主要起草人：张清林</td>\n<td>\n<p>秘义行</p>\n</td>\n<td>\n<p>胡 晨</p>\n</td>\n<td>\n<p>白殿涛</p>\n</td>\n<td style=\"text-align: right;\">王宝伟</td>\n</tr>\n<tr>\n<td>\n<p>王万钢</p>\n</td>\n<td>\n<p>智会强</p>\n</td>\n<td>\n<p>侯建萍</p>\n</td>\n<td>\n<p>董增强</p>\n</td>\n<td style=\"text-align: right;\">熊慧明</td>\n</tr>\n<tr>\n<td>\n<p>刘玉身</p>\n</td>\n<td>\n<p>蒋 玲</p>\n</td>\n<td>\n<p>郑铁一</p>\n</td>\n<td>\n<p>白晓辉</p>\n</td>\n<td style=\"text-align: right;\">严晓龙</td>\n</tr>\n<tr>\n<td>\n<p>徐康辉</p>\n</td>\n<td>\n<p>陈方明</p>\n</td>\n<td>\n<p>艾红伟</p>\n</td>\n<td>\n<p>杨燕平</p>\n</td>\n<td style=\"text-align: right;\">蒋金辉</td>\n</tr>\n<tr>\n<td>\n<p>曾 勇</p>\n</td>\n<td>\n<p>关大巍</p>\n</td>\n<td></td>\n<td></td>\n<td style=\"text-align: right;\"></td>\n</tr>\n<tr>\n<td>主要审查人：汤晓林</td>\n<td>\n<p>孙伯春</p>\n</td>\n<td>\n<p>宋 波</p>\n</td>\n<td>\n<p>于梦华</p>\n</td>\n<td style=\"text-align: right;\">\n<p>吴文革</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>李向东</p>\n</td>\n<td>\n<p>张晋武</p>\n</td>\n<td>\n<p>魏海臣</p>\n</td>\n<td>\n<p>李德权</p>\n</td>\n<td style=\"text-align: right;\">唐伟兴</td>\n</tr>\n<tr>\n<td>\n<p>云成生</p>\n</td>\n<td>\n<p>李婉芳</p>\n</td>\n<td>\n<p>朱玉贵</p>\n</td>\n<td>\n<p>彭吉兴</p>\n</td>\n<td style=\"text-align: right;\">李艳辉</td>\n</tr>\n<tr>\n<td>\n<p>武守元</p>\n</td>\n<td>\n<p>孙兆海</p>\n</td>\n<td>\n<p>姚 琦</p>\n</td>\n<td>\n<p>高志成</p>\n</td>\n<td style=\"text-align: right;\">\n<p>严 明</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": []
+    },
+    {
+        "id": 2,
+        "section": "4.1.4 设置固定式泡沫灭火系统的储罐区，应配置用于扑救液体\n流散火灾的辅助泡沫枪，泡沫枪的数量及其泡沫混合液连续供给\n时间不应小于表4.1.4的规定。每支辅助泡沫枪的泡沫混合液流\n量不应小于240L/min。",
+        "table_name": "表4.1.4\n泡沫枪数量及其泡沫混合液连续供给时间",
+        "html": "<table style=\"width:85%;\">\n<colgroup>\n<col style=\"width: 27%\"/>\n<col style=\"width: 27%\"/>\n<col style=\"width: 29%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>储罐直径(m)</p>\n</td>\n<td>\n<p>配备泡沫枪数(支)</p>\n</td>\n<td>\n<p>连续供给时间(min)</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>≤10</p>\n</td>\n<td>\n<p>1</p>\n</td>\n<td>\n<p>10</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>&gt;10且≤20</p>\n</td>\n<td>\n<p>1</p>\n</td>\n<td>\n<p>20</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>&gt;20且≤30</p>\n</td>\n<td>\n<p>2</p>\n</td>\n<td>\n<p>20</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>&gt;30且≤40</p>\n</td>\n<td>\n<p>2</p>\n</td>\n<td>\n<p>30</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>&gt;40</p>\n</td>\n<td>\n<p>3</p>\n</td>\n<td>\n<p>30</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": []
+    },
+    {
+        "id": 3,
+        "section": "1\n非水溶性液体储罐液上喷射系统，其泡沫混合液供给强度",
+        "table_name": "表4.2.2-1\n泡沫混合液供给强度和连续供给时间",
+        "html": "<table style=\"width:86%;\">\n<colgroup>\n<col style=\"width: 13%\"/>\n<col style=\"width: 18%\"/>\n<col style=\"width: 18%\"/>\n<col style=\"width: 16%\"/>\n<col style=\"width: 18%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p>系统形式</p>\n</td>\n<td rowspan=\"2\">\n<p>泡沫液种类</p>\n</td>\n<td rowspan=\"2\">\n<p>供给强度 [L/(min ·m²)]</p>\n</td>\n<td colspan=\"2\">\n<p>连续供给时间(min)</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>甲、乙类液体</p>\n</td>\n<td>\n<p>丙类液体</p>\n</td>\n</tr>\n<tr>\n<td rowspan=\"2\">\n<p>固定式 、</p>\n<p>半固定式</p>\n<p>系统</p>\n</td>\n<td>\n<p>蛋白</p>\n</td>\n<td>\n<p>6.0</p>\n</td>\n<td>\n<p>40</p>\n</td>\n<td>\n<p>30</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>氟蛋白、水成膜、 成膜氟蛋白</p>\n</td>\n<td>\n<p>5.0</p>\n</td>\n<td>\n<p>45</p>\n</td>\n<td>\n<p>30</p>\n</td>\n</tr>\n<tr>\n<td rowspan=\"2\">\n<p>移动式系统</p>\n</td>\n<td>\n<p>蛋白、氟蛋白</p>\n</td>\n<td>\n<p>8.0</p>\n</td>\n<td>\n<p>60</p>\n</td>\n<td>\n<p>45</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>水成膜 、 成膜氟蛋白</p>\n</td>\n<td>\n<p>6.5</p>\n</td>\n<td>\n<p>60</p>\n</td>\n<td>\n<p>45</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": [
+            "注：1如果采用大于本表规定的混合液供给强度，混合液连续供给时间可按相应\n的比例缩短，但不得小于本表规定时间的80%。",
+            "2 沸点低于45℃的非水溶性液体，设置泡沫灭火系统的适用性及其泡沫混合\n液供给强度，应由试验确定。",
+            "2 非水溶性液体储罐液下或半液下喷射系统，其泡沫混合液\n供给强度不应小于5.0L/(min ·m²)、 连续供给时间不应小于 40min;",
+            "注：沸点低于45℃的非水溶性液体、储存温度超过50℃或粘度大于40mm²/s 的非\n水溶性液体，液下喷射系统的适用性及其泡沫混合液供给强度，应由试验确 定\n。",
+            "3 水溶性液体和其他对普通泡沫有破坏作用的甲、乙、丙类\n液体储罐液上或半液下喷射系统，其泡沫混合液供给强度和连续\n供给时间不应小于表4.2.2-2的规定。"
+        ]
+    },
+    {
+        "id": 4,
+        "section": "3 水溶性液体和其他对普通泡沫有破坏作用的甲、乙、丙类\n液体储罐液上或半液下喷射系统，其泡沫混合液供给强度和连续\n供给时间不应小于表4.2.2-2的规定。",
+        "table_name": "表4.2.2-2 泡沫混合液供给强度和连续供给时间",
+        "html": "<table style=\"width:86%;\">\n<colgroup>\n<col style=\"width: 46%\"/>\n<col style=\"width: 23%\"/>\n<col style=\"width: 15%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>液体类别</p>\n</td>\n<td>\n<p>供给强度 [1/(min ·m²)]</p>\n</td>\n<td>\n<p>连续供给时间</p>\n<p>(min)</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>丙酮、异丙醇、甲基异丁酮</p>\n</td>\n<td>\n<p>12</p>\n</td>\n<td>\n<p>30</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>甲醇、乙醇、正丁醇、丁酮、 丙烯腈、醋酸乙酯、醋酸丁酯</p>\n</td>\n<td>\n<p>12</p>\n</td>\n<td>\n<p>25</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>含氧添加剂含量体积比大于10%的汽油</p>\n</td>\n<td>\n<p>6</p>\n</td>\n<td>\n<p>40</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": [
+            "注：本表未列出的水溶性液体，其泡沫混合液供给强度和连续供给时间应根据本",
+            "规范附录 A 的规定由试验确定。 ·16 ·"
+        ]
+    },
+    {
+        "id": 5,
+        "section": "1 泡沫产生器的型号及数量，应根据本规范第4.2.1条和第",
+        "table_name": "表4.2.3 泡沫产生器设置数量",
+        "html": "<table style=\"width:85%;\">\n<colgroup>\n<col style=\"width: 34%\"/>\n<col style=\"width: 50%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>储罐直径(m)</p>\n</td>\n<td>\n<p>泡沫产生器设置数量(个)</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>≤10</p>\n</td>\n<td>\n<p>1</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>&gt;10且≤25</p>\n</td>\n<td>\n<p>2</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>&gt;25且≤30</p>\n</td>\n<td>\n<p>3</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>&gt;30且≤35</p>\n</td>\n<td>\n<p>4</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": [
+            "注：对于直径大于35m 且小于50m 的储罐，其横截面积每增加300m²,\n应至少增加 1个泡沫产生器。",
+            "2 当一个储罐所需的泡沫产生器数量大于1个时，宜选用同\n规格的泡沫产生器，且应沿罐周均匀布置；",
+            "3 水溶性液体储罐应设置泡沫缓冲装置。"
+        ]
+    },
+    {
+        "id": 6,
+        "section": "3 泡沫喷射口应安装在高于储罐积水层0.3m 的位置，泡沫\n喷射口的设置数量不应小于表4.2.5的规定。",
+        "table_name": "表4.2.5 泡沫喷射口设置数量",
+        "html": "<table style=\"width:86%;\">\n<colgroup>\n<col style=\"width: 41%\"/>\n<col style=\"width: 43%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>储罐直径(m)</p>\n</td>\n<td>\n<p>喷射口数量(个)</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>≤23</p>\n</td>\n<td>\n<p>1</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>&gt;23且≤33</p>\n</td>\n<td>\n<p>2</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>&gt;33且≤40</p>\n</td>\n<td>\n<p>3</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": [
+            "注：对于直径大于40m 的储罐，其横截面积每增加400m²,\n应至少增加一个泡沫喷 射 口 。"
+        ]
+    },
+    {
+        "id": 7,
+        "section": "4.3.2 非水溶性液体的泡沫混合液供给强度不应小于12.5L/ (min ·m²),\n连续供给时间不应小于30min,单个泡沫产生器的最\n大保护周长应符合表4.3.2的规定。",
+        "table_name": "表4.3.2\n单个泡沫产生器的最大保护周长",
+        "html": "<table style=\"width:85%;\">\n<colgroup>\n<col style=\"width: 37%\"/>\n<col style=\"width: 13%\"/>\n<col style=\"width: 11%\"/>\n<col style=\"width: 22%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>泡沫喷射口设置部位</p>\n</td>\n<td colspan=\"2\">\n<p>堰板离度(m}</p>\n</td>\n<td>\n<p>保护周长(m)</p>\n</td>\n</tr>\n<tr>\n<td rowspan=\"3\">\n<p>罐壁顶部、密封或挡雨板上方</p>\n</td>\n<td>\n<p>软密封</p>\n</td>\n<td>\n<p>≥0.9</p>\n</td>\n<td>\n<p>24</p>\n</td>\n</tr>\n<tr>\n<td rowspan=\"2\">\n<p>机械密封</p>\n</td>\n<td>\n<p>&lt;0.6</p>\n</td>\n<td>\n<p>12</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>≥0.6</p>\n</td>\n<td>\n<p>24</p>\n</td>\n</tr>\n<tr>\n<td rowspan=\"2\">\n<p>金属挡雨板下部</p>\n</td>\n<td colspan=\"2\">\n<p>&lt;0.6</p>\n</td>\n<td>\n<p>18</p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\">\n<p>≥0.6</p>\n</td>\n<td>\n<p>24</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": [
+            "注：当采用从金属挡雨板下部喷射泡沫的方式时，其挡雨板必须是不含任何可燃",
+            "材料的金属板。"
+        ]
+    },
+    {
+        "id": 8,
+        "section": "4.5.2 设有围堰的非水溶性液体流淌火灾场所，其保护面积应按\n围堰包围的地面面积与其中不燃结构占据的面积之差计算，其泡\n沫混合液供给强度与连续供给时间不应小于表4.5.2的规定。",
+        "table_name": "表4.5.2\n泡沫混合液供给强度和连续供给时间",
+        "html": "<table style=\"width:86%;\">\n<colgroup>\n<col style=\"width: 23%\"/>\n<col style=\"width: 23%\"/>\n<col style=\"width: 23%\"/>\n<col style=\"width: 15%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p>泡沫液种类</p>\n</td>\n<td rowspan=\"2\">\n<p>供给强度 [L/(mn ·m²)]</p>\n</td>\n<td colspan=\"2\">\n<p>连续供给时间(min)</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>甲、乙类液体</p>\n</td>\n<td>\n<p>丙类液体</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>蛋白、氟蛋白</p>\n</td>\n<td>\n<p>6.5</p>\n</td>\n<td>\n<p>40</p>\n</td>\n<td>\n<p>30</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>水成膜、成膜氟蛋白</p>\n</td>\n<td>\n<p>6.5</p>\n</td>\n<td>\n<p>30</p>\n</td>\n<td>\n<p>20</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": []
+    },
+    {
+        "id": 9,
+        "section": "4.5.3\n当甲、乙、丙类液体泄漏导致的室外流淌火灾场所设置泡\n沫枪、泡沫炮系统时，应根据保护场所的具体情况确定最大流淌面\n积，其泡沫混合液供给强度和连续供给时间不应小于表4.5.3的 规 定 。",
+        "table_name": "表4.5.3\n泡沫混合液供给强度和连续供给时间",
+        "html": "<table style=\"width:85%;\">\n<colgroup>\n<col style=\"width: 23%\"/>\n<col style=\"width: 20%\"/>\n<col style=\"width: 20%\"/>\n<col style=\"width: 20%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>泡沫液种类</p>\n</td>\n<td>\n<p>供给强度 [L/(min ·m²)]</p>\n</td>\n<td>\n<p>连续供给时间</p>\n<p>(min)</p>\n</td>\n<td>\n<p>液体种类</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>蛋白、氟蛋白</p>\n</td>\n<td>\n<p>6.5</p>\n</td>\n<td>\n<p>15</p>\n</td>\n<td rowspan=\"2\">\n<p>非水溶性液体</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>水成膜、成膜氟蛋白</p>\n</td>\n<td>\n<p>5.0</p>\n</td>\n<td>\n<p>15</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>抗溶泡沫</p>\n</td>\n<td>\n<p>12</p>\n</td>\n<td>\n<p>15</p>\n</td>\n<td>\n<p>水溶性液体</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": []
+    },
+    {
+        "id": 10,
+        "section": "5.2.5\n设置固定式中倍数泡沫灭火系统的油罐区，宜设置低倍数\n泡沫枪，并应符合本规范第4.1.4条的规定；当设置中倍数泡沫枪\n时，其数量与连续供给时间，不应小于表5.2.5的规定。泡沫消火\n栓的设置应符合本规范第4.1.8条的规定。",
+        "table_name": "表5.2.5\n中倍数泡沫枪数量和连续供给时间",
+        "html": "<table style=\"width:85%;\">\n<colgroup>\n<col style=\"width: 18%\"/>\n<col style=\"width: 20%\"/>\n<col style=\"width: 20%\"/>\n<col style=\"width: 24%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>油罐直径(m)</p>\n</td>\n<td>\n<p>泡沫枪流量(L/s)</p>\n</td>\n<td>\n<p>泡沫枪数量(支)</p>\n</td>\n<td>\n<p>连续供给时间(min)</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>≤10</p>\n</td>\n<td>\n<p>3</p>\n</td>\n<td>\n<p>1</p>\n</td>\n<td>\n<p>10</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>&gt;10且≤20</p>\n</td>\n<td>\n<p>3</p>\n</td>\n<td>\n<p>1</p>\n</td>\n<td>\n<p>20</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>&gt;20且≤30</p>\n</td>\n<td>\n<p>3</p>\n</td>\n<td>\n<p>2</p>\n</td>\n<td>\n<p>20</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>&gt;30且≤40</p>\n</td>\n<td>\n<p>3</p>\n</td>\n<td>\n<p>2</p>\n</td>\n<td>\n<p>30</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>&gt;40</p>\n</td>\n<td>\n<p>3</p>\n</td>\n<td>\n<p>3</p>\n</td>\n<td>\n<p>30</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": []
+    },
+    {
+        "id": 11,
+        "section": "6.2.5\n泡沫的淹没时间不应超过表6.2.5的规定。系统自接到",
+        "table_name": "无",
+        "html": "<table style=\"width:86%;\">\n<colgroup>\n<col style=\"width: 27%\"/>\n<col style=\"width: 27%\"/>\n<col style=\"width: 29%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>可燃物</p>\n</td>\n<td>\n<p>高倍数泡沫灭火系统 单独使用</p>\n</td>\n<td>\n<p>高倍数泡沫灭火系统</p>\n<p>与自动喷水灭火系统</p>\n<p>联合使用</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>闪点不超过40℃的非 水溶性液体</p>\n</td>\n<td>\n<p>2</p>\n</td>\n<td>\n<p>3</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>闪点超过40℃的非水 溶性液体</p>\n</td>\n<td>\n<p>3</p>\n</td>\n<td>\n<p>4</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": [
+            "注：水溶性液体的淹没时间应由试验确定。"
+        ]
+    },
+    {
+        "id": 12,
+        "section": "7.2.2\n当保护非水溶性液体时，其泡沫混合液供给强度不应小于\n表7.2.2的规定；当保护水溶性液体时，其混合液供给强度和连续\n供给时间应由试验确定。",
+        "table_name": "表7.2.2 泡沫混合液供给强度",
+        "html": "<table style=\"width:85%;\">\n<colgroup>\n<col style=\"width: 27%\"/>\n<col style=\"width: 27%\"/>\n<col style=\"width: 29%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>泡沫液种类</p>\n</td>\n<td>\n<p>喷头设置高度(m)</p>\n</td>\n<td>\n<p>泡沫混合液供给强度 [L/(min ·m²)]</p>\n</td>\n</tr>\n<tr>\n<td rowspan=\"2\">\n<p>蛋白、氟蛋白</p>\n</td>\n<td>\n<p>≤10</p>\n</td>\n<td>\n<p>8</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>&gt;10</p>\n</td>\n<td>\n<p>10</p>\n</td>\n</tr>\n<tr>\n<td rowspan=\"2\">\n<p>水成膜、成膜氟蛋白</p>\n</td>\n<td>\n<p>≤10</p>\n</td>\n<td>\n<p>6.5</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>&gt;10</p>\n</td>\n<td>\n<p>8</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": []
+    },
+    {
+        "id": 13,
+        "section": "3 管道压力损失系数可按表9.2.5-1取值； 表9.2.5-1 管道压力损失系数",
+        "table_name": "无",
+        "html": "<table style=\"width:86%;\">\n<colgroup>\n<col style=\"width: 39%\"/>\n<col style=\"width: 46%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>管 径(mm)</p>\n</td>\n<td>\n<p>管道压力损失系数C</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>100</p>\n</td>\n<td>\n<p>12.920</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>150</p>\n</td>\n<td>\n<p>2.140</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": []
+    },
+    {
+        "id": 14,
+        "section": "4 泡沫管道上的阀门和部分管件的当量长度可按表9 . 2 . 5- 2",
+        "table_name": "表9.2.5-2\n泡沫管道上阀门和部分管件的当量长度(m)",
+        "html": "<table style=\"width:86%;\">\n<colgroup>\n<col style=\"width: 30%\"/>\n<col style=\"width: 13%\"/>\n<col style=\"width: 13%\"/>\n<col style=\"width: 13%\"/>\n<col style=\"width: 13%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>公称直径 (mm)</p>\n<p>管件种类</p>\n</td>\n<td>\n<p>150</p>\n</td>\n<td>\n<p>200</p>\n</td>\n<td>\n<p>250</p>\n</td>\n<td>\n<p>300</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>闸阀</p>\n</td>\n<td>\n<p>1.25</p>\n</td>\n<td>\n<p>1.50</p>\n</td>\n<td>\n<p>1.75</p>\n</td>\n<td>\n<p>2.00</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>90°弯头</p>\n</td>\n<td>\n<p>4.25</p>\n</td>\n<td>\n<p>5.00</p>\n</td>\n<td>\n<p>6.75</p>\n</td>\n<td>\n<p>8.00</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>旋启式逆止阀</p>\n</td>\n<td>\n<p>12.00</p>\n</td>\n<td>\n<p>15.25</p>\n</td>\n<td>\n<p>20.50</p>\n</td>\n<td>\n<p>24.50</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": []
+    },
+    {
+        "id": 15,
+        "section": "3.2.1\n本条按泡沫喷射方式规定了非水溶性甲、乙、丙类液体储\n罐低倍数泡沫液的选择。",
+        "table_name": "表 1\n低倍数泡沫的灭火性能级别与抗烧水平",
+        "html": "<table style=\"width:86%;\">\n<colgroup>\n<col style=\"width: 16%\"/>\n<col style=\"width: 13%\"/>\n<col style=\"width: 13%\"/>\n<col style=\"width: 13%\"/>\n<col style=\"width: 13%\"/>\n<col style=\"width: 13%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p>灭火性能级别</p>\n</td>\n<td rowspan=\"2\">\n<p>抗烧水平</p>\n</td>\n<td colspan=\"2\">\n<p>缓施加泡沫试验</p>\n</td>\n<td colspan=\"2\">\n<p>强施加泡沫试验</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>最大灭火 时间</p>\n<p>(min)</p>\n</td>\n<td>\n<p>最小抗烧 时间</p>\n<p>(min)</p>\n</td>\n<td>\n<p>最大灭火 时间</p>\n<p>(min)</p>\n</td>\n<td>\n<p>最小抗烧 时间</p>\n<p>(min)</p>\n</td>\n</tr>\n<tr>\n<td rowspan=\"4\">\n<p>I</p>\n</td>\n<td>\n<p>A</p>\n</td>\n<td colspan=\"2\">\n<p>不做此项试验</p>\n</td>\n<td>\n<p>3</p>\n</td>\n<td>\n<p>10</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>B</p>\n</td>\n<td>\n<p>5</p>\n</td>\n<td>\n<p>15</p>\n</td>\n<td>\n<p>3</p>\n</td>\n<td rowspan=\"3\">\n<p>不做</p>\n<p>此项试验</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>C</p>\n</td>\n<td>\n<p>5</p>\n</td>\n<td>\n<p>10</p>\n</td>\n<td>\n<p>3</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>D</p>\n</td>\n<td>\n<p>5</p>\n</td>\n<td>\n<p>5</p>\n</td>\n<td>\n<p>3</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": []
+    },
+    {
+        "id": 16,
+        "section": "3.4.6 管线式比例混合器工作流量范围小(参见表2),压力损失\n大(约为进口压力的1/3),通常用于移动式或半固定式泡沫灭火\n系统。本条是依据有关试验制定的。",
+        "table_name": "表 2\n国产管线式比例混合器主要规格及其性能参数",
+        "html": "<table style=\"width:86%;\">\n<colgroup>\n<col style=\"width: 11%\"/>\n<col style=\"width: 20%\"/>\n<col style=\"width: 53%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>型号</p>\n</td>\n<td>\n<p>进口压力(MPa)</p>\n</td>\n<td>\n<p>出口压力0.7MPa时的泡沫混合液流量(L/s)</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>PHF3</p>\n</td>\n<td>\n<p>0.6～1.2</p>\n</td>\n<td>\n<p>3</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>PHF4</p>\n</td>\n<td>\n<p>0.6～1.2</p>\n</td>\n<td>\n<p>3.75</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>PHF8</p>\n</td>\n<td>\n<p>0.6～1.2</p>\n</td>\n<td>\n<p>7.5</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>PHF16</p>\n</td>\n<td>\n<p>0.6～1.2</p>\n</td>\n<td>\n<p>15</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": []
+    },
+    {
+        "id": 17,
+        "section": "5 泡沫产生器设置在外浮顶储罐密封的上方，其密封玻璃不",
+        "table_name": "表3\n图4中的主要尺寸(mm)",
+        "html": "<table style=\"width:86%;\">\n<colgroup>\n<col style=\"width: 17%\"/>\n<col style=\"width: 17%\"/>\n<col style=\"width: 17%\"/>\n<col style=\"width: 17%\"/>\n<col style=\"width: 16%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>型 号</p>\n</td>\n<td>\n<p>PC4</p>\n</td>\n<td>\n<p>PC8</p>\n</td>\n<td>\n<p>PC16</p>\n</td>\n<td>\n<p>PC24</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>L</p>\n</td>\n<td>\n<p>1000</p>\n</td>\n<td>\n<p>1000</p>\n</td>\n<td>\n<p>1000</p>\n</td>\n<td>\n<p>1000</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>H</p>\n</td>\n<td>\n<p>180</p>\n</td>\n<td>\n<p>200</p>\n</td>\n<td>\n<p>240</p>\n</td>\n<td>\n<p>280</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": []
+    },
+    {
+        "id": 18,
+        "section": "4.2.2\n本条是依据国内外泡沫灭火试验、灭火案例制定，并参考 了国外相关标准。",
+        "table_name": "表4 试验油品的组分",
+        "html": "<table style=\"width:85%;\">\n<colgroup>\n<col style=\"width: 6%\"/>\n<col style=\"width: 6%\"/>\n<col style=\"width: 14%\"/>\n<col style=\"width: 14%\"/>\n<col style=\"width: 7%\"/>\n<col style=\"width: 6%\"/>\n<col style=\"width: 14%\"/>\n<col style=\"width: 13%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>序号</p>\n</td>\n<td>\n<p>组分</p>\n</td>\n<td>\n<p>质量百分数</p>\n<p>(%)</p>\n</td>\n<td>\n<p>摩尔百分数</p>\n<p>(%)</p>\n</td>\n<td>\n<p>序号</p>\n</td>\n<td>\n<p>组分</p>\n</td>\n<td>\n<p>质量百分数</p>\n<p>(%)</p>\n</td>\n<td>\n<p>摩尔百分数</p>\n<p>(%)</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>1</p>\n</td>\n<td>\n<p>C2</p>\n</td>\n<td>\n<p>0.00</p>\n</td>\n<td>\n<p>0.00</p>\n</td>\n<td>\n<p>7</p>\n</td>\n<td>\n<p>C6</p>\n</td>\n<td>\n<p>26.41</p>\n</td>\n<td>\n<p>27.64</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>2</p>\n</td>\n<td>\n<p>C3</p>\n</td>\n<td>\n<p>0.01</p>\n</td>\n<td>\n<p>0.03</p>\n</td>\n<td>\n<p>8</p>\n</td>\n<td>\n<p>C7</p>\n</td>\n<td>\n<p>29.37</p>\n</td>\n<td>\n<p>26.43</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>3</p>\n</td>\n<td>\n<p>iC4</p>\n</td>\n<td>\n<p>0.05</p>\n</td>\n<td>\n<p>0.08</p>\n</td>\n<td>\n<p>9</p>\n</td>\n<td>\n<p>C8</p>\n</td>\n<td>\n<p>15.47</p>\n</td>\n<td>\n<p>12.22</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>4</p>\n</td>\n<td>\n<p>C4</p>\n</td>\n<td>\n<p>4.11</p>\n</td>\n<td>\n<p>6.38</p>\n</td>\n<td>\n<p>10</p>\n</td>\n<td>\n<p>C9</p>\n</td>\n<td>\n<p>4.56</p>\n</td>\n<td>\n<p>3.21</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>5</p>\n</td>\n<td>\n<p>iC5</p>\n</td>\n<td>\n<p>7.17</p>\n</td>\n<td>\n<p>8.97</p>\n</td>\n<td>\n<p>11</p>\n</td>\n<td>\n<p>C10</p>\n</td>\n<td>\n<p>1.63</p>\n</td>\n<td>\n<p>1,03</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>6</p>\n</td>\n<td>\n<p>C5</p>\n</td>\n<td>\n<p>11.22</p>\n</td>\n<td>\n<p>14.02</p>\n</td>\n<td>\n<p>12</p>\n</td>\n<td>\n<p>C11</p>\n</td>\n<td>\n<p>0.00</p>\n</td>\n<td>\n<p>0.00</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": []
+    },
+    {
+        "id": 19,
+        "section": "6.2.3\n本条是依据国外相关标准及我国灭火试验制定的。",
+        "table_name": "表5\n汽油、煤油、柴油、苯灭火试验数据",
+        "html": "<table style=\"width:86%;\">\n<colgroup>\n<col style=\"width: 12%\"/>\n<col style=\"width: 12%\"/>\n<col style=\"width: 12%\"/>\n<col style=\"width: 12%\"/>\n<col style=\"width: 12%\"/>\n<col style=\"width: 12%\"/>\n<col style=\"width: 8%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>燃液种类</p>\n</td>\n<td>\n<p>燃液用量 (kg)</p>\n</td>\n<td>\n<p>灭火时间</p>\n<p>(s)</p>\n</td>\n<td>\n<p>油池面积 (m²)</p>\n</td>\n<td>\n<p>泡沫厚度</p>\n<p>(m)</p>\n</td>\n<td>\n<p>试验地点</p>\n</td>\n<td>\n<p>备注</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>汽油</p>\n</td>\n<td>\n<p>1200</p>\n</td>\n<td>\n<p>41</p>\n</td>\n<td>\n<p>105</p>\n</td>\n<td>\n<p>1.10</p>\n</td>\n<td>\n<p>天津</p>\n</td>\n<td style=\"text-align: right;\">未复燃</td>\n</tr>\n<tr>\n<td>\n<p>汽油</p>\n</td>\n<td>\n<p>1200</p>\n</td>\n<td>\n<p>42.5</p>\n</td>\n<td>\n<p>105</p>\n</td>\n<td>\n<p>1.13</p>\n</td>\n<td>\n<p>天津</p>\n</td>\n<td style=\"text-align: right;\">未复燃</td>\n</tr>\n<tr>\n<td>\n<p>汽油</p>\n</td>\n<td>\n<p>800</p>\n</td>\n<td>\n<p>40</p>\n</td>\n<td>\n<p>105</p>\n</td>\n<td>\n<p>1.10</p>\n</td>\n<td>\n<p>天津</p>\n</td>\n<td style=\"text-align: right;\">未复燃</td>\n</tr>\n<tr>\n<td>\n<p>汽油</p>\n</td>\n<td>\n<p>480</p>\n</td>\n<td>\n<p>27</p>\n</td>\n<td>\n<p>63</p>\n</td>\n<td>\n<p>1.25</p>\n</td>\n<td>\n<p>乐清</p>\n</td>\n<td style=\"text-align: right;\">未复燃</td>\n</tr>\n<tr>\n<td>\n<p>汽油</p>\n</td>\n<td>\n<p>300</p>\n</td>\n<td>\n<p>18</p>\n</td>\n<td>\n<p>25</p>\n</td>\n<td>\n<p>0.88</p>\n</td>\n<td>\n<p>常州</p>\n</td>\n<td style=\"text-align: right;\">未复燃</td>\n</tr>\n<tr>\n<td>\n<p>航空煤油</p>\n</td>\n<td>\n<p>1000</p>\n</td>\n<td>\n<p>49</p>\n</td>\n<td>\n<p>105</p>\n</td>\n<td>\n<p>1.56</p>\n</td>\n<td>\n<p>天津</p>\n</td>\n<td style=\"text-align: right;\">未复燃</td>\n</tr>\n<tr>\n<td>\n<p>航空煤油</p>\n</td>\n<td>\n<p>1000</p>\n</td>\n<td>\n<p>54</p>\n</td>\n<td>\n<p>105</p>\n</td>\n<td>\n<p>1.71</p>\n</td>\n<td>\n<p>天津</p>\n</td>\n<td>\n<p>未复燃</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>航空煤油</p>\n</td>\n<td>\n<p>1000</p>\n</td>\n<td>\n<p>41</p>\n</td>\n<td>\n<p>105</p>\n</td>\n<td>\n<p>1.33</p>\n</td>\n<td>\n<p>天津</p>\n</td>\n<td>\n<p>未复燃</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>柴油加汽油</p>\n</td>\n<td>\n<p>360+40</p>\n</td>\n<td>\n<p>34</p>\n</td>\n<td>\n<p>50</p>\n</td>\n<td>\n<p>1.88</p>\n</td>\n<td>\n<p>江都</p>\n</td>\n<td>\n<p>未复燃</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>工业苯</p>\n</td>\n<td>\n<p>300</p>\n</td>\n<td>\n<p>25</p>\n</td>\n<td>\n<p>36</p>\n</td>\n<td>\n<p>1.71</p>\n</td>\n<td>\n<p>乐清</p>\n</td>\n<td style=\"text-align: right;\">未复燃</td>\n</tr>\n<tr>\n<td>\n<p>工业苯</p>\n</td>\n<td>\n<p>540</p>\n</td>\n<td>\n<p>34</p>\n</td>\n<td>\n<p>55</p>\n</td>\n<td>\n<p>1.23</p>\n</td>\n<td>\n<p>鞍山</p>\n</td>\n<td style=\"text-align: right;\">未复燃</td>\n</tr>\n<tr>\n<td>\n<p>工业苯</p>\n</td>\n<td>\n<p>450</p>\n</td>\n<td>\n<p>30</p>\n</td>\n<td>\n<p>63</p>\n</td>\n<td>\n<p>1.30</p>\n</td>\n<td>\n<p>乐清</p>\n</td>\n<td>\n<p>未复燃</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>工业苯</p>\n</td>\n<td>\n<p>450</p>\n</td>\n<td>\n<p>29</p>\n</td>\n<td>\n<p>63</p>\n</td>\n<td>\n<p>1.30</p>\n</td>\n<td>\n<p>乐清</p>\n</td>\n<td>\n<p>未复燃</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": []
+    },
+    {
+        "id": 20,
+        "section": "7.4.2\n本条规定了泡沫喷雾系统保护独立变电站的油浸电力变\n压器时的设计参数，主要根据实体试验制定。",
+        "table_name": "表6\n泡沫喷雾系统灭油浸变压器火灾试验结果",
+        "html": "<table style=\"width:86%;\">\n<colgroup>\n<col style=\"width: 32%\"/>\n<col style=\"width: 9%\"/>\n<col style=\"width: 9%\"/>\n<col style=\"width: 9%\"/>\n<col style=\"width: 9%\"/>\n<col style=\"width: 15%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>试验编号</p>\n</td>\n<td>\n<p>1</p>\n</td>\n<td>\n<p>2</p>\n</td>\n<td>\n<p>3</p>\n</td>\n<td>\n<p>4</p>\n</td>\n<td>\n<p>5</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>喷头数量(个)</p>\n</td>\n<td>\n<p>4</p>\n</td>\n<td>\n<p>4</p>\n</td>\n<td>\n<p>4</p>\n</td>\n<td>\n<p>14</p>\n</td>\n<td>\n<p>14</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>喷头雾化角(°)</p>\n</td>\n<td>\n<p>60</p>\n</td>\n<td>\n<p>60</p>\n</td>\n<td>\n<p>60</p>\n</td>\n<td>\n<p>60</p>\n</td>\n<td>\n<p>60</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>喷头安装高度(m)</p>\n</td>\n<td>\n<p>2.9</p>\n</td>\n<td>\n<p>2.0</p>\n</td>\n<td>\n<p>2.0</p>\n</td>\n<td>\n<p>2.0</p>\n</td>\n<td>\n<p>2.0</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>变压器开口数量(个)</p>\n</td>\n<td>\n<p>6</p>\n</td>\n<td>\n<p>6</p>\n</td>\n<td>\n<p>6</p>\n</td>\n<td>\n<p>6</p>\n</td>\n<td>\n<p>6</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>变压器开口直径(mm)</p>\n</td>\n<td>\n<p>460</p>\n</td>\n<td>\n<p>460</p>\n</td>\n<td>\n<p>460</p>\n</td>\n<td>\n<p>800</p>\n</td>\n<td>\n<p>φ800、Φ600、 D400孔各两个</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>油层厚度(mm)</p>\n</td>\n<td>\n<p>50</p>\n</td>\n<td>\n<p>50</p>\n</td>\n<td>\n<p>50</p>\n</td>\n<td>\n<p>70</p>\n</td>\n<td>\n<p>70</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>预燃时间(min:s)</p>\n</td>\n<td>\n<p>3:00</p>\n</td>\n<td>\n<p>3:00</p>\n</td>\n<td>\n<p>3:00</p>\n</td>\n<td>\n<p>3:00</p>\n</td>\n<td>\n<p>4:00</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>泡沫液种类</p>\n</td>\n<td>\n<p>抗溶 水成膜</p>\n</td>\n<td>\n<p>抗溶 水成膜</p>\n</td>\n<td>\n<p>水成膜</p>\n</td>\n<td>\n<p>合成 泡沫</p>\n</td>\n<td>\n<p>合成 泡沫</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>供给强度[L/(min ·m²)]</p>\n</td>\n<td>\n<p>5.4</p>\n</td>\n<td>\n<p>5.4</p>\n</td>\n<td>\n<p>5.4</p>\n</td>\n<td>\n<p>7</p>\n</td>\n<td>\n<p>7</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>90%控火时间(min:s)</p>\n</td>\n<td>\n<p>2:06</p>\n</td>\n<td>\n<p>1:30</p>\n</td>\n<td>\n<p>2:45</p>\n</td>\n<td>\n<p>1:20</p>\n</td>\n<td>\n<p>1:10</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>灭火时间(min:s)</p>\n</td>\n<td>\n<p>4≠42</p>\n</td>\n<td>\n<p>3:11</p>\n</td>\n<td>\n<p>4:13</p>\n</td>\n<td>\n<p>3:20</p>\n</td>\n<td>\n<p>3:04</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": []
+    },
+    {
+        "id": 21,
+        "section": "9.2.3 局部水头损失的计算，英、美、日、德等国家的规范均采用\n当量长度法。目前，现行国家标准《自动喷水灭火系统设计规范》 GB\n50084、《水喷雾灭火系统设计规范》GB 50219、《建筑给水排水 设计规范》GB\n50015等亦采用当量长度法，为和其他规范保持一\n致，本次修订时规定了水管道和泡沫混合液管道的局部水头损失\n宜采用当量长度法计算。",
+        "table_name": "表 7\n局部水头损失当量长度(m)",
+        "html": "<table style=\"width:85%;\">\n<colgroup>\n<col style=\"width: 16%\"/>\n<col style=\"width: 5%\"/>\n<col style=\"width: 5%\"/>\n<col style=\"width: 5%\"/>\n<col style=\"width: 5%\"/>\n<col style=\"width: 5%\"/>\n<col style=\"width: 5%\"/>\n<col style=\"width: 5%\"/>\n<col style=\"width: 5%\"/>\n<col style=\"width: 5%\"/>\n<col style=\"width: 5%\"/>\n<col style=\"width: 5%\"/>\n<col style=\"width: 5%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p>管件名称</p>\n</td>\n<td colspan=\"12\">\n<p>管 件 直 径 ( mm )</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>25</p>\n</td>\n<td>\n<p>32</p>\n</td>\n<td>\n<p>40</p>\n</td>\n<td>\n<p>50</p>\n</td>\n<td>\n<p>70</p>\n</td>\n<td>\n<p>80</p>\n</td>\n<td>\n<p>100</p>\n</td>\n<td>\n<p>125</p>\n</td>\n<td>\n<p>150</p>\n</td>\n<td>\n<p>200</p>\n</td>\n<td>\n<p>250</p>\n</td>\n<td>\n<p>300</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>45°弯头</p>\n</td>\n<td>\n<p>0.3</p>\n</td>\n<td>\n<p>0.3</p>\n</td>\n<td>\n<p>0.6</p>\n</td>\n<td>\n<p>0.6</p>\n</td>\n<td>\n<p>0.9</p>\n</td>\n<td>\n<p>0.9</p>\n</td>\n<td>\n<p>1.2</p>\n</td>\n<td>\n<p>1.5</p>\n</td>\n<td>\n<p>2.1</p>\n</td>\n<td>\n<p>2.7</p>\n</td>\n<td>\n<p>3.3</p>\n</td>\n<td>\n<p>4.0</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>90°弯头</p>\n</td>\n<td>\n<p>0.6</p>\n</td>\n<td>\n<p>0.9</p>\n</td>\n<td>\n<p>1.2</p>\n</td>\n<td>\n<p>1.5</p>\n</td>\n<td>\n<p>1.8</p>\n</td>\n<td>\n<p>2.1</p>\n</td>\n<td>\n<p>3.1</p>\n</td>\n<td>\n<p>3.7</p>\n</td>\n<td>\n<p>4.3</p>\n</td>\n<td>\n<p>5.5</p>\n</td>\n<td>\n<p>6.7</p>\n</td>\n<td>\n<p>8.2</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>90°长弯头</p>\n</td>\n<td>\n<p>0.6</p>\n</td>\n<td>\n<p>0.6</p>\n</td>\n<td>\n<p>0.6</p>\n</td>\n<td>\n<p>0.9</p>\n</td>\n<td>\n<p>1.2</p>\n</td>\n<td>\n<p>1.5</p>\n</td>\n<td>\n<p>1.8</p>\n</td>\n<td>\n<p>2.4</p>\n</td>\n<td>\n<p>2.7</p>\n</td>\n<td>\n<p>4.0</p>\n</td>\n<td>\n<p>4.9</p>\n</td>\n<td>\n<p>5.5</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>三通、四通</p>\n</td>\n<td>\n<p>1.5</p>\n</td>\n<td>\n<p>1.8</p>\n</td>\n<td>\n<p>2.4</p>\n</td>\n<td>\n<p>3.1</p>\n</td>\n<td>\n<p>3.7</p>\n</td>\n<td>\n<p>4.6</p>\n</td>\n<td>\n<p>6.1</p>\n</td>\n<td>\n<p>7.6</p>\n</td>\n<td>\n<p>9.2</p>\n</td>\n<td>\n<p>10.7</p>\n</td>\n<td>\n<p>15.3</p>\n</td>\n<td>\n<p>18.3</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>蝶阀</p>\n</td>\n<td>\n<p>一</p>\n</td>\n<td>\n<p>一</p>\n</td>\n<td>\n<p>一</p>\n</td>\n<td>\n<p>1.8</p>\n</td>\n<td>\n<p>2.1</p>\n</td>\n<td>\n<p>3.1</p>\n</td>\n<td>\n<p>3.7</p>\n</td>\n<td>\n<p>2.7</p>\n</td>\n<td>\n<p>3.1</p>\n</td>\n<td>\n<p>3.7</p>\n</td>\n<td>\n<p>5.8</p>\n</td>\n<td>\n<p>6.4</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>闸阀</p>\n</td>\n<td>\n<p>一</p>\n</td>\n<td>\n<p>一</p>\n</td>\n<td></td>\n<td>\n<p>0.3</p>\n</td>\n<td>\n<p>0.3</p>\n</td>\n<td>\n<p>0.3</p>\n</td>\n<td>\n<p>0.6</p>\n</td>\n<td>\n<p>0.6</p>\n</td>\n<td>\n<p>0.9</p>\n</td>\n<td>\n<p>1.2</p>\n</td>\n<td>\n<p>1.5</p>\n</td>\n<td>\n<p>1.8</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>旋启逆止阀</p>\n</td>\n<td>\n<p>1.5</p>\n</td>\n<td>\n<p>2.1</p>\n</td>\n<td>\n<p>2.7</p>\n</td>\n<td>\n<p>3.4</p>\n</td>\n<td>\n<p>4.3</p>\n</td>\n<td>\n<p>4.9</p>\n</td>\n<td>\n<p>6.7</p>\n</td>\n<td>\n<p>8.3</p>\n</td>\n<td>\n<p>9.8</p>\n</td>\n<td>\n<p>13.7</p>\n</td>\n<td>\n<p>16.8</p>\n</td>\n<td>\n<p>19.8</p>\n</td>\n</tr>\n<tr>\n<td rowspan=\"2\">\n<p>异径接头</p>\n</td>\n<td>\n<p>32</p>\n<p>25</p>\n</td>\n<td>\n<p>40</p>\n<p>32</p>\n</td>\n<td>\n<p>50</p>\n<p>40</p>\n</td>\n<td>\n<p>70</p>\n<p>50</p>\n</td>\n<td>\n<p>90</p>\n<p>70</p>\n</td>\n<td>\n<p>100</p>\n<p>90</p>\n</td>\n<td>\n<p>25</p>\n<p>100</p></td>\n<td>\n<p>50</p>\n<p>125</p>\n</td>\n<td>\n<p>200</p>\n<p>150</p>\n</td>\n<td>\n<p>一</p>\n</td>\n<td></td>\n<td>\n<p>一</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>0.2</p>\n</td>\n<td>\n<p>0.3</p>\n</td>\n<td>\n<p>0.3</p>\n</td>\n<td>\n<p>0.5</p>\n</td>\n<td>\n<p>0.6</p>\n</td>\n<td>\n<p>0.9</p>\n</td>\n<td>\n<p>1.1</p>\n</td>\n<td>\n<p>1.3</p>\n</td>\n<td>\n<p>1.6</p>\n</td>\n<td></td>\n<td>\n<p>一</p>\n</td>\n<td>\n<p>一</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": [
+            "注：表中过滤器当量长度的取值，由生产商提供；当异径接头的出口直径不变而入\n口直径提高1级时，其当量长度应增大0.5倍；提高2级或2级以上时，其当量\n长度应增大1.0倍。",
+            "·111 ·"
+        ]
+    },
+    {
+        "id": 22,
+        "section": "9.2.6 达 西(Darcy) 公式是计算不可压缩液体水头损失的基本公",
+        "table_name": "无",
+        "html": "<table style=\"width:70%;\">\n<colgroup>\n<col style=\"width: 8%\"/>\n<col style=\"width: 61%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td><p>1-</p>\n<p>Rc</p>\n</td>\n<td><p></p>\n<p>1/8 in</p>\n<p>1/4 in 3/8 in 1/2 in 3/4 in</p>\n<p>1 in</p>\n<p>11/4 in- 11/2in</p>\n<p>2in.21/2in 3in31in</p>\n<p></p>\n<p>10 in</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": []
+    },
+    {
+        "id": 23,
+        "section": "9.3 减 压\n措 施",
+        "table_name": "表8 减压孔板的局部阻力系数",
+        "html": "<table style=\"width:85%;\">\n<colgroup>\n<col style=\"width: 16%\"/>\n<col style=\"width: 11%\"/>\n<col style=\"width: 11%\"/>\n<col style=\"width: 11%\"/>\n<col style=\"width: 11%\"/>\n<col style=\"width: 11%\"/>\n<col style=\"width: 11%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>dk/d;</p>\n</td>\n<td>\n<p>0.3</p>\n</td>\n<td>\n<p>0.4</p>\n</td>\n<td>\n<p>0.5</p>\n</td>\n<td>\n<p>0.6</p>\n</td>\n<td>\n<p>0.7</p>\n</td>\n<td>\n<p>0.8</p>\n</td>\n</tr>\n<tr>\n<td></td>\n<td>\n<p>292</p>\n</td>\n<td>\n<p>83.3</p>\n</td>\n<td>\n<p>29.5</p>\n</td>\n<td>\n<p>11.7</p>\n</td>\n<td>\n<p>4.75</p>\n</td>\n<td>\n<p>1.83</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": []
+    }
+]

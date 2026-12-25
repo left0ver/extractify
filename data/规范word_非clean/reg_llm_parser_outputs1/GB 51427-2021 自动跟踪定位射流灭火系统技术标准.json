@@ -1,0 +1,191 @@
+[
+    {
+        "html": "<table><colgroup><col/><col/></colgroup><tbody><tr><td>Appendix A</td><td>Equivalent length chart ……………………(42)</td></tr><tr><td><p>Appendix B</p></td><td><p>Classifications for subprojects and subunits of auto tracking andtargeting jet</p><p>suppression system …………………………(43)</p></td></tr><tr><td><p>Appendix C</p></td><td><p>Construction site quality management</p><p>inspection records ……………………………(44)</p></td></tr><tr><td><p>Appendix D</p></td><td><p>Quality inspection records for auto tracking</p><p>and targeting jet suppression system ……… (45)</p></td></tr><tr><td><p>Appendix E</p></td><td><p>Inspection records for quality control documentation of auto trackingand</p><p>targeting jet suppression system …………… (50)</p></td></tr><tr><td>Appendix F</td><td><p>Acceptance records of auto tracking and</p><p>targeting jet suppression system …………… (51)</p></td></tr><tr><td>Appendix G</td><td><p>Maintenance and inspection items of auto tracking and targetingjet</p><p>suppression system ………………………… (53)</p></td></tr></tbody></table>",
+        "table_position": [
+            5945,
+            7041
+        ],
+        "pre_content": "<p><span class=\"anchor\" id=\"bookmark54\"></span>5.3\nConstruction and installation (22)</p><p><span class=\"anchor\" id=\"bookmark55\"></span>5.4\nSystem pressure testing and flush washing (30)</p><p><span class=\"anchor\" id=\"bookmark56\"></span>5.5\nSystem commissioning (32)</p><p><span class=\"anchor\" id=\"bookmark57\"></span>6\nAcceptance (37)</p><p><span class=\"anchor\" id=\"bookmark58\"></span>7\nMaintenance and management (40)</p>",
+        "post_content": "<p><span class=\"anchor\" id=\"bookmark60\"></span>Explanation of wording in this standard (55)</p><p><span class=\"anchor\" id=\"bookmark61\"></span>List of quoted standards (56)</p><p>Addition: Explanation of provisions\n(57)</p><p>1 总 则</p><p>1.0.1 为合理设计自动跟踪定位射流灭火系统，保证施工质量，\n规范验收和维护管理，减少火灾损失，保护人身和财产安全，制定 本标准。</p><p>1.0.2\n本标准适用于新建、扩建和改建的民用与工业建筑中自动\n跟踪定位射流灭火系统的设计、施工、验收和维护管理。</p><p>本标准不适用于火药、炸药、弹药、火工品工厂及仓库，核电站\n及飞机库等特殊功能建筑中自动跟踪定位射流灭火系统的设计、\n施工、验收和维护管理。</p><p>1.0.3\n自动跟踪定位射流灭火系统的设计、施工、验收和维护管\n理，应密切结合保护对象的功能、火灾特点及系统特性，做到安全\n可靠、技术先进、经济合理。</p><p>1.0.4\n自动跟踪定位射流灭火系统的组件、材料和设备等应选用\n符合国家现行有关标准的产品。</p><p>1.0.5\n自动跟踪定位射流灭火系统的设计、施工、验收和维护管\n理，除应符合本标准外，尚应符合国家现行有关标准的规定。</p><p>2 术语和符号</p><p>2.1 术 语</p><p>2.1.1 自动跟踪定位射流灭火系统 auto tracking and\ntarge-</p><p>ting jet suppression system</p><p>以水为射流介质，利用探测装置对初期火灾进行自动探测、跟\n踪、定位，并运用自动控制方式来实现射流灭火的固定灭火系统，包\n括灭火装置、探测装置、控制装置、水流指示器、模拟末端试水装置\n以及管网、供水设施等主要组件。</p>"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/><col/></colgroup><tbody><tr><td colspan=\"2\"><p>保护场所的火灾危险等级</p></td><td><p>保护场所的 净空高度(m)</p></td><td><p>喷水强度 [L/(min ·m²)]</p></td><td><p>作用面积 (m²)</p></td></tr><tr><td colspan=\"2\"><p>轻危险级</p></td><td rowspan=\"3\"><p>≤25</p></td><td><p>4</p></td><td rowspan=\"3\"><p>300</p></td></tr><tr><td rowspan=\"2\"><p>中危险级</p></td><td><p>I级</p></td><td><p>6</p></td></tr><tr><td><p>Ⅱ 级</p></td><td><p>8</p></td></tr></tbody></table>",
+        "table_position": [
+            10914,
+            11429
+        ],
+        "pre_content": "<p>4.2.2\n自动消防炮灭火系统用于扑救民用建筑内火灾时，单台炮\n的流量不应小于20L/s;\n用于扑救工业建筑内火灾时，单台炮的流\n量不应小于30L/s。</p><p>4.2.3\n喷射型自动射流灭火系统用于扑救轻危险级场所火灾时，\n单台灭火装置的流量不应小于5L/s; 用于扑救中危险级场所火灾\n时，单台灭火装置的流量不应小于10L/s。</p><p>4.2.4\n喷洒型自动射流灭火系统的灭火装置布置应能使射流完\n全覆盖被保护场所及被保护物。系统的设计参数不应低于表</p><p>4.2.4的规定。</p><p>表4.2.4\n喷洒型自动射流灭火系统的设计参数</p>",
+        "post_content": "<p>4.2.5 自动消防炮灭火系统和喷射型自动射流灭火系统灭火装\n置的设计同时开启数量应按2台确定。</p><p>4.2.6 喷洒型自动射流灭火系统灭火装置的设计同时开启数量，\n应按保护场所内任何一点着火时，可能开启射流的灭火装置的最\n大数量确定，且应符合表4.2.6的规定。</p><p>表4.2.6\n喷洒型自动射流灭火系统灭火装置的设计同时开启数量N(台)</p>"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/></colgroup><tbody><tr><td colspan=\"2\" rowspan=\"2\"><p>保护场所的火灾危险等级</p></td><td colspan=\"2\"><p>灭火装置的流量规格(L/s)</p></td></tr><tr><td><p>5</p></td><td><p>10</p></td></tr><tr><td colspan=\"2\"><p>轻危险级</p></td><td><p>4≤N≤6</p></td><td><p>N = 2 或 N = 3</p></td></tr><tr><td rowspan=\"2\"><p>中危险级</p></td><td><p>I级</p></td><td><p>6≤N≤9</p></td><td><p>3≤N≤5</p></td></tr><tr><td><p>Ⅱ 级</p></td><td><p>8≤N≤12</p></td><td><p>4≤N≤6</p></td></tr></tbody></table>",
+        "table_position": [
+            11618,
+            12163
+        ],
+        "pre_content": "<p>4.2.5 自动消防炮灭火系统和喷射型自动射流灭火系统灭火装\n置的设计同时开启数量应按2台确定。</p><p>4.2.6 喷洒型自动射流灭火系统灭火装置的设计同时开启数量，\n应按保护场所内任何一点着火时，可能开启射流的灭火装置的最\n大数量确定，且应符合表4.2.6的规定。</p><p>表4.2.6\n喷洒型自动射流灭火系统灭火装置的设计同时开启数量N(台)</p>",
+        "post_content": "<p>注：当系统最大保护区的面积不大于本标准表4.2.4中规定的作用面积时，可按\n最大保护区面积对应的全部灭火装置数量确定。</p><p>4.2.7\n自动跟踪定位射流灭火系统的设计流量应为设计同时开\n启的灭火装置流量之和，且不应小于10L/s。</p><p>4.2.8\n自动跟踪定位射流灭火系统的设计持续喷水时间应不小</p><p>于 1h。</p><p>4.2.9 灭火装置的选用应符合下列规定：</p><p>1 灭火装置的最大保护半径应按产品在额定工作压力时的\n指标值确定；</p><p>2 灭火装置的设计工作压力与产品额定工作压力不同时，应\n在产品规定的工作压力范围内选用。</p><p>4.2.10 当设计工作压力为非额定工作压力时，灭火装置的设计\n最大保护半径应符合下列规定：</p><p>1\n自动消防炮和喷射型自动射流灭火装置应按下式计算：</p><p>(4.2.10)</p><p>式中：D—— 灭火装置的设计最大保护半径(m);</p><p>D₀——灭火装置在额定工作压力时的最大保护半径(m); Pe——\n灭火装置的设计工作压力(MPa);</p><p>P₀—— 灭火装置的额定工作压力(MPa)。</p><p>2 喷洒型自动射流灭火装置应按产品性能确定。</p><p>4.2.11 灭火装置与端墙之间的距离不宜超过灭火装置同向布置\n间距的一半。</p>"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/><col/><col/></colgroup><tbody><tr><td><p>额定流量 (L/s)</p></td><td><p>额定工作压力 上限(MPa)</p></td><td><p>额定工作压力</p><p>时的最大保护</p><p>半径(m)</p></td><td><p>定位时间</p><p>(s)</p></td><td><p>最小安装 高度(m)</p></td><td><p>最大安装 高度(m)</p></td></tr><tr><td><p>20</p></td><td rowspan=\"4\"><p>1.0</p></td><td><p>42</p></td><td rowspan=\"4\"><p>≤60</p></td><td rowspan=\"4\"><p>8</p></td><td rowspan=\"4\"><p>35</p></td></tr><tr><td><p>30</p></td><td><p>50</p></td></tr><tr><td><p>40</p></td><td><p>52</p></td></tr><tr><td><p>50</p></td><td><p>55</p></td></tr></tbody></table>",
+        "table_position": [
+            13006,
+            13666
+        ],
+        "pre_content": "<p>4.3.1 灭火装置应满足相应使用环境和介质的防腐蚀要求，并应\n符合下列规定：</p><p>1 自动消防炮和喷射型自动射流灭火装置的俯仰和水平回\n转角度应满足使用要求；</p><p>2 自动消防炮应具有直流-喷雾的转换功能。</p><p>4.3.2 自动消防炮、喷射型自动射流灭火装置、喷洒型自动射流灭火\n装置的性能参数应符合表4.3.2-1~表4.3.2-3的规定。</p><p>表4.3.2-1 自动消防炮的性能参数</p>",
+        "post_content": "<p>· ·</p><p>表4.3.2-2\n喷射型自动射流灭火装置的性能参数</p>"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/><col/><col/></colgroup><tbody><tr><td><p>额定流量 (L/s)</p></td><td><p>额定工作压力 上限(MPa)</p></td><td><p>额定工作压力</p><p>时的最大保护</p><p>半径(m)</p></td><td><p>定位时间</p><p>(s)</p></td><td><p>最小安装 高度(m)</p></td><td><p>最大安装 高度(m)</p></td></tr><tr><td><p>5</p></td><td rowspan=\"2\"><p>0.8</p></td><td><p>20</p></td><td rowspan=\"2\"><p>≤30</p></td><td rowspan=\"2\"><p>8</p></td><td><p>20</p></td></tr><tr><td><p>10</p></td><td><p>28</p></td><td><p>25</p></td></tr></tbody></table>",
+        "table_position": [
+            13711,
+            14273
+        ],
+        "pre_content": "<p>· ·</p><p>表4.3.2-2\n喷射型自动射流灭火装置的性能参数</p>",
+        "post_content": "<p>表4.3.2-3\n喷洒型自动射流灭火装置的性能参数</p>"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/><col/><col/></colgroup><tbody><tr><td><p>额定流量 (L/s)</p></td><td><p>额定工作压力 上限(MPa)</p></td><td><p>额定工作压力</p><p>时的最大保护</p><p>半径(m)</p></td><td><p>定位时间</p><p>(s)</p></td><td><p>最小安装 高度(m)</p></td><td><p>最大安装 高度(m)</p></td></tr><tr><td><p>5</p></td><td rowspan=\"2\"><p>0.6</p></td><td><p>6</p></td><td rowspan=\"2\"><p>≤30</p></td><td rowspan=\"2\"><p>8</p></td><td rowspan=\"2\"><p>25</p></td></tr><tr><td><p>10</p></td><td><p>7</p></td></tr></tbody></table>",
+        "table_position": [
+            14307,
+            14858
+        ],
+        "pre_content": "<p>表4.3.2-3\n喷洒型自动射流灭火装置的性能参数</p>",
+        "post_content": "<p>4.3.3 灭火装置安装的设计应符合下列规定：</p><p>1 安装位置应满足灭火装置正常使用和维护的要求；</p><p>2 固定支架或安装平台应能满足灭火装置的喷射、喷洒反作\n用力要求，且结构设计应能满足灭火装置正常使用的要求。</p><p>4.3.4 探测装置的设计应符合下列规定：</p><p>1 应采用复合探测方式，并应能有效探测和判定保护区域内 的火源；</p><p>2 监控半径应与对应灭火装置的保护半径或保护范围相 匹配；</p><p>3 探测装置的布置应保证保护区域内无探测盲区；</p><p>4 探测装置应满足相应使用环境的防尘、防水、抗现场干扰 等要求。</p><p>4.3.5 控制主机应具有与火灾自动报警系统和其他联动控制设\n备的通信接口。</p><p>4.3.6 控制主机和现场控制箱应具有下列功能：</p><p>1 应控制自动消防炮或喷射型自动射流灭火装置的水平、俯</p><p>仰回转动作、射流状态转换；</p><p>2 应控制自动控制阀的开启和关闭；</p><p>3 应远程启动消防水泵，但不应自动和远程停止消防水泵；</p><p>4 控制主机在自动控制状态下，应按设定程序控制灭火装置 动作；</p>"
+    },
+    {
+        "html": "<table><colgroup><col/><col/></colgroup><tbody><tr><td><p>管道类型</p></td><td><p>Ch值</p></td></tr><tr><td><p>镀锌钢管</p></td><td><p>120</p></td></tr><tr><td><p>铜管、不锈钢管</p></td><td><p>140</p></td></tr><tr><td><p>涂覆钢管、氯化聚氯乙烯(PVC-C)管</p></td><td><p>130</p></td></tr></tbody></table>",
+        "table_position": [
+            19758,
+            20070
+        ],
+        "pre_content": "<p>确定。</p><p>4.6.5\n单位长度管道的水头损失应按下式计算：</p><p>(4.6.5)</p><p>式中：Ch——海澄-威廉系数，可按表4.6.5取值。</p><p>表4.6.5 不同类型管道的海澄-威廉系数</p>",
+        "post_content": "<p>4.6.6 消防水泵或消防给水的设计压力可按下式计算：</p><p><em>P=0.01Z+Zh+P。-he</em> (4.6.6) 式中：P——\n消防水泵或消防给水系统所需要的设计压力(MPa);</p><p>Z——最不利点处灭火装置进口与消防水池最低水位或系\n统供水入口管水平中心线之间的高程差(m);</p><p>∑h—— 水泵出口至最不利点处灭火装置进口管道水头总损 失(MPa);</p><p>h。——消防水泵从城市市政管网直接抽水时城市管网的最 低水压(MPa)。</p><p>4.6.7 系统的局部水头损失也可采用当量长度法进行计算，管件\n的当量长度可按本标准附录 A 确定。</p><p>4.6.8 管道内的流速宜采用经济流速，必要时可大于5m/s, 但不\n应大于10m/s。</p><p>4.7 电 气</p><p>4.7.1 供电电源应采用消防电源，并应符合现行国家标准《建筑\n设计防火规范》GB 50016和《供配电系统设计规范》GB 50052 的 有关规定。</p><p>4.7.2 供电的保护不应采用漏电保护开关，但可采用具有漏电报\n警功能的保护装置。</p><p>4.7.3 系统的布线设计应符合现行国家标准《火灾自动报警系统 设计规范》GB\n50116的有关规定。</p><p>4.7.4\n系统的供电电缆和控制线缆应采用耐火铜芯电线电缆，系\n统的报警信号线缆应采用阻燃或阻燃耐火电线电缆。</p><p>4.7.5\n供电电缆敷设应符合现行国家标准《低压配电设计规范》 GB 50054\n和《爆炸危险环境电力装置设计规范》GB 50058 的有关 规定。</p><p>4.7.6\n视频信号传输应采用视频同轴电缆或者光缆传输。当采\n用视频同轴电缆传输时，电缆中间不宜有接头。</p><p>4.7.7\n探测和控制信号传输距离较远时，宜采用光缆传输。</p>"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/></colgroup><tbody><tr><td colspan=\"3\"><p>项 目</p></td><td><p>允许偏差(mm)</p></td></tr><tr><td rowspan=\"3\"><p>坐标</p></td><td rowspan=\"2\"><p>地上、架空及地沟</p></td><td><p>室外</p></td><td><p>25</p></td></tr><tr><td><p>室内</p></td><td><p>15</p></td></tr><tr><td colspan=\"2\"><p>埋地</p></td><td><p>60</p></td></tr><tr><td rowspan=\"3\"><p>标高</p></td><td rowspan=\"2\"><p>地上、架空及地沟</p></td><td><p>室外</p></td><td><p>士20</p></td></tr><tr><td><p>室内</p></td><td><p>±15</p></td></tr><tr><td colspan=\"2\"><p>埋地</p></td><td><p>±25</p></td></tr><tr><td colspan=\"2\" rowspan=\"2\"><p>水平管道平直度</p></td><td><p>DN≤100</p></td><td><p>0.002L,最大50</p></td></tr><tr><td><p>DN&gt;100</p></td><td><p>0.003L,最大80</p></td></tr><tr><td colspan=\"3\"><p>立管垂直度</p></td><td><p>0.005L,最大30</p></td></tr><tr><td colspan=\"3\"><p>与其他管道成排布置间距</p></td><td><p>15</p></td></tr><tr><td colspan=\"3\"><p>与其他管道交叉时外壁或绝热层间距</p></td><td><p>20</p></td></tr></tbody></table>",
+        "table_position": [
+            26437,
+            27497
+        ],
+        "pre_content": "<p>检查方法：尺量和观察检查。</p><p>3 埋地管道安装前应做好防腐处理，安装时不应损坏防腐\n层；埋地管道采用焊接时，焊缝部位应在试压合格后进行防腐处\n理；埋地管道在回填前应进行隐蔽工程验收，合格后及时回填，分\n层夯实，并应按本标准附录D 表 D.0.2 进行记录。</p><p>检查数量：全数检查。 检查方法：观察检查。</p><p>4 管道安装的允许偏差应符合表5.3.17的要求。</p><p>表5.3.17 管道安装的允许偏差</p>",
+        "post_content": "<p>注：L 为管段有效长度；DN 为管道公称直径。</p><p>检查数量：干管抽查1条；支管抽查2条；分支管抽查10%,\n且不得少于1条。</p><p>检查方法：坐标用经纬仪或拉线和尺量检查；标高用水准仪或\n拉线和尺量检查；水平管道平直度用水平仪、直尺、拉线和尺量检\n查；立管垂直度用吊线和尺量检查；与其他管道成排布置间距及与\n其他管道交叉时外壁或绝热层间距用尺量检查。</p><p>5 管道支架和吊架安装应平整牢固，管墩的砌筑应规整，其\n间距应符合设计要求。</p><p>检查数量：按安装总数的5%抽查，且不得少于5个。\n检查方法：观察和尺量检查。</p><p>6 当管道穿过防火墙、楼板时，应安装套管。穿防火墙套管\n的长度不应小于防火墙的厚度，穿楼板套管的长度应高出楼板 50mm,\n底部应与楼板底面相平；管道与套管间的空隙应采用防火\n材料封堵；管道穿过建筑物的变形缝时，应采取保护措施。</p><p>检查数量：全数检查。</p><p>检查方法：观察和尺量检查。</p><p>5.3.18 管道的施工与安装除应符合本标准的规定外，还应符合\n现行国家标准《工业金属管道工程施工规范》GB 50235、《现场设\n备、工业管道焊接工程施工规范》GB 50236 的有关规定。</p><p>5.3.19 钢筋混凝土消防水池或高位消防水箱的进水管、出水管\n应加设防水套管，对有振动的管道应加设柔性接头。组合式消防\n水池或高位消防水箱的进水管、出水管接头宜采用法兰连接，采用\n其他连接时应做防锈处理。</p><p>检查数量：全数检查。 检查方法：观察检查。</p><p>5.3.20\n消防水池、高位消防水箱的容积、安装位置应符合设计 要 求 。</p><p>检查数量：全数检查。</p><p>检查方法：对照图纸，尺量检查。</p><p>5.3.21\n消防水池、高位消防水箱的溢流管、放空管不得与生产或\n生活用水的排水系统直接相连，应采用间接排水方式。</p>"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/></colgroup><tbody><tr><td><p>管材类型</p></td><td><p>系统工作压力P</p></td><td><p>试验压力</p></td></tr><tr><td rowspan=\"2\"><p>钢管、钢丝网骨架塑料管</p></td><td><p>≤1.0</p></td><td><p>1.5P,且不应小于1.4</p></td></tr><tr><td><p>&gt;1.0</p></td><td><p>P+0.4</p></td></tr><tr><td rowspan=\"2\"><p>球墨铸铁管</p></td><td><p>≤0.5</p></td><td><p>2P</p></td></tr><tr><td><p>&gt;0.5</p></td><td><p>P+0.5</p></td></tr></tbody></table>",
+        "table_position": [
+            30100,
+            30581
+        ],
+        "pre_content": "<p>检查数量：全数检查。 检查方法：观察检查。</p><p>5.4.4 压力管道水压强度试验的试验压力应符合表5 .4\n.4的</p><p>规 定 。</p><p>检查数量：全数检查。 检查方法：观察检查。</p><p>表5.4.4\n压力管道水压强度试验的试验压力(MPa)</p>",
+        "post_content": "<p>5.4.5 水压强度试验的测试点应设在系统管网的最低点。对管\n网注水时，应将管网内的空气排净，并应缓慢升压，达到试验压力\n后，稳压30min, 管 道 应 无 损 伤 、 变 形 ， 且 压 力 降 不 应 大\n于0.05MPa。</p><p>检查数量：全数检查。 检查方法：观察检查。</p><p>5.4.6\n水压严密性试验应在管网水压强度试验和冲洗合格后进\n行。试验压力应为系统工作压力，稳压24h, 应无泄漏。</p><p>检查数量：全数检查。 检查方法：观察检查。</p><p>5.4.7 系统试压过程中，当出现泄漏时，应停止试压，并应放空管\n网中的试验介质，消除缺陷后，重新再试。</p><p>5.4.8 水压试验时环境温度不宜低于5℃,当低于5℃时，水压试\n验应采取防冻措施。</p><p>检查数量：全数检查。</p><p>检查方法：用温度计检查。</p><p>5.4.9\n系统的埋地管道应在回填前单独或与系统一起进行水压\n强度试验和严密性试验。</p><p>检查数量：全数检查。</p><p>检查方法：观察和检查水压强度试验和水压严密性试验记录。 5.4.10\n系统试压完成后，应及时拆除所有临时盲板及试验用的 管道，并按本标准附录D\n表 D.0.3 的格式填写记录。</p><p>检查数量：全数检查。 检查方法：观察检查。</p><p>5.4.11 管网冲洗前，应对系统的仪表采取保护措施；应对管道支\n架、吊架进行检查，必要时应采取加固措施；冲洗直径大于100mm\n的管道时，应对其死角和底部进行敲打，但不得损伤管道；冲洗后，\n应清理可能存留脏物、杂物的管段。</p><p>检查数量：全数检查。</p><p>检查方法：观察检查、手扳检查。</p>"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/></colgroup><tbody><tr><td rowspan=\"2\"><p>管件和</p><p>阀门</p></td><td colspan=\"9\"><p>公称直径(mm)</p></td></tr><tr><td><p>25</p></td><td><p>32</p></td><td><p>40</p></td><td><p>50</p></td><td><p>65</p></td><td><p>80</p></td><td><p>100</p></td><td><p>125</p></td><td><p>150</p></td></tr><tr><td><p>45°弯头</p></td><td><p>0.3</p></td><td><p>0.3</p></td><td><p>0.6</p></td><td><p>0.6</p></td><td><p>0.9</p></td><td><p>0.9</p></td><td><p>1.2</p></td><td><p>1.5</p></td><td><p>2.1</p></td></tr><tr><td><p>90°弯头</p></td><td><p>0.6</p></td><td><p>0.9</p></td><td><p>1.2</p></td><td><p>1.5</p></td><td><p>1.8</p></td><td><p>2.1</p></td><td><p>3</p></td><td><p>3.7</p></td><td><p>4.3</p></td></tr><tr><td><p>90°长弯管</p></td><td><p>0.6</p></td><td><p>0.6</p></td><td><p>0.6</p></td><td><p>0.9</p></td><td><p>1.2</p></td><td><p>1.5</p></td><td><p>1.8</p></td><td><p>2.4</p></td><td><p>2.7</p></td></tr><tr><td><p>三通或四通 (侧向)</p></td><td><p>1.5</p></td><td><p>1.8</p></td><td><p>2.4</p></td><td><p>3</p></td><td><p>3.7</p></td><td><p>4.6</p></td><td><p>6.1</p></td><td><p>7.6</p></td><td><p>9.1</p></td></tr><tr><td><p>蝶阀</p></td><td><p>一</p></td><td><p>一</p></td><td><p>—</p></td><td><p>1.8</p></td><td><p>2.1</p></td><td><p>3.1</p></td><td><p>3.7</p></td><td><p>2.7</p></td><td><p>3.1</p></td></tr><tr><td><p>闸阀</p></td><td><p>一</p></td><td><p>一</p></td><td><p>一</p></td><td><p>0.3</p></td><td><p>0.3</p></td><td><p>0.3</p></td><td><p>0.6</p></td><td><p>0.6</p></td><td><p>0.9</p></td></tr><tr><td><p>止回阀</p></td><td><p>1.5</p></td><td><p>2.1</p></td><td><p>2.7</p></td><td><p>3.4</p></td><td><p>4.3</p></td><td><p>4.9</p></td><td><p>6.7</p></td><td><p>8.2</p></td><td><p>9.3</p></td></tr><tr><td rowspan=\"2\"><p>异径接头</p></td><td><p>32</p><p>25</p></td><td><p>40</p><p>32</p></td><td><p>50</p><p>40</p></td><td><p>65</p><p>50</p></td><td><p>80</p><p>65</p></td><td><p>100</p><p>80</p></td><td><p>125</p><p>100</p></td><td><p>150</p><p>125</p></td><td><p>200</p><p>150</p></td></tr><tr><td><p>0.2</p></td><td><p>0.3</p></td><td><p>0.3</p></td><td><p>0.5</p></td><td><p>0.6</p></td><td><p>0.8</p></td><td><p>1.1</p></td><td><p>1.3</p></td><td><p>1.6</p></td></tr></tbody></table>",
+        "table_position": [
+            37590,
+            40167
+        ],
+        "pre_content": "<p>2 模拟末端试水装置的系统启动功能；</p><p>3 联动控制功能。</p><p>7.0.11\n消防水池、消防水箱、消防气压给水设备内的水，应根据\n当地环境、气候条件不定期更换。</p><p><span class=\"anchor\" id=\"bookmark80\"></span>附录\nA 当量长度表</p><p>表 A\n镀锌钢管件和阀门的当量长度表(m)</p>",
+        "post_content": "<p>注：1 过滤器当量长度的取值，由生产厂提供；</p><p>2 当异径接头的出口直径不变而入口直径提高1级时，其当量长度应增大\n0.5倍；提高2级或2级以上时，其当量长度应增大1.0倍；</p><p>3 当采用铜管或不锈钢管时，当量长度应乘以系数1.33;当采用涂覆钢管、氯\n化聚氯乙烯(PVC-C) 管时，当量长度应乘以系数1.51。</p><p>附录B 自动跟踪定位射流灭火系统分部工程、 <span class=\"anchor\" id=\"bookmark26-1\"></span>子分部工程、分项工程划分</p><p>表 B\n自动跟踪定位射流灭火系统分部工程、</p><p>子分部工程、分项工程划分</p>"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/></colgroup><tbody><tr><td><p>分部工程</p></td><td><p>序号</p></td><td><p>子分部工程</p></td><td><p>分 项 工 程</p></td></tr><tr><td rowspan=\"5\"><p>自动跟踪 定位射流 灭火系统</p></td><td><p>1</p></td><td><p>进场检验</p></td><td><p>材料进场检验、系统组件进场检验</p></td></tr><tr><td><p>2</p></td><td><p>施工与安装</p></td><td><p>消防水池和消防水箱施工与安装、消防水泵</p><p>和气压稳压装置及控制柜安装、消防水泵结合器安装、供水管网和阀门及附件安装、灭火装置安装、探测装置安装、控制装置安装、布线安 装、模拟末端试水装置安装</p></td></tr><tr><td><p>3</p></td><td><p>试压和冲洗</p></td><td><p>水压试验、冲洗</p></td></tr><tr><td><p>4</p></td><td><p>调试</p></td><td><p>水源调试和测试、消防水泵调试、气压稳压装置调试、自动控制阀和灭火装置手动控制功能调试、主电源和备用电源切换测试、系统自动跟踪定位灭火模拟调试、模拟末端试水装置调试、系统自动跟踪定位射流灭火试验、联动 控制调试</p></td></tr><tr><td><p>5</p></td><td><p>验收</p></td><td><p>系统施工质量验收、系统功能验收</p></td></tr></tbody></table>",
+        "table_position": [
+            40482,
+            41327
+        ],
+        "pre_content": "<p>2 当异径接头的出口直径不变而入口直径提高1级时，其当量长度应增大\n0.5倍；提高2级或2级以上时，其当量长度应增大1.0倍；</p><p>3 当采用铜管或不锈钢管时，当量长度应乘以系数1.33;当采用涂覆钢管、氯\n化聚氯乙烯(PVC-C) 管时，当量长度应乘以系数1.51。</p><p>附录B 自动跟踪定位射流灭火系统分部工程、 <span class=\"anchor\" id=\"bookmark26-1\"></span>子分部工程、分项工程划分</p><p>表 B\n自动跟踪定位射流灭火系统分部工程、</p><p>子分部工程、分项工程划分</p>",
+        "post_content": "<p><span class=\"anchor\" id=\"bookmark81\"></span>附录C\n施工现场质量管理检查记录</p><p>表C 施工现场质量管理检查记录</p>"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/><col/><col/></colgroup><tbody><tr><td><p>工程名称</p></td><td colspan=\"5\"></td></tr><tr><td><p>建设单位</p></td><td colspan=\"2\"></td><td colspan=\"2\"><p>监理单位</p></td><td></td></tr><tr><td><p>设计单位</p></td><td colspan=\"2\"></td><td colspan=\"2\"><p>项目负责人</p></td><td></td></tr><tr><td><p>施工单位</p></td><td colspan=\"2\"></td><td colspan=\"2\"><p>施工许可证</p></td><td></td></tr><tr><td><p>序号</p></td><td colspan=\"2\"><p>项 目</p></td><td colspan=\"3\"><p>内 容</p></td></tr><tr><td><p>1</p></td><td colspan=\"2\"><p>现场质量管理制度</p></td><td colspan=\"3\"></td></tr><tr><td><p>2</p></td><td colspan=\"2\"><p>质量责任制</p></td><td colspan=\"3\"></td></tr><tr><td><p>3</p></td><td colspan=\"2\"><p>主要专业工种人员操作上岗证书</p></td><td colspan=\"3\"></td></tr><tr><td><p>4</p></td><td colspan=\"2\"><p>施工图审查情况</p></td><td colspan=\"3\"></td></tr><tr><td><p>5</p></td><td colspan=\"2\"><p>施工组织设计、施工方案及审批</p></td><td colspan=\"3\"></td></tr><tr><td><p>6</p></td><td colspan=\"2\"><p>施工技术标准</p></td><td colspan=\"3\"></td></tr><tr><td><p>7</p></td><td colspan=\"2\"><p>工程质量检验制度</p></td><td colspan=\"3\"></td></tr><tr><td><p>8</p></td><td colspan=\"2\"><p>现场材料、设备管理</p></td><td colspan=\"3\"></td></tr><tr><td><p>9</p></td><td colspan=\"2\"><p>其他</p></td><td colspan=\"3\"></td></tr><tr><td><p>参加单位</p></td><td><p>施工单位项目负责人： (签章)</p><p>年 月 日</p></td><td colspan=\"2\"><p>监理工程师： (签章)</p><p>年 月 日</p></td><td colspan=\"2\"><p>建设单位项目负责人： (签章)</p><p>年 月 日</p></td></tr></tbody></table>",
+        "table_position": [
+            41419,
+            43002
+        ],
+        "pre_content": "<p><span class=\"anchor\" id=\"bookmark81\"></span>附录C\n施工现场质量管理检查记录</p><p>表C 施工现场质量管理检查记录</p>",
+        "post_content": "<p>注：施工现场质量管理检查记录应由施工单位质量检查员填写，监理工程师进行\n检查，并做出检查结论。</p><p>附录D 自动跟踪定位射流灭火系统施工 <span class=\"anchor\" id=\"bookmark28-1\"></span>过程质量检查记录</p><p>D.0.1 自动跟踪定位射流灭火系统施工过程质量检查记录应由\n施工单位质量检查员按表 D.0.1 填写，监理工程师应进行检查，\n并做出检查结论。</p><p>表 D.0.1\n自动跟踪定位射流灭火系统施工过程质量检查记录</p>"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/></colgroup><tbody><tr><td><p>工程名称</p></td><td></td><td><p>施工单位</p></td><td></td></tr><tr><td><p>施工执行标准 名称及编号</p></td><td></td><td><p>监理单位</p></td><td></td></tr><tr><td><p>子分部工程名称</p></td><td></td><td><p>分项工程名称</p></td><td></td></tr><tr><td><p>项 目</p></td><td><p>执行标准的 章节条款编号</p></td><td><p>施工单位检查 评定记录</p></td><td><p>监理单位验收记录</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>结 论</p></td><td><p>施工单位项目 负责人：</p><p>(签章)</p><p>年 月 日</p></td><td><p>监理工程师：</p><p>(签章)</p><p>年 月 日</p></td><td><p>建设单位项目 负责人：</p><p>(签章)</p><p>年 月 日</p></td></tr></tbody></table>",
+        "table_position": [
+            43257,
+            44409
+        ],
+        "pre_content": "<p>注：施工现场质量管理检查记录应由施工单位质量检查员填写，监理工程师进行\n检查，并做出检查结论。</p><p>附录D 自动跟踪定位射流灭火系统施工 <span class=\"anchor\" id=\"bookmark28-1\"></span>过程质量检查记录</p><p>D.0.1 自动跟踪定位射流灭火系统施工过程质量检查记录应由\n施工单位质量检查员按表 D.0.1 填写，监理工程师应进行检查，\n并做出检查结论。</p><p>表 D.0.1\n自动跟踪定位射流灭火系统施工过程质量检查记录</p>",
+        "post_content": "<p>D.0.2 自动跟踪定位射流灭火系统隐蔽工程验收记录应由施工\n单位质量检查员填写，隐蔽前应由施工单位通知建设、监理等单位\n进行验收，并应按表D.0.2 填写。</p><p>表 D.0.2\n自动跟踪定位射流灭火系统隐蔽工程验收记录</p>"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/></colgroup><tbody><tr><td colspan=\"5\"><p>工程名称</p></td><td colspan=\"6\"></td><td colspan=\"3\"><p>建设单位</p></td><td colspan=\"5\"></td></tr><tr><td colspan=\"5\"><p>施工单位</p></td><td colspan=\"6\"></td><td colspan=\"3\"><p>监理单位</p></td><td colspan=\"5\"></td></tr><tr><td rowspan=\"2\"><p>管道 编号</p></td><td colspan=\"5\"><p>设计参数</p></td><td colspan=\"6\"><p>强度试验</p></td><td colspan=\"5\"><p>严密性试验</p></td><td colspan=\"2\"><p>防腐</p></td></tr><tr><td colspan=\"2\"><p>管径</p></td><td><p>材质</p></td><td><p>介质</p></td><td><p>压力 (MPa)</p></td><td><p>介质</p></td><td colspan=\"2\"><p>压力 (MPa)</p></td><td><p>时间 (min)</p></td><td colspan=\"2\"><p>结论 意见</p></td><td><p>介质</p></td><td colspan=\"2\"><p>压力 (MPa)</p></td><td><p>时间 (min)</p></td><td><p>结论 意见</p></td><td><p>等级</p></td><td><p>结论 意见</p></td></tr><tr><td></td><td colspan=\"2\"></td><td></td><td></td><td></td><td></td><td colspan=\"2\"></td><td></td><td colspan=\"2\"></td><td></td><td colspan=\"2\"></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td colspan=\"2\"></td><td></td><td></td><td></td><td></td><td colspan=\"2\"></td><td></td><td colspan=\"2\"></td><td></td><td colspan=\"2\"></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td colspan=\"2\"></td><td></td><td></td><td></td><td></td><td colspan=\"2\"></td><td></td><td colspan=\"2\"></td><td></td><td colspan=\"2\"></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td colspan=\"2\"></td><td></td><td></td><td></td><td></td><td colspan=\"2\"></td><td></td><td colspan=\"2\"></td><td></td><td colspan=\"2\"></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td colspan=\"2\"></td><td></td><td></td><td></td><td></td><td colspan=\"2\"></td><td></td><td colspan=\"2\"></td><td></td><td colspan=\"2\"></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"5\"><p>隐蔽前的检查</p></td><td colspan=\"14\"></td></tr><tr><td colspan=\"5\"><p>隐蔽方法</p></td><td colspan=\"14\"></td></tr><tr><td colspan=\"5\"><p>简图或说明</p></td><td colspan=\"14\"></td></tr><tr><td colspan=\"5\"><p>验收结论</p></td><td colspan=\"14\"></td></tr><tr><td colspan=\"2\"><p>参加 单位</p></td><td colspan=\"6\"><p>施工单位项目负责人： (签章)</p><p>年 月 日</p></td><td colspan=\"6\"><p>监理工程师： (签章)</p><p>年 月 日</p></td><td colspan=\"5\"><p>建设单位项目负责人： (签章)</p><p>年 月 日</p></td></tr></tbody></table>",
+        "table_position": [
+            44533,
+            47094
+        ],
+        "pre_content": "<p>D.0.2 自动跟踪定位射流灭火系统隐蔽工程验收记录应由施工\n单位质量检查员填写，隐蔽前应由施工单位通知建设、监理等单位\n进行验收，并应按表D.0.2 填写。</p><p>表 D.0.2\n自动跟踪定位射流灭火系统隐蔽工程验收记录</p>",
+        "post_content": "<p>D.0.3 自动跟踪定位射流灭火系统试压记录应由施工单位质量\n检查员填写，监理工程师(建设单位项目负责人)应组织施工单位\n项目负责人等进行验收，并应按表D.0.3 填写。</p><p>表D.0.3 自动跟踪定位射流灭火系统试压记录</p>"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/><col/></colgroup><tbody><tr><td><p>工程名称</p></td><td colspan=\"5\"></td><td colspan=\"2\"><p>建设单位</p></td><td colspan=\"4\"></td></tr><tr><td><p>施工单位</p></td><td colspan=\"5\"></td><td colspan=\"2\"><p>监理单位</p></td><td colspan=\"4\"></td></tr><tr><td rowspan=\"2\"><p>管段号</p></td><td rowspan=\"2\"><p>材质</p></td><td rowspan=\"2\"><p>系统工 作压力 (MPa)</p></td><td rowspan=\"2\"><p>温度 (℃)</p></td><td colspan=\"4\"><p>强度试验</p></td><td colspan=\"4\"><p>严密性试验</p></td></tr><tr><td><p>介质</p></td><td><p>压力 (MPa)</p></td><td><p>时间 (min)</p></td><td><p>结论 意见</p></td><td>介质</td><td><p>压力 (MPa)</p></td><td><p>时间 (min)</p></td><td><p>结论 意见</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>参加 单位</p></td><td colspan=\"3\"><p>施工单位项目负责人： (签章)</p><p>年 月 日</p></td><td colspan=\"4\"><p>监理工程师： (签章)</p><p>年 月 日</p></td><td colspan=\"4\"><p>建设单位项目负责人： (签章)</p><p>年 月 日</p></td></tr></tbody></table>",
+        "table_position": [
+            47219,
+            49533
+        ],
+        "pre_content": "<p>D.0.3 自动跟踪定位射流灭火系统试压记录应由施工单位质量\n检查员填写，监理工程师(建设单位项目负责人)应组织施工单位\n项目负责人等进行验收，并应按表D.0.3 填写。</p><p>表D.0.3 自动跟踪定位射流灭火系统试压记录</p>",
+        "post_content": "<p>D.0.4 自动跟踪定位射流灭火系统管网冲洗记录应由施工单位\n质量检查员填写，监理工程师(建设单位项目负责人)应组织施工\n单位项目负责人等进行验收，并应按表D.0.4 填写。</p><p>表D.0.4 自动跟踪定位射流灭火系统管网冲洗记录</p>"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/><col/><col/><col/><col/><col/></colgroup><tbody><tr><td><p>工程名称</p></td><td colspan=\"3\"></td><td colspan=\"2\"><p>建设单位</p></td><td colspan=\"3\"></td></tr><tr><td><p>施工单位</p></td><td colspan=\"3\"></td><td colspan=\"2\"><p>监理单位</p></td><td colspan=\"3\"></td></tr><tr><td rowspan=\"2\"><p>管段号</p></td><td rowspan=\"2\"><p>材质</p></td><td colspan=\"6\"><p>冲洗</p></td><td rowspan=\"2\"><p>结论意见</p></td></tr><tr><td><p>介质</p></td><td><p>压力 (MPa)</p></td><td><p>流速 (m/s)</p></td><td><p>流量 (L/s)</p></td><td colspan=\"2\"><p>冲洗 次数</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan=\"2\"></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan=\"2\"></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan=\"2\"></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan=\"2\"></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan=\"2\"></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan=\"2\"></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan=\"2\"></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan=\"2\"></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan=\"2\"></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td colspan=\"2\"></td><td></td></tr><tr><td><p>参加 单位</p></td><td colspan=\"3\"><p>施工单位项目负责人： (签章)</p><p>年 月 日</p></td><td colspan=\"3\"><p>监理工程师： (签章)</p><p>年 月 日</p></td><td colspan=\"2\"><p>建设单位项目负责人： (签章)</p><p>年 月 日</p></td></tr></tbody></table>",
+        "table_position": [
+            49662,
+            51540
+        ],
+        "pre_content": "<p>D.0.4 自动跟踪定位射流灭火系统管网冲洗记录应由施工单位\n质量检查员填写，监理工程师(建设单位项目负责人)应组织施工\n单位项目负责人等进行验收，并应按表D.0.4 填写。</p><p>表D.0.4 自动跟踪定位射流灭火系统管网冲洗记录</p>",
+        "post_content": "<p>D.0.5 自动跟踪定位射流灭火系统调试记录应由施工单位质量\n检查员填写，监理工程师(建设单位项目负责人)应组织施工单位\n项目负责人等进行验收，并应按表D.0.5 填写。</p><p>表 D.0.5\n自动跟踪定位射流灭火系统调试记录</p>"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/></colgroup><tbody><tr><td><p>工程名称</p></td><td></td><td><p>建设单位</p></td><td></td></tr><tr><td><p>施工单位</p></td><td></td><td><p>监理单位</p></td><td></td></tr><tr><td><p>子分部工程名称</p></td><td colspan=\"3\"><p>系统调试</p></td></tr><tr><td><p>分项工程名称</p></td><td><p>调试内容</p></td><td><p>施工单位 调试记录</p></td><td><p>监理单位 检查记录</p></td></tr><tr><td><p>1.水源调试和测试</p></td><td></td><td></td><td></td></tr><tr><td><p>2.消防水泵调试</p></td><td></td><td></td><td></td></tr><tr><td><p>3.气压稳压装置调试</p></td><td></td><td></td><td></td></tr><tr><td><p>4. 自动控制阀和灭火 装置手动控制功能调试</p></td><td></td><td></td><td></td></tr><tr><td><p>5.系统的主电源和备 用电源切换测试</p></td><td></td><td></td><td></td></tr><tr><td><p>6.系统自动跟踪定位 灭火模拟调试</p></td><td></td><td></td><td></td></tr><tr><td><p>7.模拟末端试水装置 调试</p></td><td></td><td></td><td></td></tr><tr><td><p>8.系统自动跟踪定位 射流灭火试验</p></td><td></td><td></td><td></td></tr><tr><td><p>9.联动控制调试</p></td><td></td><td></td><td></td></tr><tr><td><p>参加单位</p></td><td><p>施工单位项目 负责人：</p><p>(签章)</p><p>年 月 日</p></td><td><p>监理工程师：</p><p>(签章)</p><p>年 月 日</p></td><td><p>建设单位项目 负责人：</p><p>(签章)</p><p>年 月 日</p></td></tr></tbody></table>",
+        "table_position": [
+            51666,
+            52947
+        ],
+        "pre_content": "<p>D.0.5 自动跟踪定位射流灭火系统调试记录应由施工单位质量\n检查员填写，监理工程师(建设单位项目负责人)应组织施工单位\n项目负责人等进行验收，并应按表D.0.5 填写。</p><p>表 D.0.5\n自动跟踪定位射流灭火系统调试记录</p>",
+        "post_content": "<p>附录 E 自动跟踪定位射流灭火系统</p><p>工程质量控制资料检查记录</p><p><span class=\"anchor\" id=\"bookmark29\"></span>表E\n自动跟踪定位射流灭火系统工程质量控制资料检查记录</p>"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/><col/><col/><col/></colgroup><tbody><tr><td><p>工程名称</p></td><td colspan=\"2\"></td><td><p>施工单位</p></td><td colspan=\"3\"></td></tr><tr><td><p>分部工程名称</p></td><td colspan=\"2\"><p>资料名称</p></td><td><p>数量</p></td><td colspan=\"2\"><p>核查意见</p></td><td><p>核查人</p></td></tr><tr><td rowspan=\"5\"><p>自动跟踪 定位射流 灭火系统</p></td><td colspan=\"2\"><p>1.施工图、设计说明 书、设计变更通知书和设 计审核意见书、竣工图</p></td><td></td><td colspan=\"2\"></td><td></td></tr><tr><td colspan=\"2\"><p>2.主要设备、组件的 检测报告和产品出场合 格证</p></td><td></td><td colspan=\"2\"></td><td></td></tr><tr><td colspan=\"2\"><p>3 . 与系统相关的电 源、备用动力、电气设备 以及联动控制设备等验</p><p>收合格证明</p></td><td></td><td colspan=\"2\"></td><td></td></tr><tr><td colspan=\"2\"><p>4.施工记录表，系统</p><p>试压记录表，系统管道冲 洗记录表，隐蔽工程验收记录表，系统调试记录表</p></td><td></td><td colspan=\"2\"></td><td></td></tr><tr><td colspan=\"2\"><p>5.系统及设备使用说 明书</p></td><td></td><td colspan=\"2\"></td><td></td></tr><tr><td><p>结论</p></td><td><p>施工单位项目负责人： (签章)</p><p>年 月 日</p></td><td colspan=\"3\"><p>监理工程师： (签章)</p><p>年 月 日</p></td><td colspan=\"2\"><p>建设单位项目负责人： (签章)</p><p>年 月 日</p></td></tr></tbody></table>",
+        "table_position": [
+            53072,
+            54255
+        ],
+        "pre_content": "<p>附录 E 自动跟踪定位射流灭火系统</p><p>工程质量控制资料检查记录</p><p><span class=\"anchor\" id=\"bookmark29\"></span>表E\n自动跟踪定位射流灭火系统工程质量控制资料检查记录</p>",
+        "post_content": "<p>注：自动跟踪定位射流灭火系统工程质量控制资料检查记录应由监理工程师(建\n设单位项目负责人)组织施工单位项目负责人进行验收，并按表E 填写。</p><p>附录F 自动跟踪定位射流灭火系统 <span class=\"anchor\" id=\"bookmark30\"></span>工程验收记录</p><p>表F 自动跟踪定位射流灭火系统工程验收记录</p>"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/></colgroup><tbody><tr><td><p>工程名称</p></td><td></td><td><p>分部工程名称</p></td><td></td></tr><tr><td><p>施工单位</p></td><td></td><td><p>项目负责人</p></td><td></td></tr><tr><td><p>监理单位</p></td><td></td><td><p>监理工程师</p></td><td></td></tr><tr><td><p>分项工程名称</p></td><td><p>检查项目名称</p></td><td><p>检查内容记录</p></td><td><p>检查评定结果</p></td></tr><tr><td rowspan=\"7\"><p>系统施工 质量验收</p></td><td><p>1.系统组件及配件的规格、 型号、数量、安装位置及安装 质量</p></td><td></td><td></td></tr><tr><td><p>2.管道及附件的材质、管径、 连接方式、管道标识、安装位置及安装质量</p></td><td></td><td></td></tr><tr><td><p>3.固定管道的支、吊架和管 墩的位置、间距及牢固程度</p></td><td></td><td></td></tr><tr><td><p>4.管道穿楼板、防火墙及变 形缝的处理</p></td><td></td><td></td></tr><tr><td><p>5.管道和设备的防腐、防冻 措施</p></td><td></td><td></td></tr><tr><td><p>6.消防水泵及消防水泵房、</p><p>水源、高位消防水箱、气压稳压 装置及消防水泵接合器的数量、位置等及安装质量</p></td><td></td><td></td></tr><tr><td><p>7.电源、备用动力、电气设备 及布线的安装质量</p></td><td></td><td></td></tr></tbody></table>",
+        "table_position": [
+            54437,
+            55465
+        ],
+        "pre_content": "<p>注：自动跟踪定位射流灭火系统工程质量控制资料检查记录应由监理工程师(建\n设单位项目负责人)组织施工单位项目负责人进行验收，并按表E 填写。</p><p>附录F 自动跟踪定位射流灭火系统 <span class=\"anchor\" id=\"bookmark30\"></span>工程验收记录</p><p>表F 自动跟踪定位射流灭火系统工程验收记录</p>",
+        "post_content": "<p>续 表 F</p>"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/><col/><col/><col/></colgroup><tbody><tr><td><p>分项工程名称</p></td><td colspan=\"3\"><p>检查项目名称</p></td><td><p>检查内容记录</p></td><td><p>检查评定结果</p></td></tr><tr><td rowspan=\"6\"><p>系统功能 验收</p></td><td rowspan=\"4\"><p>1. 系 统 启 动 功 能</p></td><td colspan=\"2\"><p>(1)系统手动控制启动 功能</p></td><td></td><td></td></tr><tr><td colspan=\"2\"><p>(2)主电源、备用电源切 换功能</p></td><td></td><td></td></tr><tr><td colspan=\"2\"><p>(3)消防水泵和气压稳压 装置功能</p></td><td></td><td></td></tr><tr><td colspan=\"2\"><p>(4)模拟末端试水装置的 系统启动功能</p></td><td></td><td></td></tr><tr><td colspan=\"3\"><p>2.系统自动跟踪定位射流灭 火功能</p></td><td></td><td></td></tr><tr><td colspan=\"3\"><p>3.系统联动控制功能</p></td><td></td><td></td></tr><tr><td colspan=\"3\"><p>综合验收结论</p></td><td colspan=\"3\"></td></tr><tr><td rowspan=\"4\"><p>验收单位</p></td><td colspan=\"3\"><p>施工单位：(单位印章)</p></td><td colspan=\"2\"><p>项目负责人：(签章)</p><p>年 月 日</p></td></tr><tr><td colspan=\"3\"><p>监理单位：(单位印章)</p></td><td colspan=\"2\"><p>监理工程师：(签章)</p><p>年 月 日</p></td></tr><tr><td colspan=\"3\"><p>设计单位：(单位印章)</p></td><td colspan=\"2\"><p>项目负责人：(签章)</p><p>年 月 日</p></td></tr><tr><td colspan=\"3\"><p>建设单位：(单位印章)</p></td><td colspan=\"2\"><p>项目负责人：(签章)</p><p>年 月 日</p></td></tr></tbody></table>",
+        "table_position": [
+            55479,
+            56781
+        ],
+        "pre_content": "<p>续 表 F</p>",
+        "post_content": "<p>注：自动跟踪定位射流灭火系统工程验收记录应由建设单位填写，综合验收结论\n由参加验收的各方共同商定并签章。</p><p>附录G 自动跟踪定位射流灭火系统维护 <span class=\"anchor\" id=\"bookmark31-1\"></span>管理工作检查项目</p><p>表G\n自动跟踪定位射流灭火系统维护管理工作检查项目</p>"
+    },
+    {
+        "html": "<table><colgroup><col/><col/><col/></colgroup><tbody><tr><td><p>部 位</p></td><td><p>工 作 内 容</p></td><td><p>周期</p></td></tr><tr><td><p>供电电源</p></td><td><p>检查主电源、备用电源接通情况</p></td><td><p>每日</p></td></tr><tr><td><p>控制装置</p></td><td><p>检查控制装置、水泵控制柜的控制面板及 显示信号状态</p></td><td><p>每日</p></td></tr><tr><td><p>系统供水管网</p></td><td><p>检查管网内的水压是否正常</p></td><td><p>每日</p></td></tr><tr><td rowspan=\"2\"><p>消防储水设施、设备</p></td><td><p>检查水位是否正常</p></td><td><p>每日</p></td></tr><tr><td><p>寒冷季节，检查是否有结冰</p></td><td><p>每日</p></td></tr><tr><td rowspan=\"2\"><p>消防水泵</p></td><td><p>检查自动巡检运转情况</p></td><td><p>每周</p></td></tr><tr><td><p>检查启动运转情况</p></td><td><p>每月</p></td></tr><tr><td><p>气压稳压装置</p></td><td><p>检查工作状态是否正常</p></td><td><p>每月</p></td></tr><tr><td><p>系统组件</p></td><td><p>检查灭火装置、控制装置、探测装置、模拟末端试水装置等主要组件的工作状态是否正常</p></td><td><p>每月</p></td></tr><tr><td><p>阀门</p></td><td><p>检查开闭状态是否正常</p></td><td><p>每月</p></td></tr><tr><td><p>管道及附件</p></td><td><p>检查外观及标识应正确</p></td><td><p>每月</p></td></tr><tr><td><p>模拟末端试水装置</p></td><td><p>检查出水和压力应正常</p></td><td><p>每季</p></td></tr><tr><td><p>灭火装置</p></td><td><p>检查外观应良好、回转机构动作应正常</p></td><td><p>每季</p></td></tr><tr><td><p>消防水泵</p></td><td><p>检查消防水泵出流量和压力是否正常，消防水泵启动、主备泵切换是否正常</p></td><td><p>每季</p></td></tr><tr><td><p>管道及支吊架</p></td><td><p>检查管道和支吊架是否松动，管道连接件 是否变形、老化或有裂纹</p></td><td><p>每季</p></td></tr><tr><td><p>水泵接合器</p></td><td><p>检查水泵接合器是否完好</p></td><td><p>每季</p></td></tr><tr><td>系统组件、管道与阀门</td><td><p>全面检查系统组件、管道与阀门状态是否 正常完好</p></td><td><p>每年</p></td></tr><tr><td><p>消防储水设施、过滤器</p></td><td><p>检查和清洗</p></td><td><p>每年</p></td></tr><tr><td><p>模拟末端试水装置</p></td><td><p>检查模拟末端试水装置的系统启动功能</p></td><td><p>每年</p></td></tr><tr><td><p>联动设备</p></td><td><p>检查系统联动控制功能应正常</p></td><td><p>每年</p></td></tr><tr><td><p>消防水池、水箱、消防气 压给水设备内的消防水</p></td><td><p>根据当地环境、气候条件进行更换</p></td><td><p>不定期</p></td></tr></tbody></table>",
+        "table_position": [
+            56956,
+            59189
+        ],
+        "pre_content": "<p>注：自动跟踪定位射流灭火系统工程验收记录应由建设单位填写，综合验收结论\n由参加验收的各方共同商定并签章。</p><p>附录G 自动跟踪定位射流灭火系统维护 <span class=\"anchor\" id=\"bookmark31-1\"></span>管理工作检查项目</p><p>表G\n自动跟踪定位射流灭火系统维护管理工作检查项目</p>",
+        "post_content": "<p><span class=\"anchor\" id=\"bookmark32-1\"></span>本标准用词说明</p><p>1 为便于在执行本标准条文时区别对待，对要求严格程度不\n同的用词说明如下：</p><p>1)表示很严格，非这样做不可的：</p><p>正面词采用“必须”,反面词采用“严禁”;\n2)表示严格，在正常情况下均应这样做的：</p><p>正面词采用“应”,反面词采用“不应”或“不得”;</p><p>3)表示允许稍有选择，在条件许可时首先应这样做的：\n正面词采用“宜”,反面词采用“不宜”;</p><p>4)表示有选择，在一定条件下可以这样做的，采用“可”。</p><p>2 条文中指明应按其他有关标准执行的写法为“应符合 ……\n的规定”或“应按……执行”。</p><p><span class=\"anchor\" id=\"bookmark33-1\"></span>引用标准名录</p><p>《建筑设计防火规范》GB 50016</p><p>《供配电系统设计规范》GB 50052 《低压配电设计规范》GB 50054</p><p>《爆炸危险环境电力装置设计规范》GB 50058\n《自动喷水灭火系统设计规范》GB 50084</p><p>《火灾自动报警系统设计规范》GB 50116</p><p>《给水排水构筑物工程施工及验收规范》GB50141</p><p>《火灾自动报警系统施工及验收标准》GB 50166</p>"
+    }
+]

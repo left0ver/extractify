@@ -1,0 +1,82 @@
+[
+    {
+        "table_name": "",
+        "table_index": "",
+        "html": "<table style=\"width:87%;\">\n<colgroup>\n<col style=\"width: 31%\"/>\n<col style=\"width: 14%\"/>\n<col style=\"width: 14%\"/>\n<col style=\"width: 14%\"/>\n<col style=\"width: 12%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>主要起草人：沈友弟</td>\n<td>\n<p>倪照鹏</p>\n</td>\n<td>\n<p>胡 波</p>\n</td>\n<td>\n<p>蒋 皓</p>\n</td>\n<td>\n<p>曾 杰</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>沈 纹</p>\n</td>\n<td>\n<p>南江林</p>\n</td>\n<td>\n<p>张 磊</p>\n</td>\n<td>\n<p>杜 霞</p>\n</td>\n<td style=\"text-align: right;\">王丹晖</td>\n</tr>\n<tr>\n<td>\n<p>钱 平</p>\n</td>\n<td>\n<p>孙 旋</p>\n</td>\n<td>\n<p>黄德祥</p>\n</td>\n<td>\n<p>康 健</p>\n</td>\n<td style=\"text-align: right;\">李正吾</td>\n</tr>\n<tr>\n<td>\n<p>许世文</p>\n</td>\n<td>\n<p>杨永夷</p>\n</td>\n<td>\n<p>龚建平</p>\n</td>\n<td>\n<p>张永胜</p>\n</td>\n<td></td>\n</tr>\n<tr>\n<td>主要审查人：高建民</td>\n<td>\n<p>刘梅梅</p>\n</td>\n<td>\n<p>黄晓家</p>\n</td>\n<td>\n<p>王金元</p>\n</td>\n<td style=\"text-align: right;\">江 刚</td>\n</tr>\n<tr>\n<td>\n<p>李建广</p>\n</td>\n<td>\n<p>彭 琼</p>\n</td>\n<td>\n<p>陈应南</p>\n</td>\n<td>\n<p>郭晋生</p>\n</td>\n<td style=\"text-align: right;\">李文涛</td>\n</tr>\n<tr>\n<td>\n<p>程 琪</p>\n</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>",
+        "notes": "",
+        "id": 1,
+        "entire_table_name": ""
+    },
+    {
+        "table_name": "汽车库、修车库、停车场的分类",
+        "table_index": "表3.0.1",
+        "html": "<table style=\"width:100%;\">\n<colgroup>\n<col style=\"width: 11%\"/>\n<col style=\"width: 26%\"/>\n<col style=\"width: 15%\"/>\n<col style=\"width: 15%\"/>\n<col style=\"width: 15%\"/>\n<col style=\"width: 15%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td colspan=\"2\">\n<p>名 称</p>\n</td>\n<td>\n<p>I</p>\n</td>\n<td>\n<p>Ⅱ</p>\n</td>\n<td>\n<p>Ⅲ</p>\n</td>\n<td>\n<p>IV</p>\n</td>\n</tr>\n<tr>\n<td rowspan=\"2\">\n<p>汽车库</p>\n</td>\n<td>\n<p>停车数量(辆)</p>\n</td>\n<td>\n<p>&gt;300</p>\n</td>\n<td>\n<p>151～300</p>\n</td>\n<td>\n<p>51～150</p>\n</td>\n<td>\n<p>≤50</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>总建筑面积S(m²)</p>\n</td>\n<td>\n<p>S&gt;10000</p>\n</td>\n<td>\n<p>5000&lt; S≤10000</p>\n</td>\n<td>\n<p>2000&lt; S≤5000</p>\n</td>\n<td>\n<p>S≤2000</p>\n</td>\n</tr>\n<tr>\n<td rowspan=\"2\">\n<p>修车库</p>\n</td>\n<td>\n<p>车位数(个)</p>\n</td>\n<td>\n<p>&gt;15</p>\n</td>\n<td>\n<p>6~15</p>\n</td>\n<td>\n<p>3～5</p>\n</td>\n<td>\n<p>≤2</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>总建筑面积S(m²)</p>\n</td>\n<td>\n<p>S&gt;3000</p>\n</td>\n<td>\n<p>1000&lt; S≤3000</p>\n</td>\n<td>\n<p>500&lt; S≤1000</p>\n</td>\n<td>\n<p>S≤500</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>停车场</p>\n</td>\n<td>\n<p>停车数量(辆)</p>\n</td>\n<td>\n<p>&gt;400</p>\n</td>\n<td>\n<p>251～400</p>\n</td>\n<td>\n<p>101～250</p>\n</td>\n<td>\n<p>≤100</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": "注：1 当屋面露天停车场与下部汽车库共用汽车坡道时，其停车数量应计算在汽车库的车辆总数内。 2 室外坡道、屋面露天停车场的建筑面积可不计入汽车库的建筑面积之内。 3 公交汽车库的建筑面积可按本表的规定值增加2.0倍。",
+        "id": 2,
+        "entire_table_name": "表3.0.1 汽车库、修车库、停车场的分类"
+    },
+    {
+        "table_name": "汽车库、修车库构件的燃烧性能和耐火极限(h)",
+        "table_index": "表3.0.2",
+        "html": "<table style=\"width:100%;\">\n<colgroup>\n<col style=\"width: 5%\"/>\n<col style=\"width: 35%\"/>\n<col style=\"width: 19%\"/>\n<col style=\"width: 19%\"/>\n<col style=\"width: 19%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td colspan=\"2\" rowspan=\"2\">\n<p>建筑构件名称</p>\n</td>\n<td colspan=\"3\">\n<p>耐火等级</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>一级</p>\n</td>\n<td>\n<p>二级</p>\n</td>\n<td>\n<p>三级</p>\n</td>\n</tr>\n<tr>\n<td rowspan=\"4\">\n<p>墙</p>\n</td>\n<td>\n<p>防火墙</p>\n</td>\n<td>\n<p>不燃性3.00</p>\n</td>\n<td>\n<p>不燃性3.00</p>\n</td>\n<td>\n<p>不燃性3.00</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>承重墙</p>\n</td>\n<td>\n<p>不燃性3.00</p>\n</td>\n<td>\n<p>不燃性 2.50</p>\n</td>\n<td>\n<p>不燃性2.00</p>\n</td>\n</tr>\n<tr>\n<td style=\"text-align: right;\">楼梯间和前室的墙、防火隔墙</td>\n<td>\n<p>不燃性2.00</p>\n</td>\n<td>\n<p>不燃性 2.00</p>\n</td>\n<td>\n<p>不燃性2.00</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>隔墙、非承重外墙</p>\n</td>\n<td>\n<p>不燃性 1.00</p>\n</td>\n<td>\n<p>不燃性1.00</p>\n</td>\n<td>\n<p>不燃性0.50</p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\">\n<p>柱</p>\n</td>\n<td>\n<p>不燃性3.00</p>\n</td>\n<td>\n<p>不燃性 2.50</p>\n</td>\n<td>\n<p>不燃性 2.00</p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\">\n<p>梁</p>\n</td>\n<td>\n<p>不燃性2.00</p>\n</td>\n<td>\n<p>不燃性1.50</p>\n</td>\n<td>\n<p>不燃性 1.00</p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\">\n<p>楼 板</p>\n</td>\n<td>\n<p>不燃性 1.50</p>\n</td>\n<td>\n<p>不燃性 1.00</p>\n</td>\n<td>\n<p>不燃性 0.50</p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\">\n<p>疏散楼梯、坡道</p>\n</td>\n<td>\n<p>不燃性 1.50</p>\n</td>\n<td>\n<p>不燃性 1.00</p>\n</td>\n<td>\n<p>不燃性 1.00</p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\">\n<p>屋顶承重构件</p>\n</td>\n<td>\n<p>不燃性 1.50</p>\n</td>\n<td>\n<p>不燃性 1.00</p>\n</td>\n<td>\n<p>可燃性0.50</p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\">\n<p>吊顶(包括吊顶格栅)</p>\n</td>\n<td>\n<p>不燃性0.25</p>\n</td>\n<td>\n<p>不燃性0.25</p>\n</td>\n<td>\n<p>难燃性0.15</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": "注：预制钢筋混凝土构件的节点缝隙或金属承重构件的外露部位应加设防火保护层，其耐火极限不应低于表中相应构件的规定。",
+        "id": 3,
+        "entire_table_name": "表3.0.2 汽车库、修车库构件的燃烧性能和耐火极限(h)"
+    },
+    {
+        "table_name": "汽车库、修车库、停车场之间及汽车库、修车库、停车场与除甲类物品仓库外的其他建筑物的防火间距(m)",
+        "table_index": "表4.2.1",
+        "html": "<table style=\"width:100%;\">\n<colgroup>\n<col style=\"width: 31%\"/>\n<col style=\"width: 13%\"/>\n<col style=\"width: 13%\"/>\n<col style=\"width: 13%\"/>\n<col style=\"width: 13%\"/>\n<col style=\"width: 13%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p>名称和耐火等级</p>\n</td>\n<td colspan=\"2\">\n<p>汽车库、修车库</p>\n</td>\n<td colspan=\"3\">\n<p>厂房、仓库、民用建筑</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>一、二级</p>\n</td>\n<td>\n<p>三级</p>\n</td>\n<td>\n<p>一、二级</p>\n</td>\n<td>\n<p>三级</p>\n</td>\n<td>\n<p>四级</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>一、二级汽车库、修车库</p>\n</td>\n<td>\n<p>10</p>\n</td>\n<td>\n<p>12</p>\n</td>\n<td>\n<p>10</p>\n</td>\n<td>\n<p>12</p>\n</td>\n<td >\n<p>14</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>三级汽车库、修车库</p>\n</td>\n<td>\n<p>12</p>\n</td>\n<td>\n<p>14</p>\n</td>\n<td>\n<p>12</p>\n</td>\n<td>\n<p>14</p>\n</td>\n<td>\n<p>16</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>停 车 场</p>\n</td>\n<td>\n<p>6</p>\n</td>\n<td>\n<p>8</p>\n</td>\n<td>\n<p>6</p>\n</td>\n<td>\n<p>8</p>\n</td>\n<td>\n<p>10</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": "注：1 防火间距应按相邻建筑物外墙的最近距离算起，如外墙有凸出的可燃物构件时，则应从其凸出部分外缘算起，停车场从靠近建筑物的最近停车位置边缘算起。 2 厂房、仓库的火灾危险性分类应符合现行国家标准《建筑设计防火规范》 GB 50016的有关规定。",
+        "id": 4,
+        "entire_table_name": "表4.2.1 汽车库、修车库、停车场之间及汽车库、修车库、停车场与除甲类物品仓库外的其他建筑物的防火间距(m)"
+    },
+    {
+        "table_name": "汽车库、修车库、停车场与甲类物品仓库的防火间距(m)",
+        "table_index": "表4.2.4",
+        "html": "<table style=\"width:100%;\">\n<colgroup>\n<col style=\"width: 19%\"/>\n<col style=\"width: 22%\"/>\n<col style=\"width: 14%\"/>\n<col style=\"width: 14%\"/>\n<col style=\"width: 14%\"/>\n<col style=\"width: 15%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td colspan=\"2\" rowspan=\"2\">\n<p>名 称</p>\n</td>\n<td rowspan=\"2\">\n<p>总容量(t)</p>\n</td>\n<td colspan=\"2\">\n<p>汽车库、修车库</p>\n</td>\n<td rowspan=\"2\">\n<p>停车场</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>一、二级</p>\n</td>\n<td>\n<p>三级</p>\n</td>\n</tr>\n<tr>\n<td rowspan=\"2\">\n<p>甲类物品仓库</p>\n</td>\n<td>\n<p>3、4项</p>\n</td>\n<td>\n<p>≤5 &gt;5</p>\n</td>\n<td>\n<p>15</p>\n<p>20</p>\n</td>\n<td>\n<p>20</p>\n<p>25</p>\n</td>\n<td>\n<p>15</p>\n<p>20</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>1、2、5、6项</p>\n</td>\n<td>\n<p>≤10 &gt;10</p>\n</td>\n<td>\n<p>12</p>\n<p>15</p>\n</td>\n<td>\n<p>15</p>\n<p>20</p>\n</td>\n<td>\n<p>12</p>\n<p>15</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": "注：1 甲类物品的分项应符合现行国家标准《建筑设计防火规范》GB 50016的有 关规定。 2 甲、乙类物品运输车的汽车库、修车库、停车场与甲类物品仓库的防火间距 应按本表的规定值增加5m。",
+        "id": 5,
+        "entire_table_name": "表4.2.4 汽车库、修车库、停车场与甲类物品仓库的防火间距(m)"
+    },
+    {
+        "table_name": "汽车库、修车库、停车场与易燃、可燃液体储罐，可燃气体储罐，以及液化石油气储罐的防火间距(m)",
+        "table_index": "表4.2.6",
+        "html": "<table style=\"width:100%;\">\n<colgroup>\n<col style=\"width: 22%\"/>\n<col style=\"width: 19%\"/>\n<col style=\"width: 19%\"/>\n<col style=\"width: 19%\"/>\n<col style=\"width: 19%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p>名称</p>\n</td>\n<td rowspan=\"2\">\n<p>总容量(积) (m³)</p>\n</td>\n<td colspan=\"2\">\n<p>汽车库、修车库</p>\n</td>\n<td rowspan=\"2\">\n<p>停车场</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>一、二级</p>\n</td>\n<td>\n<p>三级</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>易燃液体储罐</p>\n</td>\n<td>\n<p>1~50</p>\n<p>51~200</p>\n<p>201~1000</p>\n<p>1001～5000</p>\n</td>\n<td>\n<p>12</p>\n<p>15</p>\n<p>20</p>\n<p>25</p>\n</td>\n<td>\n<p>15</p>\n<p>20</p>\n<p>25</p>\n<p>30</p>\n</td>\n<td>\n<p>12</p>\n<p>15</p>\n<p>20</p>\n<p>25</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>可燃液体储罐</p>\n</td>\n<td>\n<p>5～250</p>\n<p>251~1000</p>\n<p>1001～5000</p>\n<p>5001～25000</p>\n</td>\n<td>\n<p>12</p>\n<p>15</p>\n<p>20</p>\n<p>25</p>\n</td>\n<td>\n<p>15</p>\n<p>20</p>\n<p>25</p>\n<p>30</p>\n</td>\n<td>\n<p>12</p>\n<p>15</p>\n<p>20</p>\n<p>25</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>湿式可燃 气体储罐</p>\n</td>\n<td>\n<p>≤1000</p>\n<p>1001~10000</p>\n<p>&gt;10000</p>\n</td>\n<td>\n<p>12</p>\n<p>15</p>\n<p>20</p>\n</td>\n<td>\n<p>15</p>\n<p>20</p>\n<p>25</p>\n</td>\n<td>\n<p>12</p>\n<p>15</p>\n<p>20</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>液化石油气储罐</p>\n</td>\n<td>\n<p>1~30</p>\n<p>31～200</p>\n<p>201～500</p>\n<p>&gt;500</p>\n</td>\n<td>\n<p>18</p>\n<p>20</p>\n<p>25</p>\n<p>30</p>\n</td>\n<td>\n<p>20</p>\n<p>25</p>\n<p>30</p>\n<p>40</p>\n</td>\n<td>\n<p>18</p>\n<p>20</p>\n<p>25</p>\n<p>30</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": "注：1 防火间距应从距汽车库、修车库、停车场最近的储罐外壁算起，但设有防火 堤的储罐，其防火堤外侧基脚线距汽车库、修车库、停车场的距离不应小 于10m。 2 计算易燃、可燃液体储罐区总容量时，1m³的易燃液体按5m³的可燃液体 计 算 。 3 干式可燃气体储罐与汽车库、修车库、停车场的防火间距，当可燃气体的密 度比空气大时，应按本表对湿式可燃气体储罐的规定增加25%;当可燃气 体的密度比空气小时，可执行本表对湿式可燃气体储罐的规定。固定容积 的可燃气体储罐与汽车库、修车库、停车场的防火间距，不应小于本表对湿 式可燃气体储罐的规定。固定容积的可燃气体储罐的总容积按储罐几何 容积(m³) 和设计储存压力(绝对压力，105Pa) 的乘积计算。 4 容积小于1m³的易燃液体储罐或小于5m³的可燃液体储罐与汽车库、修车 库、停车场的防火间距，当采用防火墙隔开时，其防火间距可不限。",
+        "id": 6,
+        "entire_table_name": "表4.2.6 汽车库、修车库、停车场与易燃、可燃液体储罐，可燃气体储罐，以及液化石油气储罐的防火间距(m)"
+    },
+    {
+        "table_name": "汽车库、修车库、停车场与可燃材料露天、半露天堆场的防火间距(m)",
+        "table_index": "表4.2.7",
+        "html": "<table style=\"width:100%;\">\n<colgroup>\n<col style=\"width: 9%\"/>\n<col style=\"width: 20%\"/>\n<col style=\"width: 26%\"/>\n<col style=\"width: 14%\"/>\n<col style=\"width: 14%\"/>\n<col style=\"width: 15%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td colspan=\"2\" rowspan=\"2\">\n<p>名 称</p>\n</td>\n<td rowspan=\"2\">\n<p>总储量</p>\n</td>\n<td colspan=\"2\">\n<p>汽车库、修车库</p>\n</td>\n<td rowspan=\"2\">\n<p>停车场</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>一、二级</p>\n</td>\n<td>\n<p>三级</p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\">\n<p>稻草、麦秸、芦苇等</p>\n<p>(t)</p>\n</td>\n<td>\n<p>10~5000</p>\n<p>5001~10000</p>\n<p>10001～20000</p>\n</td>\n<td>\n<p>15</p>\n<p>20</p>\n<p>25</p>\n</td>\n<td>\n<p>20</p>\n<p>25</p>\n<p>30</p>\n</td>\n<td>\n<p>15</p>\n<p>20</p>\n<p>25</p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\">\n<p>棉麻、毛、化纤、百货</p>\n<p>(t)</p>\n</td>\n<td>\n<p>10～500</p>\n<p>501~1000</p>\n<p>1001～5000</p>\n</td>\n<td>\n<p>10</p>\n<p>15</p>\n<p>20</p>\n</td>\n<td>\n<p>15</p>\n<p>20</p>\n<p>25</p>\n</td>\n<td>\n<p>10</p>\n<p>15</p>\n<p>20</p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\">\n<p>煤和焦炭(t)</p>\n</td>\n<td>\n<p>1000～5000 &gt;5000</p>\n</td>\n<td>\n<p>6</p>\n<p>8</p>\n</td>\n<td>\n<p>8</p>\n<p>10</p>\n</td>\n<td>\n<p>6</p>\n<p>8</p>\n</td>\n</tr>\n<tr>\n<td rowspan=\"2\">\n<p>粮食</p>\n</td>\n<td>\n<p>筒仓(t)</p>\n</td>\n<td>\n<p>10～5000 5001~20000</p>\n</td>\n<td>\n<p>10</p>\n<p>15</p>\n</td>\n<td>\n<p>15</p>\n<p>20</p>\n</td>\n<td>\n<p>10</p>\n<p>15</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>席穴囤(t)</p>\n</td>\n<td>\n<p>10～5000 5001~20000</p>\n</td>\n<td>\n<p>15</p>\n<p>20</p>\n</td>\n<td>\n<p>20</p>\n<p>25</p>\n</td>\n<td>\n<p>15</p>\n<p>20</p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\">\n<p>木材等可燃材料(m³)</p>\n</td>\n<td>\n<p>50~1000 1001~10000</p>\n</td>\n<td>\n<p>10</p>\n<p>15</p>\n</td>\n<td>\n<p>15</p>\n<p>20</p>\n</td>\n<td>\n<p>10</p>\n<p>15</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": "",
+        "id": 7,
+        "entire_table_name": "表4.2.7 汽车库、修车库、停车场与可燃材料露天、半露天堆场的防火间距(m)"
+    },
+    {
+        "table_name": "汽车库防火分区的最大允许建筑面积(m²)",
+        "table_index": "表5.1.1",
+        "html": "<table style=\"width:100%;\">\n<colgroup>\n<col style=\"width: 19%\"/>\n<col style=\"width: 26%\"/>\n<col style=\"width: 26%\"/>\n<col style=\"width: 25%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>耐火等级</p>\n</td>\n<td>\n<p>单层汽车库</p>\n</td>\n<td>\n<p>多层汽车库、 半地下汽车库</p>\n</td>\n<td>\n<p>地下汽车库、 高层汽车库</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>一、二级</p>\n</td>\n<td>\n<p>3000</p>\n</td>\n<td>\n<p>2500</p>\n</td>\n<td>\n<p>2000</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>三级</p>\n</td>\n<td>\n<p>1000</p>\n</td>\n<td>\n<p>不允许</p>\n</td>\n<td>\n<p>不允许</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": "注：除本规范另有规定外，防火分区之间应采用符合本规范规定的防火墙、防火卷 帘等分隔。",
+        "id": 8,
+        "entire_table_name": "表5.1.1 汽车库防火分区的最大允许建筑面积(m²)"
+    },
+    {
+        "table_name": "汽车之间和汽车与墙、柱之间的水平距离(m)",
+        "table_index": "表6.0.16",
+        "html": "<table style=\"width:100%;\">\n<colgroup>\n<col style=\"width: 19%\"/>\n<col style=\"width: 20%\"/>\n<col style=\"width: 20%\"/>\n<col style=\"width: 20%\"/>\n<col style=\"width: 19%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<p>项 目</p>\n</td>\n<td colspan=\"4\">\n<p>汽车尺寸(m)</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>车长≤6或 车宽≤1.8</p>\n</td>\n<td>\n<p>6&lt;车长≤8或 1.8&lt;车宽≤2.2</p>\n</td>\n<td>\n<p>8&lt;车长≤12或 2.2&lt;车宽≤2.5</p>\n</td>\n<td>\n<p>车长&gt;12或 车宽&gt;2.5</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>汽车与汽车</p>\n</td>\n<td>\n<p>0.5</p>\n</td>\n<td>\n<p>0.7</p>\n</td>\n<td>\n<p>0.8</p>\n</td>\n<td>\n<p>0.9</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>汽车与墙</p>\n</td>\n<td>\n<p>0.5</p>\n</td>\n<td>\n<p>0.5</p>\n</td>\n<td>\n<p>0.5</p>\n</td>\n<td>\n<p>0.5</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>汽车与柱</p>\n</td>\n<td>\n<p>0.3</p>\n</td>\n<td>\n<p>0.3</p>\n</td>\n<td>\n<p>0.4</p>\n</td>\n<td>\n<p>0.4</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": "注：当墙、柱外有暖气片等突出物时，汽车与墙、柱之间的水平距离应从其凸出部 分外缘算起。",
+        "id": 9,
+        "entire_table_name": "表6.0.16 汽车之间和汽车与墙、柱之间的水平距离(m)"
+    },
+    {
+        "table_name": "汽车库、修车库内每个防烟分区排烟风机的排烟量",
+        "table_index": "表8.2.5",
+        "html": "<table style=\"width:99%;\">\n<colgroup>\n<col style=\"width: 24%\"/>\n<col style=\"width: 24%\"/>\n<col style=\"width: 24%\"/>\n<col style=\"width: 24%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>汽车库、修车库的</p>\n<p>净高(m)</p>\n</td>\n<td>\n<p>汽车库、修车库的 排烟量(m³/h)</p>\n</td>\n<td>\n<p>汽车库、修车库的</p>\n<p>净高(m)</p>\n</td>\n<td>\n<p>汽车库、修车库的 排烟量(m³/h)</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>3.0及以下</p>\n</td>\n<td>\n<p>30000</p>\n</td>\n<td>\n<p>7.0</p>\n</td>\n<td>\n<p>36000</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>4.0</p>\n</td>\n<td>\n<p>31500</p>\n</td>\n<td>\n<p>8.0</p>\n</td>\n<td>\n<p>37500</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>5.0</p>\n</td>\n<td>\n<p>33000</p>\n</td>\n<td>\n<p>9.0</p>\n</td>\n<td>\n<p>39000</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>6.0</p>\n</td>\n<td>\n<p>34500</p>\n</td>\n<td>\n<p>9.0以上</p>\n</td>\n<td>\n<p>40500</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": "注：建筑空间净高位于表中两个高度之间的，按线性插值法取值。",
+        "id": 10,
+        "entire_table_name": "表8.2.5 汽车库、修车库内每个防烟分区排烟风机的排烟量"
+    }
+]

@@ -1,0 +1,18 @@
+[
+    {
+        "table_name": "防火封堵施工过程检查记录",
+        "table_index": "表A",
+        "html": "<table style=\"width:90%;\">\n<colgroup>\n<col style=\"width: 17%\"/>\n<col style=\"width: 16%\"/>\n<col style=\"width: 7%\"/>\n<col style=\"width: 19%\"/>\n<col style=\"width: 4%\"/>\n<col style=\"width: 24%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>工程名称</p>\n</td>\n<td colspan=\"2\"></td>\n<td>\n<p>建设单位</p>\n</td>\n<td colspan=\"2\"></td>\n</tr>\n<tr>\n<td>\n<p>设计单位</p>\n</td>\n<td colspan=\"2\"></td>\n<td>\n<p>施工单位</p>\n</td>\n<td colspan=\"2\"></td>\n</tr>\n<tr>\n<td>\n<p>监理单位</p>\n</td>\n<td colspan=\"2\"></td>\n<td>\n<p>执行标准</p>\n</td>\n<td colspan=\"2\"></td>\n</tr>\n<tr>\n<td>\n<p>防火封堵部位</p>\n</td>\n<td>\n<p>设计要求</p>\n</td>\n<td colspan=\"3\">\n<p>施工记录</p>\n</td>\n<td>\n<p>监理查验记录</p>\n</td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td colspan=\"3\"></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td colspan=\"3\"></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td colspan=\"3\"></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td colspan=\"3\"></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td colspan=\"3\"></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td colspan=\"3\"></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td colspan=\"3\"></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td colspan=\"3\"></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td colspan=\"3\"></td>\n<td></td>\n</tr>\n<tr>\n<td colspan=\"2\">\n<p>施工质量负责人(签章):</p>\n<p>年 月 日</p>\n</td>\n<td colspan=\"3\" style=\"text-align: right;\"><p>施工单位技术负责人(签章):</p>\n\n<p>年 月 日</p>\n</td>\n<td>\n<p>监理工程师(签章):</p>\n<p>年 月 日</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": "",
+        "id": 1,
+        "entire_table_name": "表A 防火封堵施工过程检查记录"
+    },
+    {
+        "table_name": "防火封堵隐蔽工程质量验收记录",
+        "table_index": "表B",
+        "html": "<table style=\"width:90%;\">\n<colgroup>\n<col style=\"width: 17%\"/>\n<col style=\"width: 24%\"/>\n<col style=\"width: 12%\"/>\n<col style=\"width: 14%\"/>\n<col style=\"width: 2%\"/>\n<col style=\"width: 19%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>工程名称</p>\n</td>\n<td colspan=\"2\"></td>\n<td colspan=\"2\">\n<p>建设单位</p>\n</td>\n<td></td>\n</tr>\n<tr>\n<td>\n<p>设计单位</p>\n</td>\n<td colspan=\"2\"></td>\n<td colspan=\"2\">\n<p>施工单位</p>\n</td>\n<td></td>\n</tr>\n<tr>\n<td>\n<p>监理单位</p>\n</td>\n<td colspan=\"2\"></td>\n<td colspan=\"2\">\n<p>隐蔽部位</p>\n</td>\n<td></td>\n</tr>\n<tr>\n<td>\n<p>防火封堵部位</p>\n</td>\n<td colspan=\"2\">\n<p>设计要求</p>\n</td>\n<td colspan=\"3\">\n<p>验收结果</p>\n</td>\n</tr>\n<tr>\n<td></td>\n<td colspan=\"2\"></td>\n<td colspan=\"3\"></td>\n</tr>\n<tr>\n<td></td>\n<td colspan=\"2\"></td>\n<td colspan=\"3\"></td>\n</tr>\n<tr>\n<td></td>\n<td colspan=\"2\"></td>\n<td colspan=\"3\"></td>\n</tr>\n<tr>\n<td>\n<p>验收结论</p>\n</td>\n<td colspan=\"5\"></td>\n</tr>\n<tr>\n<td rowspan=\"2\">\n<p>验收单位</p>\n</td>\n<td>\n<p>施工单位</p>\n</td>\n<td colspan=\"2\">\n<p>监理单位</p>\n</td>\n<td colspan=\"2\">\n<p>建设单位</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>(签章)</p>\n<p>项目负责人：(签章)</p>\n<p>年 月 日</p>\n</td>\n<td colspan=\"2\">\n<p>(签章)</p>\n<p>监理负责人：(签章)</p>\n<p>年 月 日</p>\n</td>\n<td colspan=\"2\">\n<p>(签章)</p>\n\n<p>项目负责人：(签章)</p>\n\n<p>年 月 日</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": "",
+        "id": 2,
+        "entire_table_name": "表B 防火封堵隐蔽工程质量验收记录"
+    }
+]

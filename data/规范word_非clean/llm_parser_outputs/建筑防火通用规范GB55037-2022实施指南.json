@@ -1,0 +1,155 @@
+[
+    {
+        "table_name": "部分可燃气体和蒸汽在空气中的最小点火能量/mJ",
+        "table_index": "表2-1",
+        "html": "<table style=\"width:39%;\"><colgroup><col style=\"width: 20%\"/><col style=\"width: 19%\"/></colgroup><tbody><tr><td><p>甲烧 乙烧</p></td><td><p>0.470 0.285</p></td></tr><tr><td><p>丙炾</p></td><td><p>0.305</p></td></tr><tr><td><p>庚烧</p></td><td><p>0.700</p></td></tr><tr><td><p>氯丙烧</p></td><td><p>1.080</p></td></tr><tr><td><p>乙烯</p></td><td><p>0.096</p></td></tr><tr><td><p>丙烯</p></td><td><p>0.282</p></td></tr><tr><td><p>丁二烯</p><p>乙块</p></td><td><p>0.175 0.020</p></td></tr><tr><td><p>丙快</p></td><td><p>0.152</p></td></tr></tbody></table>",
+        "notes": "注：@《防止静电事故通用导则》GB 12158—90已被《防止静电事故通用导则》 GB 12158—2006替代。 @《粉尘爆炸泄压指南》GB厅 15605—95已被《粉尘爆炸泄压指南》GB!f 15605—2008替代。",
+        "id": 1,
+        "entire_table_name": "表2-1 部分可燃气体和蒸汽在空气中的最小点火能量/mJ",
+        "html_optimized": true
+    },
+    {
+        "table_name": "可燃物被引燃难易程度的粗略分类",
+        "table_index": "表3-1",
+        "html": "<table style=\"width:79%;\"><colgroup><col style=\"width: 37%\"/><col style=\"width: 41%\"/></colgroup><tbody><tr><td><p>可燃物类别</p></td><td><p>单位面积可燃物表面所需临界引燃辐</p><p>射热流密度/ (kW/m²)</p></td></tr><tr><td><p>易引燃的固体可燃物</p></td><td><p>10</p></td></tr><tr><td><p>一般可引燃的固体可燃物</p></td><td><p>20</p></td></tr><tr><td><p>难引燃的固体可燃物</p></td><td><p>40</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 2,
+        "entire_table_name": "表3-1 可燃物被引燃难易程度的粗略分类",
+        "html_optimized": true
+    },
+    {
+        "table_name": "火灾条件下喷头启动时间及启动时的火灾热释放速率",
+        "table_index": "表3-2",
+        "html": "<table style=\"width:79%;\"><colgroup><col style=\"width: 57%\"/><col style=\"width: 21%\"/></colgroup><tbody><tr><td><p>自动喷水灭火系统的设置参数和火源参数</p></td><td><p>热释放速率</p></td></tr><tr><td><p>喷头安装高度Im 喷头 RTI/ (m<sup>1/2</sup> . s<sup>1/2</sup>)</p></td><td><p>3</p><p>50</p></td></tr><tr><td><p>环境温度1°C</p></td><td><p>24</p></td></tr><tr><td><p>洒水喷头的动作温度冗</p></td><td><p>68</p></td></tr><tr><td><p>喷头间距Im</p></td><td><p>2.5</p></td></tr><tr><td><p>火灾增长系数I (kW/s<sup>2</sup>)</p></td><td><p>0.046 89</p></td></tr><tr><td><p>自动喷水灭火系统启动时间/s</p></td><td><p>161</p></td></tr><tr><td><p>自动喷水灭火系统启动时的火灾热释放速率<br/>（考虑 1.2倍的系数）/MW</p></td><td><p>1.5</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 3,
+        "entire_table_name": "表3-2 火灾条件下喷头启动时间及启动时的火灾热释放速率",
+        "html_optimized": true
+    },
+    {
+        "table_name": "微元面dA1 与某一表面平行相对情况下的角系数值",
+        "table_index": "表3-3",
+        "html": "<table style=\"width:81%;\"><colgroup><col style=\"width: 7%\"/><col style=\"width: 7%\"/><col style=\"width: 7%\"/><col style=\"width: 7%\"/><col style=\"width: 7%\"/><col style=\"width: 7%\"/><col style=\"width: 7%\"/><col style=\"width: 7%\"/><col style=\"width: 7%\"/><col style=\"width: 7%\"/><col style=\"width: 7%\"/><col style=\"width: 7%\"/><col style=\"width: 7%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>2.0</p></td><td colspan=\"12\"></td></tr><tr><td colspan=\"2\"><p>1</p><p>0.178</p></td><td colspan=\"2\"><p>0.9 0.8</p><p>0.178 0.177</p></td><td><p>0.7</p><p>0.175</p></td><td><p>0.6 0.172</p></td><td colspan=\"5\"><p>0.5 0.4 0.3 0.2</p><p>0.167 0.161 0.149 0.132</p></td><td><p>0.1 0.102</p></td></tr><tr><td><p>1.0</p></td><td colspan=\"2\"><p>0.139</p></td><td colspan=\"2\"><p>0.138 0.137</p></td><td colspan=\"2\"><p>0.136 0.133</p></td><td colspan=\"2\"><p>0.129</p></td><td><p>0.123</p></td><td colspan=\"2\"><p>0.113 0.099</p></td><td><p>0.075</p></td></tr><tr><td><p>0.9</p></td><td colspan=\"2\"><p>0.132</p></td><td colspan=\"2\"><p>0.132 0.131</p></td><td colspan=\"2\"><p>0.130 0.127</p></td><td colspan=\"3\"><p>0.123 0.117</p></td><td><p>0.108</p></td><td><p>0.094</p></td><td><p>0.071</p></td></tr><tr><td><p>0.8 0.7</p></td><td><p>0.125</p><p>0.117</p></td><td colspan=\"3\"><p>0.125 0.124</p><p>0.116 0.116</p></td><td colspan=\"2\"><p>0.122 0.120</p><p>0.115 0.112</p></td><td colspan=\"3\"><p>0.116 0.111 0.109 0.104</p></td><td><p>0.102</p><p>0.096</p></td><td><p>0.089</p><p>0.083</p></td><td><p>0.067</p><p>0.063</p></td></tr><tr><td colspan=\"2\"><p>0.6 0.107</p></td><td colspan=\"2\"><p>0.107</p></td><td><p>0.106</p></td><td colspan=\"2\"><p>0.105 0.103</p></td><td colspan=\"3\"><p>0.100 0.096</p></td><td><p>0.088</p></td><td><p>0.077</p></td><td><p>0.058</p></td></tr><tr><td colspan=\"2\"><p>0.5 0.097</p></td><td colspan=\"2\"><p>0.096</p></td><td><p>0.096</p></td><td colspan=\"2\"><p>0.095 0.093</p></td><td colspan=\"3\"><p>0.090 0.086</p></td><td><p>0.080</p></td><td colspan=\"2\"><p>0.070 0.053</p></td></tr><tr><td colspan=\"2\" rowspan=\"2\"><p>0.084 0.069</p></td><td colspan=\"2\"><p>0.083</p></td><td><p>0.083</p></td><td colspan=\"2\"><p>0.082 0.081</p></td><td colspan=\"3\"><p>0.079 0.075</p></td><td><p>0.070</p></td><td colspan=\"2\"><p>0.062 0.048</p></td></tr><tr><td colspan=\"2\"><p>0.068</p></td><td><p>0.068</p></td><td colspan=\"2\"><p>0.068 0.067</p></td><td colspan=\"4\"><p>0.065 0.063 0.059</p></td><td colspan=\"2\"><p>0.052 0.040</p></td></tr><tr><td colspan=\"2\"><p>0.2 0.051</p></td><td colspan=\"2\"><p>0.051</p></td><td><p>0.050</p></td><td><p>0.050</p></td><td><p>0.049</p></td><td colspan=\"4\"><p>0.048 0.047 0.045</p></td><td colspan=\"2\"><p>0.040 0.032</p></td></tr><tr><td colspan=\"4\"><p>0.1 0.028 0.028</p></td><td><p>0.028</p></td><td><p>0.028</p></td><td><p>0.028</p></td><td colspan=\"2\"><p>0.028</p></td><td colspan=\"4\"><p>0.027 0.026 0.024 0.021</p></td></tr><tr><td><p>0.09 0.08</p></td><td colspan=\"3\"><p>0.026 0.026</p><p>0.023 0.023</p></td><td><p>0.026</p><p>0.023</p></td><td><p>0.026</p><p>0.023</p></td><td><p>0.025 0.023</p></td><td colspan=\"2\"><p>0.025 0.023</p></td><td colspan=\"4\"><p>0.025 0.024 0.022 0.019</p><p>0.022 0.022 0.020 0.017</p></td></tr><tr><td><p>0.07 0.06</p></td><td colspan=\"4\"><p>0.021 0.021 0.021 0.018 0.018 0.018</p></td><td colspan=\"8\"><p>0.021 0.020 0.020 0.020 0.019 0.018 0.016 0.018 0.018 0.017 0.0170.017 0.016 0.014</p></td></tr><tr><td><p>0.05</p></td><td colspan=\"4\"><p>0.015 0.015 0.015</p></td><td colspan=\"3\"><p>0.015 0.015 0.015</p></td><td colspan=\"5\"><p>0.015 0.014 0.014 0.013</p></td></tr><tr><td><p>0.04</p></td><td colspan=\"4\"><p>0.012 0.012 0.012</p></td><td colspan=\"3\"><p>0.012 0.012 0.012</p></td><td colspan=\"3\"><p>0.012 0.012</p></td><td colspan=\"2\"><p>0.011 0.010</p></td></tr><tr><td><p>0.03</p></td><td colspan=\"10\"><p>0.009 0.009 0.009 0.009 0.009 0.009 0.009 0.009</p></td><td colspan=\"2\"><p>0.009 0.008</p></td></tr><tr><td><p>0.02</p></td><td><p>0.006</p></td><td colspan=\"5\"><p>0.006 0.006 0.006 0.006</p></td><td><p>0.006</p></td><td colspan=\"3\"><p>0.006 0.006</p></td><td colspan=\"2\"><p>0.006 0.006</p></td></tr><tr><td><p>0.01</p></td><td><p>0.003</p></td><td colspan=\"5\"><p>0.003 0.003 0.003 0.003</p></td><td colspan=\"4\"><p>0.003 0.003 0.003</p></td><td colspan=\"2\"><p>0.003 0.003</p></td></tr></tbody></table>",
+        "notes": "注： a = LD1L2",
+        "id": 4,
+        "entire_table_name": "表3-3 微元面dA1 与某一表面平行相对情况下的角系数值",
+        "html_optimized": true
+    },
+    {
+        "table_name": "不同海拔高度与水泵最大吸上高度的关系",
+        "table_index": "表3-4",
+        "html": "<table style=\"width:80%;\"><colgroup><col style=\"width: 13%\"/><col style=\"width: 13%\"/><col style=\"width: 13%\"/><col style=\"width: 12%\"/><col style=\"width: 13%\"/><col style=\"width: 13%\"/></colgroup><tbody><tr><td><p>海拔 高度 /m</p></td><td><p>大气压/ kPa</p></td><td><p>理论吸上 高度 /m</p></td><td><p>海拔 高度 /m</p></td><td><p>大气压/ kPa</p></td><td><p>理论吸上 高度 /m</p></td></tr><tr><td><p>0</p></td><td><p>101.33</p></td><td><p>10.27</p></td><td><p>2 000</p></td><td><p>79.50</p></td><td><p>8.04</p></td></tr><tr><td><p>200</p></td><td><p>98.95</p></td><td><p>10.03</p></td><td><p>2 200</p></td><td><p>77.54</p></td><td><p>7.84</p></td></tr><tr><td><p>400</p></td><td><p>96.61</p></td><td><p>9.79</p></td><td><p>2 400</p></td><td><p>75.63</p></td><td><p>7.65</p></td></tr><tr><td><p>600</p></td><td><p>94.32</p></td><td><p>9.56</p></td><td><p>2 600</p></td><td><p>73.75</p></td><td><p>7.46</p></td></tr><tr><td><p>800</p></td><td><p>92.08</p></td><td><p>9.33</p></td><td><p>2 800</p></td><td><p>71.91</p></td><td><p>7.27</p></td></tr><tr><td><p>1 000</p></td><td><p>89.87</p></td><td><p>9.10</p></td><td><p>3 000</p></td><td><p>70.11</p></td><td><p>7.09</p></td></tr><tr><td><p>1 200</p></td><td><p>87.72</p></td><td><p>8.88</p></td><td><p>3 200</p></td><td><p>68.34</p></td><td><p>6.91</p></td></tr><tr><td><p>1 400</p></td><td><p>85.60</p></td><td><p>8.67</p></td><td><p>3 400</p></td><td><p>66.62</p></td><td><p>6.73</p></td></tr><tr><td><p>1 600</p></td><td><p>83.52</p></td><td><p>8.45</p></td><td><p>3 600</p></td><td><p>64.92</p></td><td><p>6.56</p></td></tr><tr><td><p>1 800</p></td><td><p>81.49</p></td><td><p>8.25</p></td><td><p>3 800</p></td><td><p>63.26</p></td><td><p>6.39</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 5,
+        "entire_table_name": "表3-4 不同海拔高度与水泵最大吸上高度的关系",
+        "html_optimized": true
+    },
+    {
+        "table_name": "常见消防车的满载总重量/kg",
+        "table_index": "表3-7",
+        "html": "<table style=\"width:100%;\"><tbody><tr><td>水罐车</td><td>SG65、SG65A 17 286; SHX5350、GXFSG160 35 300; CG60 17 000; SG120 26 000; SG40 13 320; SG55 14 500; SG60 14 100; SG170 31 200; SG35ZP 9 365; SG80 19 000; SG85 18 525; SG70 13 260; SP30 9 210; EQ144 5 000; SG36 9 700; EQ153A-F 5 500; SG110 26 450; SG35GD 11 000; SH5140GXF 4 000; SG55GD</td></tr><tr><td>泡沫车</td><td>CPP181 2 900; PM35GD 11 000; PM50ZD 12 500; GS140ZP 26 325; GS150ZP 31 500; GS150P 14 100; PM40ZP 11 500; PM55 14 100; PM60ZP 1 900; PM80、PM85 18 525; PM120 26 000; PM35ZP 9 210; PM55GD 14 500; PP30 9 410</td></tr><tr><td>供水车</td><td>东风144 5 500; GS70 13 315; GS1802P 31 500</td></tr><tr><td>干粉车</td><td>GF30 1 800; GF60 2 600</td></tr><tr><td>干粉－泡沫联用消防车</td><td>PF45 17 286; PF110 2 600</td></tr><tr><td>平台车/举高/抢险</td><td>CDZ53 33 000; CDZ40 2 630; CDZ32 2 700; CDZ20 9 600; CJQ25 11 095; SHX5110 14 500; TIXFQJ73</td></tr><tr><td>消防通信指挥车/火场供给</td><td>EQ140 3 000; CX10 3 230; FXZ25 2 160; FXZ25A 2 470; FXZ10 2 200; XXFZM10 3 864; XXFZM12 5 300; TQXZ20 5 020; QXZ16 4 095</td></tr></tbody></table>",
+        "notes": "",
+        "id": 6,
+        "entire_table_name": "表3-7 常见消防车的满载总重量/kg",
+        "html_optimized": true
+    },
+    {
+        "table_name": "常见类型消防车所需回车场地和转弯半径参数",
+        "table_index": "表3-8",
+        "html": "<table style=\"width:56%;\"><colgroup><col style=\"width: 1%\"/><col style=\"width: 18%\"/><col style=\"width: 21%\"/><col style=\"width: 15%\"/></colgroup><tbody><tr><td></td><td><p>转弯半径 Rim</p><p>≥9</p><p>≥12</p><p>≥16</p></td><td><p>回车场</p><p>（长x宽，mx m)</p><p>12 X 12</p><p>15 X 15</p><p>18 X 18</p></td><td><p>最大允许</p><p>纵坡 (i) /%</p><p>L≤8</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 7,
+        "entire_table_name": "表3-8 常见类型消防车所需回车场地和转弯半径参数",
+        "html_optimized": true
+    },
+    {
+        "table_name": "木结构建筑中防火墙间的允许建筑长度",
+        "table_index": "表4-2",
+        "html": "<table style=\"width:79%;\"><colgroup><col style=\"width: 29%\"/><col style=\"width: 8%\"/><col style=\"width: 8%\"/><col style=\"width: 7%\"/><col style=\"width: 8%\"/><col style=\"width: 16%\"/></colgroup><tbody><tr><td><p>耐火等级</p></td><td><p>1级</p></td><td colspan=\"3\"><p>II级</p></td><td><p>III级</p></td></tr><tr><td><p>层数／层</p></td><td><p>1~8</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3或4</p></td><td><p>1或2</p></td></tr><tr><td><p>防火墙间的允许</p><p>建筑长度 Im</p></td><td><p>不限</p></td><td><p>100</p></td><td><p>80</p></td><td><p>60</p></td><td><p>60</p></td></tr></tbody></table>",
+        "notes": "注：体育馆等高大空间建筑的建筑高度和建筑面积可适当增加。",
+        "id": 8,
+        "entire_table_name": "表4-2 木结构建筑中防火墙间的允许建筑长度",
+        "html_optimized": true
+    },
+    {
+        "table_name": "汽车库防火分区的最大允许建筑面积/m2",
+        "table_index": "表4-3",
+        "html": "<table style=\"width:100%; border-collapse: collapse; border: 1px solid black;\"><thead><tr><th style=\"border: 1px solid black;\">耐火等级</th><th style=\"border: 1px solid black;\">单层汽车库</th><th style=\"border: 1px solid black;\">多层汽车库、半地下汽车库</th><th style=\"border: 1px solid black;\">高层汽车库、地下汽车库</th></tr></thead><tbody><tr><td style=\"border: 1px solid black;\">一级</td><td style=\"border: 1px solid black;\">3 000</td><td style=\"border: 1px solid black;\">2 500</td><td style=\"border: 1px solid black;\">2 000</td></tr><tr><td style=\"border: 1px solid black;\">二级</td><td style=\"border: 1px solid black;\">2 500</td><td style=\"border: 1px solid black;\">2 000</td><td style=\"border: 1px solid black;\">1 000</td></tr><tr><td style=\"border: 1px solid black;\">三级</td><td style=\"border: 1px solid black;\">1 000</td><td style=\"border: 1px solid black;\">不允许</td><td style=\"border: 1px solid black;\">不允许</td></tr></tbody></table>",
+        "notes": "",
+        "id": 9,
+        "entire_table_name": "表4-3 汽车库防火分区的最大允许建筑面积/m2",
+        "html_optimized": true
+    },
+    {
+        "table_name": "不同耐火等级木结构建筑构件的燃烧性能和耐火极限/h",
+        "table_index": "表5-3",
+        "html": "<table style=\"width:79%;\"><colgroup><col style=\"width: 30%\"/><col style=\"width: 14%\"/><col style=\"width: 14%\"/><col style=\"width: 14%\"/></colgroup><tbody><tr><td><p>构件名称</p><p>防火墙</p><p>承重墙</p><p>非承重外墙</p><p>电梯井的墙</p></td><td><p>1级</p><p>不燃性 3.00</p><p>难燃性 2.00</p><p>难燃性 1.00</p><p>不燃性 1.00</p></td><td><p>Il级</p><p>不燃性 3.00</p><p>难燃性 1.00</p><p>难燃性 0.75</p><p>难燃性 1.00</p></td><td><p>皿级</p><p>不燃性 3.00</p><p>难燃性 0.50</p><p>可燃性</p><p>难燃性 0.50</p></td></tr><tr><td><p>楼梯间和前室的墙、 住宅建筑单元之间的墙和分户墙</p></td><td><p>难燃性 2.00</p></td><td><p>难燃性 1.00</p></td><td><p>难燃性 0.50</p></td></tr><tr><td><p>疏散走道两侧的隔墙</p></td><td><p>难燃性 1.00</p></td><td><p>难燃性 0.75</p></td><td><p>难燃性 0.25</p></td></tr><tr><td><p>房间隔墙</p></td><td><p>难燃性 0.75</p></td><td><p>难燃性 0.50</p></td><td><p>难燃性 0.25</p></td></tr><tr><td><p>承重柱</p></td><td><p>可燃性 2.50</p></td><td><p>可燃性 1.00</p></td><td><p>可燃性 1.00</p></td></tr><tr><td><p>禾衫小</p></td><td><p>可燃性 2.00</p></td><td><p>可燃性 1.00</p></td><td><p>可燃性 1.00</p></td></tr><tr><td><p>楼板</p></td><td><p>难燃性 1.50</p></td><td><p>难燃性 0.75</p></td><td><p>可燃性</p></td></tr><tr><td><p>屋顶承重构件</p></td><td><p>可燃性 1.00</p></td><td><p>可燃性 0.50</p></td><td><p>可燃性</p></td></tr><tr><td><p>疏散楼梯</p></td><td><p>难燃性 1.50</p></td><td><p>难燃性 0.50</p></td><td><p>可燃性</p></td></tr><tr><td><p>吊顶</p></td><td><p>难燃性 0.25</p></td><td><p>难燃性 0.15</p></td><td><p>可燃性</p></td></tr></tbody></table>",
+        "notes": "注： 1 除另有规定外， 当同一座Il级、 III级耐火等级木结构建筑存在不同高度的屋顶时，较低部分的屋面不应采用可燃性屋面，且Il级耐火等级木结构建筑中较低部分的屋面采用难燃性屋面时，屋面的耐火极限不应低千0.75h, 屋顶承重构件的燃烧性能和耐火极限应与梁相同。 2 轻型木屋顶除防水层、保温层及屋面板外，其余部分均应视为屋顶承重构件且不应采用可燃性构件，耐火极限不应低千0.50h。 3 4层的Il级耐火等级木结构建筑， 承重墙、承重柱、楼梯间和前室的墙、电梯井的墙、住宅建筑单元之间的墙和分户墙、疏散楼梯的耐火极限应按表中规定分别提高0.50h , 楼板的耐火极限不应低于l.OOh。 4 除房间隔墙和吊顶外， I级木结构建筑的构件不应使用轻型木结构构件。",
+        "id": 10,
+        "entire_table_name": "表5-3 不同耐火等级木结构建筑构件的燃烧性能和耐火极限/h",
+        "html_optimized": true
+    },
+    {
+        "table_name": "汽车库、修车库建筑构件的燃烧性能和耐火极限/h",
+        "table_index": "表5-4",
+        "html": "<table style=\"width:79%;\"><colgroup><col style=\"width: 29%\"/><col style=\"width: 16%\"/><col style=\"width: 16%\"/><col style=\"width: 16%\"/></colgroup><tbody><tr><td>构件名称</td><td>一级</td><td>二级</td><td>三级</td></tr><tr><td>防火墙</td><td>不燃性 3.00</td><td>不燃性 3.00</td><td>不燃性 3.00</td></tr><tr><td>承重墙、柱</td><td>不燃性 3.00</td><td>不燃性 2.50</td><td>不燃性 2.00</td></tr><tr><td>梯井、电梯井、单元墙、分户墙</td><td>不燃性 2.00</td><td>不燃性 2.00</td><td>不燃性 1.50</td></tr><tr><td>梁</td><td>不燃性 2.00</td><td>不燃性 1.50</td><td>不燃性 1.00</td></tr><tr><td>楼板</td><td>不燃性 1.50</td><td>不燃性 1.00</td><td>不燃性 0.50</td></tr><tr><td>疏散楼梯、坡道</td><td>不燃性 1.50</td><td>不燃性 1.00</td><td>不燃性 1.00</td></tr><tr><td>屋顶承重构件</td><td>不燃性 1.50</td><td>不燃性 1.00</td><td>可燃性 0.50</td></tr><tr><td>吊顶（包括吊顶格栅）</td><td>不燃性 0.25</td><td>不燃性 0.25</td><td>难燃性 0.15</td></tr></tbody></table>",
+        "notes": "注：预制钢筋混凝土构件的节点缝隙或金属承重构件的外露部位应加设防火保护层，其耐火极限不应低于表中相应构件的规定。",
+        "id": 11,
+        "entire_table_name": "表5-4 汽车库、修车库建筑构件的燃烧性能和耐火极限/h",
+        "html_optimized": true
+    },
+    {
+        "table_name": "仅设置l个安全出口或1部疏散楼梯的公共建筑",
+        "table_index": "表7.4.1",
+        "html": "<table style=\"width:79%;\"><colgroup><col style=\"width: 19%\"/><col style=\"width: 13%\"/><col style=\"width: 18%\"/><col style=\"width: 27%\"/></colgroup><tbody><tr><td><p>建筑的耐火</p><p>等级或类型</p><p>一 、 二级</p></td><td colspan=\"2\"><p>每层最大建筑</p><p>面积/m2</p><p>最多层数</p><p>3层 200</p></td><td><p>人数</p><p>第二、 三层的人 数</p><p>之和不大于50人</p></td></tr><tr><td><p>三级、木结构</p><p>建筑</p></td><td><p>3层</p></td><td><p>200</p></td><td><p>第二、 三层的人数</p><p>之和不大于25人</p></td></tr><tr><td><p>四级</p></td><td><p>2层</p></td><td><p>200</p></td><td><p>第二层人数不 大于</p><p>15人</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 12,
+        "entire_table_name": "表7.4.1 仅设置l个安全出口或1部疏散楼梯的公共建筑",
+        "html_optimized": true
+    },
+    {
+        "table_name": "疏散出口、 疏散走道和疏散楼梯每 100人所需最小 疏散净宽度(m/100人）",
+        "table_index": "表7.4.7",
+        "html": "<table style=\"width:80%;\"><tbody><tr><td>建筑层数或埋深</td><td>一、二级</td><td>三级、木结构</td><td>四级</td></tr><tr><td>地上1-2层</td><td>0.65</td><td>0.75</td><td>1.00</td></tr><tr><td>地上3层</td><td>0.75</td><td>1.00</td><td>/</td></tr><tr><td>地上不小于4层</td><td>1.00</td><td>1.25</td><td>/</td></tr><tr><td>地下埋深不大于10m</td><td>0.75</td><td>/</td><td>/</td></tr><tr><td>地下埋深大于10m或人密房间</td><td>1.00</td><td>/</td><td>/</td></tr></tbody></table>",
+        "notes": "",
+        "id": 13,
+        "entire_table_name": "表7.4.7 疏散出口、 疏散走道和疏散楼梯每 100人所需最小 疏散净宽度(m/100人）",
+        "html_optimized": true
+    },
+    {
+        "table_name": "美高梅酒店火灾时人员在不同楼层的聚集的数量和停留时间 @",
+        "table_index": "表10-1",
+        "html": "<table style=\"width:79%;\"><colgroup><col style=\"width: 26%\"/><col style=\"width: 26%\"/><col style=\"width: 26%\"/></colgroup><tbody><tr><td>楼层</td><td>时间/h</td><td>人数</td></tr><tr><td>7</td><td>0.6</td><td>3</td></tr><tr><td>8</td><td>1.5~1.75</td><td>14</td></tr><tr><td>9</td><td>2.5</td><td>5</td></tr><tr><td>10</td><td>1.2</td><td>53</td></tr><tr><td>11</td><td>1.5~2</td><td>30</td></tr><tr><td>12</td><td>2~3</td><td>53</td></tr><tr><td>14</td><td>1.5~2</td><td>8</td></tr><tr><td>15</td><td>2~3</td><td>38</td></tr><tr><td>16</td><td>2~3.5</td><td>35</td></tr><tr><td>17</td><td>2~2.5</td><td>84</td></tr><tr><td>18</td><td>2~3</td><td>20</td></tr><tr><td>19</td><td>2~3.5</td><td>13</td></tr><tr><td>20</td><td>2~3</td><td>13</td></tr><tr><td>22</td><td>2.5~3.5</td><td>25</td></tr><tr><td>23</td><td>2.5~3.25</td><td>20</td></tr><tr><td>24</td><td>3.5</td><td>4</td></tr><tr><td>25</td><td>3.5</td><td>不确定</td></tr></tbody></table>",
+        "notes": "注：(@) 引自美国消防工程师学会的 SFPE Handbook ofFire Protection Engineering (第 三版）。",
+        "id": 14,
+        "entire_table_name": "表10-1 美高梅酒店火灾时人员在不同楼层的聚集的数量和停留时间 @",
+        "html_optimized": true
+    },
+    {
+        "table_name": "建筑内消防应急照明和灯光疏散指示标志的备用电源的连续供电时间",
+        "table_index": "表10.1.4",
+        "html": "<table style=\"width:79%;\"><colgroup><col style=\"width: 59%\"/><col style=\"width: 18%\"/></colgroup><tbody><tr><td><p>建筑类别</p></td><td><p>连续供电</p><p>时间1h</p></td></tr><tr><td><p>建筑高度大于100m的民用建筑</p></td><td><p>1.5</p></td></tr><tr><td><p>建筑高度不大于 100m的医疗建筑，老年人照料设施，总建筑面积大于 100 000m² 的其他公共建筑</p></td><td><p>1.0</p></td></tr><tr><td><p>水利工程，水电工程，总建筑面积大于20 000m² 的地下或半地下建筑</p></td><td><p>1.0</p></td></tr><tr><td><p>城市轨道 区间和地下车站</p></td><td><p>1.0</p></td></tr><tr><td><p>交通工程 地上车站、车辆基地</p></td><td><p>0.5</p></td></tr><tr><td><p>一、二类城市交通隧道</p></td><td><p>1.5</p></td></tr><tr><td><p>三类城市交通隧道</p></td><td><p>1.0</p></td></tr><tr><td><p>城市综合管廊工程，平时使用的人民防空工程，除上述规定外的其他建筑</p></td><td><p>0.5</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 15,
+        "entire_table_name": "表10.1.4 建筑内消防应急照明和灯光疏散指示标志的备用电源的连续供电时间",
+        "html_optimized": true
+    },
+    {
+        "table_name": "不同建筑的设计火灾延续时间",
+        "table_index": "表10.1.5",
+        "html": "<table style=\"width:79%;\"><colgroup><col style=\"width: 23%\"/><col style=\"width: 36%\"/><col style=\"width: 19%\"/></colgroup><tbody><tr><td><p>建筑类别</p></td><td><p>具体类型</p></td><td rowspan=\"2\"><p>设计火灾延续</p><p>时间/h</p><p>3.0</p></td></tr><tr><td rowspan=\"2\"><p>仓库</p></td><td><p>甲、 乙、丙类仓库</p></td></tr><tr><td><p>丁、戊类仓库</p></td><td><p>2.0</p></td></tr><tr><td><p>厂房</p></td><td><p>甲、 乙、丙类厂房</p><p>丁、戊类厂房</p></td><td><p>3.0</p><p>2.0</p></td></tr><tr><td><p>公共建筑</p></td><td><p>一类高层建筑、建筑体积大于</p><p>100 000m3 的公共建筑</p><p>其他公共建筑</p></td><td><p>3.0</p><p>2.0</p></td></tr><tr><td><p>住宅建筑</p></td><td colspan=\"2\"><p>一类高层住宅建筑 2.0</p><p>其他住宅建筑 1.0</p></td></tr><tr><td rowspan=\"3\"><p>人民防空工程</p></td><td><p>平时使用的</p></td><td colspan=\"2\"><p>总建筑面积不大于 3 000m2 1.0</p></td></tr><tr><td><p>总建筑面积大于3 000m2</p></td><td><p>2.0</p></td></tr><tr><td><p>城市交通隧道</p></td><td><p>一 、 二 类</p><p>三类</p></td><td><p>3.0</p><p>2.0</p></td></tr><tr><td><p>城市轨道交通工程</p></td><td colspan=\"2\"><p>2.0</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 16,
+        "entire_table_name": "表10.1.5 不同建筑的设计火灾延续时间",
+        "html_optimized": true
+    },
+    {
+        "table_name": "消防设备房备用照明的最低照度值",
+        "table_index": "表10-2",
+        "html": "<table style=\"width:79%;\"><colgroup><col style=\"width: 18%\"/><col style=\"width: 29%\"/><col style=\"width: 30%\"/></colgroup><tbody><tr><td><p>设置场所 消防控制室</p></td><td><p>参考平面及其高度 1m</p><p>距地面0.75m高的水平面</p></td><td><p>备用照明的照度标准值 300</p></td></tr><tr><td><p>消防水泵房</p></td><td><p>地面</p></td><td><p>100</p></td></tr><tr><td><p>自备发电机房</p></td><td><p>地面</p></td><td><p>200</p></td></tr><tr><td><p>配电室</p></td><td><p>距地面0.75m高的水平面</p></td><td><p>200</p></td></tr><tr><td><p>防排烟机房</p></td><td><p>地面</p></td><td><p>100</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 17,
+        "entire_table_name": "表10-2 消防设备房备用照明的最低照度值",
+        "html_optimized": true
+    }
+]

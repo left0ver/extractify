@@ -1,0 +1,4073 @@
+{
+    "pdf_info": [
+        {
+            "para_blocks": [
+                {
+                    "bbox": [
+                        61,
+                        97,
+                        357,
+                        196
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 3,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                61,
+                                97,
+                                357,
+                                155
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        61,
+                                        97,
+                                        357,
+                                        155
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                61,
+                                                97,
+                                                357,
+                                                155
+                                            ],
+                                            "type": "text",
+                                            "content": "4.7.2 执行本条时应按款的排列顺序，根据工程的具体情况，提供切实证据或理由选择通气管不伸顶的实施方案。如选择设置吸气阀时，吸气阀应经检验机构检测符合现行行业标准《建筑排水系统用吸气阀》CJ 202—2004的规定。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 0
+                        },
+                        {
+                            "bbox": [
+                                61,
+                                164,
+                                283,
+                                176
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        61,
+                                        164,
+                                        283,
+                                        176
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                61,
+                                                164,
+                                                283,
+                                                176
+                                            ],
+                                            "type": "text",
+                                            "content": "4.7.3 本条第1款所指“卫生器具”包含大便器。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 1
+                        },
+                        {
+                            "bbox": [
+                                61,
+                                184,
+                                258,
+                                196
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        61,
+                                        184,
+                                        258,
+                                        196
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                61,
+                                                184,
+                                                258,
+                                                196
+                                            ],
+                                            "type": "text",
+                                            "content": "4.7.7 本条通气管和排水管的连接见图1。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 2
+                        }
+                    ],
+                    "sub_type": "text"
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        77,
+                        249,
+                        230,
+                        394
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                77,
+                                249,
+                                230,
+                                394
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        77,
+                                        249,
+                                        230,
+                                        394
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                77,
+                                                249,
+                                                230,
+                                                394
+                                            ],
+                                            "type": "image",
+                                            "image_path": "c66a0bda8a9da19e4f878e554581c6395bca80fd0fb8fefdf30fabacbb4a4f33.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 4,
+                            "angle": 0,
+                            "type": "image_body"
+                        },
+                        {
+                            "bbox": [
+                                146,
+                                401,
+                                279,
+                                412
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        146,
+                                        401,
+                                        279,
+                                        412
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                146,
+                                                401,
+                                                279,
+                                                412
+                                            ],
+                                            "type": "text",
+                                            "content": "(a)H 管与通气管和排水管的连接模式"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 6,
+                            "angle": 0,
+                            "type": "image_caption"
+                        }
+                    ],
+                    "index": 4
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        236,
+                        251,
+                        344,
+                        396
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                236,
+                                251,
+                                344,
+                                396
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        236,
+                                        251,
+                                        344,
+                                        396
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                236,
+                                                251,
+                                                344,
+                                                396
+                                            ],
+                                            "type": "image",
+                                            "image_path": "c5c7f9eebfeb1e09a1f31eda37cd273d0a012c8b768b48a39c06a1a5cbc72e90.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 5,
+                            "angle": 0,
+                            "type": "image_body"
+                        }
+                    ],
+                    "index": 5
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        69,
+                        537,
+                        86,
+                        544
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                69,
+                                537,
+                                86,
+                                544
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        69,
+                                        537,
+                                        86,
+                                        544
+                                    ],
+                                    "type": "text",
+                                    "content": "230"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 0
+        },
+        {
+            "para_blocks": [
+                {
+                    "type": "image",
+                    "bbox": [
+                        81,
+                        64,
+                        340,
+                        174
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                81,
+                                64,
+                                340,
+                                174
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        81,
+                                        64,
+                                        340,
+                                        174
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                81,
+                                                64,
+                                                340,
+                                                174
+                                            ],
+                                            "type": "image",
+                                            "image_path": "33efc652f25416531b84f9afca70471d8af04dce1ab480585302b35888f49071.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 0,
+                            "angle": 0,
+                            "type": "image_body"
+                        },
+                        {
+                            "bbox": [
+                                137,
+                                186,
+                                264,
+                                195
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        137,
+                                        186,
+                                        264,
+                                        195
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                137,
+                                                186,
+                                                264,
+                                                195
+                                            ],
+                                            "type": "text",
+                                            "content": "(b) 环形通气管与排水管及连接模式"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 1,
+                            "angle": 0,
+                            "type": "image_caption"
+                        }
+                    ],
+                    "index": 0
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        69,
+                        537,
+                        86,
+                        544
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                69,
+                                537,
+                                86,
+                                544
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        69,
+                                        537,
+                                        86,
+                                        544
+                                    ],
+                                    "type": "text",
+                                    "content": "230"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 1
+        },
+        {
+            "para_blocks": [
+                {
+                    "type": "image",
+                    "bbox": [
+                        54,
+                        164,
+                        350,
+                        338
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                54,
+                                164,
+                                350,
+                                338
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        164,
+                                        350,
+                                        338
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                54,
+                                                164,
+                                                350,
+                                                338
+                                            ],
+                                            "type": "image",
+                                            "image_path": "205792e3af9aa04aff8e58a6efe1e47540bf2b70e385cc44b7f359d81515bbb7.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 0,
+                            "angle": 0,
+                            "type": "image_body"
+                        },
+                        {
+                            "bbox": [
+                                105,
+                                347,
+                                318,
+                                357
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        105,
+                                        347,
+                                        318,
+                                        357
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                105,
+                                                347,
+                                                318,
+                                                357
+                                            ],
+                                            "type": "text",
+                                            "content": "(c) 专用通气管、主副通气管、器具通气管与排水管的连接模式"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 1,
+                            "angle": 0,
+                            "type": "image_caption"
+                        }
+                    ],
+                    "index": 0
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        310,
+                        534,
+                        326,
+                        542
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                310,
+                                534,
+                                326,
+                                542
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        310,
+                                        534,
+                                        326,
+                                        542
+                                    ],
+                                    "type": "text",
+                                    "content": "-231·"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 2
+        },
+        {
+            "para_blocks": [
+                {
+                    "type": "image",
+                    "bbox": [
+                        69,
+                        52,
+                        196,
+                        153
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                69,
+                                52,
+                                196,
+                                153
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        69,
+                                        52,
+                                        196,
+                                        153
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                69,
+                                                52,
+                                                196,
+                                                153
+                                            ],
+                                            "type": "image",
+                                            "image_path": "dcddf3c634e275610d2673c9773bf5522a8d8c7ac7aa21e88cbb98bf6e9a4b8c.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 0,
+                            "angle": 0,
+                            "type": "image_body"
+                        },
+                        {
+                            "bbox": [
+                                108,
+                                160,
+                                149,
+                                170
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        108,
+                                        160,
+                                        149,
+                                        170
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                108,
+                                                160,
+                                                149,
+                                                170
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "90^{\\circ}"
+                                        },
+                                        {
+                                            "bbox": [
+                                                108,
+                                                160,
+                                                149,
+                                                170
+                                            ],
+                                            "type": "text",
+                                            "content": " 偏置管"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 1,
+                            "angle": 0,
+                            "type": "image_caption"
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        213,
+                        59,
+                        336,
+                        164
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                213,
+                                59,
+                                336,
+                                164
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        213,
+                                        59,
+                                        336,
+                                        164
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                213,
+                                                59,
+                                                336,
+                                                164
+                                            ],
+                                            "type": "image",
+                                            "image_path": "cd89bdbd1bb08ffe4e50b7f993dfe5acf6fd5bb3bed2c673cdf2a260df7537d3.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 2,
+                            "angle": 0,
+                            "type": "image_body"
+                        },
+                        {
+                            "bbox": [
+                                253,
+                                170,
+                                294,
+                                179
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        253,
+                                        170,
+                                        294,
+                                        179
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                253,
+                                                170,
+                                                294,
+                                                179
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "45^{\\circ}"
+                                        },
+                                        {
+                                            "bbox": [
+                                                253,
+                                                170,
+                                                294,
+                                                179
+                                            ],
+                                            "type": "text",
+                                            "content": " 偏置管"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3,
+                            "angle": 0,
+                            "type": "image_caption"
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "bbox": [
+                        149,
+                        186,
+                        261,
+                        197
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                149,
+                                186,
+                                261,
+                                197
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        149,
+                                        186,
+                                        261,
+                                        197
+                                    ],
+                                    "type": "text",
+                                    "content": "(d) 偏置管设置辅助通气管模式"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        310,
+                        534,
+                        326,
+                        542
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                310,
+                                534,
+                                326,
+                                542
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        310,
+                                        534,
+                                        326,
+                                        542
+                                    ],
+                                    "type": "text",
+                                    "content": "-231·"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 3
+        },
+        {
+            "para_blocks": [
+                {
+                    "type": "image",
+                    "bbox": [
+                        70,
+                        109,
+                        198,
+                        230
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                70,
+                                109,
+                                198,
+                                230
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        70,
+                                        109,
+                                        198,
+                                        230
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                109,
+                                                198,
+                                                230
+                                            ],
+                                            "type": "image",
+                                            "image_path": "8f3e60ec197bdef141ac348269bc5d8dab65121e3e524d0635d0676c40384ccc.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 0,
+                            "angle": 0,
+                            "type": "image_body"
+                        },
+                        {
+                            "bbox": [
+                                96,
+                                237,
+                                139,
+                                247
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        96,
+                                        237,
+                                        139,
+                                        247
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                96,
+                                                237,
+                                                139,
+                                                247
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "45^{\\circ}"
+                                        },
+                                        {
+                                            "bbox": [
+                                                96,
+                                                237,
+                                                139,
+                                                247
+                                            ],
+                                            "type": "text",
+                                            "content": " 偏置管"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 1,
+                            "angle": 0,
+                            "type": "image_caption"
+                        },
+                        {
+                            "bbox": [
+                                132,
+                                252,
+                                277,
+                                263
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        132,
+                                        252,
+                                        277,
+                                        263
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                132,
+                                                252,
+                                                277,
+                                                263
+                                            ],
+                                            "type": "text",
+                                            "content": "(e）最底层的偏置管设置辅助通气管模式"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 4,
+                            "angle": 0,
+                            "type": "image_footnote"
+                        },
+                        {
+                            "bbox": [
+                                122,
+                                275,
+                                295,
+                                287
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        122,
+                                        275,
+                                        295,
+                                        287
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                122,
+                                                275,
+                                                295,
+                                                287
+                                            ],
+                                            "type": "text",
+                                            "content": "图1 几种通气管与污水立管典型连接模式"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 5,
+                            "angle": 0,
+                            "type": "image_caption"
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        214,
+                        109,
+                        342,
+                        224
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                214,
+                                109,
+                                342,
+                                224
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        214,
+                                        109,
+                                        342,
+                                        224
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                214,
+                                                109,
+                                                342,
+                                                224
+                                            ],
+                                            "type": "image",
+                                            "image_path": "3a7941bc385603e5fde8514f1c842f52d6850d20501e4e30a99c8d0600f13b02.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 2,
+                            "angle": 0,
+                            "type": "image_body"
+                        },
+                        {
+                            "bbox": [
+                                244,
+                                237,
+                                286,
+                                247
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        244,
+                                        237,
+                                        286,
+                                        247
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                244,
+                                                237,
+                                                286,
+                                                247
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "45^{\\circ}"
+                                        },
+                                        {
+                                            "bbox": [
+                                                244,
+                                                237,
+                                                286,
+                                                247
+                                            ],
+                                            "type": "text",
+                                            "content": " 偏置管"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3,
+                            "angle": 0,
+                            "type": "image_caption"
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "bbox": [
+                        58,
+                        301,
+                        354,
+                        467
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 10,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                58,
+                                301,
+                                353,
+                                327
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        58,
+                                        301,
+                                        353,
+                                        327
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                58,
+                                                301,
+                                                353,
+                                                327
+                                            ],
+                                            "type": "text",
+                                            "content": "4.7.8 本条系根据本标准第4.7.2条第3款“……可设置吸气阀”的规定提出“不得用吸气阀替代器具通气管和环形通气管”。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 6
+                        },
+                        {
+                            "bbox": [
+                                58,
+                                336,
+                                354,
+                                393
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        58,
+                                        336,
+                                        354,
+                                        393
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                58,
+                                                336,
+                                                354,
+                                                393
+                                            ],
+                                            "type": "text",
+                                            "content": "4.7.10 本标准第4.7.9条和第4.7.10条的自循环通气系统管配件的连接是根据上海现代建筑设计集团有限公司与同济大学合作测试研究成果确定，并在日本测试塔得到验证。本条自循环通气模式见图2。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 7
+                        },
+                        {
+                            "bbox": [
+                                58,
+                                404,
+                                354,
+                                445
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        58,
+                                        404,
+                                        354,
+                                        445
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                58,
+                                                404,
+                                                354,
+                                                445
+                                            ],
+                                            "type": "text",
+                                            "content": "4.7.11 本条系针对排水立管顶部设置吸气阀或排水立管设置自循环通气系统的建筑，由于排水管道系统缺乏排除有害气体的功能，故而采取弥补措施。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 8
+                        },
+                        {
+                            "bbox": [
+                                58,
+                                455,
+                                284,
+                                467
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        58,
+                                        455,
+                                        284,
+                                        467
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                58,
+                                                455,
+                                                284,
+                                                467
+                                            ],
+                                            "type": "text",
+                                            "content": "4.7.12 本条对高出屋面的通气管设置作出规定。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 9
+                        }
+                    ],
+                    "sub_type": "text"
+                },
+                {
+                    "bbox": [
+                        58,
+                        476,
+                        353,
+                        502
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                58,
+                                476,
+                                353,
+                                502
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        58,
+                                        476,
+                                        353,
+                                        502
+                                    ],
+                                    "type": "text",
+                                    "content": "1 本款中规定了通气管高出屋面的高度，当屋顶有隔热层时，应从隔热层板面算起。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 11
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        68,
+                        534,
+                        84,
+                        541
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                68,
+                                534,
+                                84,
+                                541
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        68,
+                                        534,
+                                        84,
+                                        541
+                                    ],
+                                    "type": "text",
+                                    "content": "-232"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 12
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 4
+        },
+        {
+            "para_blocks": [
+                {
+                    "bbox": [
+                        54,
+                        52,
+                        355,
+                        129
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 2,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                54,
+                                52,
+                                355,
+                                108
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        52,
+                                        355,
+                                        108
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                54,
+                                                52,
+                                                355,
+                                                108
+                                            ],
+                                            "type": "text",
+                                            "content": "3 本款中“经常有人停留的平屋面”一般指公共建筑的屋顶花园、屋顶操场等，这些地方需要开阔的场地、清新的空气，故规定“当屋面通气管有碍于人们活动时，可按本标准第4.7.2条规定执行”。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 0
+                        },
+                        {
+                            "bbox": [
+                                80,
+                                117,
+                                350,
+                                129
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        80,
+                                        117,
+                                        350,
+                                        129
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                80,
+                                                117,
+                                                350,
+                                                129
+                                            ],
+                                            "type": "text",
+                                            "content": "4 本款中“建筑物挑出部分”是指屋檐檐口、阳台和雨篷等。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 1
+                        }
+                    ],
+                    "sub_type": "text"
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        68,
+                        534,
+                        84,
+                        542
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                68,
+                                534,
+                                84,
+                                542
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        68,
+                                        534,
+                                        84,
+                                        542
+                                    ],
+                                    "type": "text",
+                                    "content": "-232"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 5
+        },
+        {
+            "para_blocks": [
+                {
+                    "type": "image",
+                    "bbox": [
+                        75,
+                        124,
+                        201,
+                        356
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                75,
+                                124,
+                                201,
+                                356
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        124,
+                                        201,
+                                        356
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                75,
+                                                124,
+                                                201,
+                                                356
+                                            ],
+                                            "type": "image",
+                                            "image_path": "c342b7ff5e4486d9e752128cd3b89e38796d529ce9053193e7e5a20d434a4f88.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 0,
+                            "angle": 0,
+                            "type": "image_body"
+                        },
+                        {
+                            "bbox": [
+                                163,
+                                369,
+                                253,
+                                380
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        163,
+                                        369,
+                                        253,
+                                        380
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                163,
+                                                369,
+                                                253,
+                                                380
+                                            ],
+                                            "type": "text",
+                                            "content": "图2 自循环通气模式"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 2,
+                            "angle": 0,
+                            "type": "image_caption"
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        202,
+                        124,
+                        346,
+                        356
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                202,
+                                124,
+                                346,
+                                356
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        202,
+                                        124,
+                                        346,
+                                        356
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                202,
+                                                124,
+                                                346,
+                                                356
+                                            ],
+                                            "type": "image",
+                                            "image_path": "b8edc56a9f6d49b42fdae55a86fa36131be796024cc5b58c582a1dd6027dceec.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 1,
+                            "angle": 0,
+                            "type": "image_body"
+                        }
+                    ],
+                    "index": 1
+                },
+                {
+                    "bbox": [
+                        59,
+                        394,
+                        360,
+                        452
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                394,
+                                360,
+                                452
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        394,
+                                        360,
+                                        452
+                                    ],
+                                    "type": "text",
+                                    "content": "4.7.18 汇合通气管系指连接排水立管顶部通气管的横向管道。2根及2根以上汇合通气立管再汇合时也应按污水立管的通气立管断面积计算，避免汇合通气管的断面积重复计算。计算见图3、表4。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        319,
+                        531,
+                        336,
+                        540
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                319,
+                                531,
+                                336,
+                                540
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        319,
+                                        531,
+                                        336,
+                                        540
+                                    ],
+                                    "type": "text",
+                                    "content": "-233"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 6
+        },
+        {
+            "para_blocks": [
+                {
+                    "type": "image",
+                    "bbox": [
+                        133,
+                        52,
+                        285,
+                        115
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                133,
+                                52,
+                                285,
+                                115
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        133,
+                                        52,
+                                        285,
+                                        115
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                133,
+                                                52,
+                                                285,
+                                                115
+                                            ],
+                                            "type": "image",
+                                            "image_path": "138dc0a1fa7453f5292f0384fab7315a102941fd4d4efbbabe37ba597fc7dbb9.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 0,
+                            "angle": 0,
+                            "type": "image_body"
+                        },
+                        {
+                            "bbox": [
+                                160,
+                                139,
+                                256,
+                                150
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        160,
+                                        139,
+                                        256,
+                                        150
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                160,
+                                                139,
+                                                256,
+                                                150
+                                            ],
+                                            "type": "text",
+                                            "content": "图3 汇合通气管计算图"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 1,
+                            "angle": 0,
+                            "type": "image_caption"
+                        }
+                    ],
+                    "index": 0
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        319,
+                        531,
+                        336,
+                        540
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                319,
+                                531,
+                                336,
+                                540
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        319,
+                                        531,
+                                        336,
+                                        540
+                                    ],
+                                    "type": "text",
+                                    "content": "-233"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 7
+        },
+        {
+            "para_blocks": [
+                {
+                    "type": "table",
+                    "bbox": [
+                        53,
+                        123,
+                        351,
+                        168
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                152,
+                                92,
+                                251,
+                                104
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        152,
+                                        92,
+                                        251,
+                                        104
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                152,
+                                                92,
+                                                251,
+                                                104
+                                            ],
+                                            "type": "text",
+                                            "content": "表4 汇合通气管计算表"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 0,
+                            "angle": 0,
+                            "type": "table_caption"
+                        },
+                        {
+                            "bbox": [
+                                53,
+                                123,
+                                351,
+                                168
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        123,
+                                        351,
+                                        168
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                53,
+                                                123,
+                                                351,
+                                                168
+                                            ],
+                                            "type": "table",
+                                            "html": "<table><tr><td>汇合通气管段</td><td>A-B</td><td>B-C</td><td>C-D</td><td>D-E</td></tr><tr><td>汇合通气管断面</td><td>af</td><td>ag+1/4bf</td><td>a+1/4(bf+cs)</td><td>af+1/4(bf+cf+df)</td></tr></table>",
+                                            "image_path": "d94a5d32870dc5b389f611ade92235a4d5122e794e3b07f828b25bb27b132a8a.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 1,
+                            "angle": 0,
+                            "type": "table_body"
+                        },
+                        {
+                            "bbox": [
+                                68,
+                                171,
+                                230,
+                                182
+                            ],
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        68,
+                                        171,
+                                        230,
+                                        182
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                68,
+                                                171,
+                                                230,
+                                                182
+                                            ],
+                                            "type": "text",
+                                            "content": "注：表格中以af为最大1根排水立管通气管计。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 2,
+                            "angle": 0,
+                            "type": "table_footnote"
+                        }
+                    ],
+                    "index": 1
+                },
+                {
+                    "bbox": [
+                        150,
+                        194,
+                        251,
+                        207
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                150,
+                                194,
+                                251,
+                                207
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        150,
+                                        194,
+                                        251,
+                                        207
+                                    ],
+                                    "type": "text",
+                                    "content": "4.8 污水泵和集水池"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3
+                },
+                {
+                    "bbox": [
+                        46,
+                        219,
+                        348,
+                        368
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                46,
+                                219,
+                                348,
+                                368
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        46,
+                                        219,
+                                        348,
+                                        368
+                                    ],
+                                    "type": "text",
+                                    "content": "4.8.1 一些住宅楼地下室或半地下室生活排水虽能自流排出，但存在雨水倒灌可能时应设置污水提升装置。公共建筑在地下室设置污水集水池，一般分散设置，故应在每个污水集水池设置提升泵或成品提升装置。成品污水提升装置是集污水泵、集水箱、管道、阀门、液位计和电气控制组成的一体装置，其应符合现行行业标准《污水提升装置技术条件》CJ/T380—2011的规定。成品污水提升装置选型主要参数是污水泵流量，别墅地下室卫生间的成品污水提升装置流量应满足便器排水流量即可，别墅地下室即使有卫生间，如无地面排水也不需要设置地漏或明沟之类地面排水设施。公建地下室卫生间以排水设计秒流量选型。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4
+                },
+                {
+                    "bbox": [
+                        51,
+                        377,
+                        348,
+                        497
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                51,
+                                377,
+                                348,
+                                497
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        51,
+                                        377,
+                                        348,
+                                        497
+                                    ],
+                                    "type": "text",
+                                    "content": "4.8.2 地下车库有多层停车时上层地面冲洗排水可用地漏收集排入下层集水井。最底层地面冲洗水可用明沟收集，埋设浅易清扫，并应设集水井和提升泵。由于地下车库入口限高 "
+                                },
+                                {
+                                    "bbox": [
+                                        51,
+                                        377,
+                                        348,
+                                        497
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "2.2\\mathrm{m}"
+                                },
+                                {
+                                    "bbox": [
+                                        51,
+                                        377,
+                                        348,
+                                        497
+                                    ],
+                                    "type": "text",
+                                    "content": "，适宜于小轿车、商务车或9座面包车，车轮上沾的是尘土，与市政路面相近，故可以将地面冲洗水排入小区雨水管道系统；也可按当地政府主管部门要求设置隔油、沉淀设施后排入小区污水管道系统。而车库内如设有洗车站时，洗车水中含有洗涤剂，其排水水质与洗衣机排水相仿，故应将洗车排水排入小区污水管道系统。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        62,
+                        533,
+                        97,
+                        542
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                62,
+                                533,
+                                97,
+                                542
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        62,
+                                        533,
+                                        97,
+                                        542
+                                    ],
+                                    "type": "text",
+                                    "content": "234"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 8
+        },
+        {
+            "para_blocks": [
+                {
+                    "bbox": [
+                        51,
+                        52,
+                        346,
+                        95
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                51,
+                                52,
+                                346,
+                                95
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        51,
+                                        52,
+                                        346,
+                                        95
+                                    ],
+                                    "type": "text",
+                                    "content": "地下车库内设置消防电梯集水池时，应独立设置，排水要求应符合消防规范的规定。地下车库如设水消防系统时，地面排水系统应按防火分区分隔。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        52,
+                        107,
+                        346,
+                        134
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                52,
+                                107,
+                                346,
+                                134
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        52,
+                                        107,
+                                        346,
+                                        134
+                                    ],
+                                    "type": "text",
+                                    "content": "4.8.3 地下室污水集水池通气管道系统可与建筑物内生活排水系统的通气管相连，将有害气体排放至屋面以上大气中。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        62,
+                        532,
+                        97,
+                        542
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                62,
+                                532,
+                                97,
+                                542
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        62,
+                                        532,
+                                        97,
+                                        542
+                                    ],
+                                    "type": "text",
+                                    "content": "234"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 9
+        },
+        {
+            "para_blocks": [
+                {
+                    "bbox": [
+                        61,
+                        94,
+                        359,
+                        136
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                61,
+                                94,
+                                359,
+                                136
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        61,
+                                        94,
+                                        359,
+                                        136
+                                    ],
+                                    "type": "text",
+                                    "content": "4.8.6 水泵机组运转一定时间后应进行检修，一是避免发生运行故障，二是易损零件及时更换。为了不影响建筑生活排水，应设一台备用机组。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        61,
+                        147,
+                        357,
+                        175
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                61,
+                                147,
+                                357,
+                                175
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        61,
+                                        147,
+                                        357,
+                                        175
+                                    ],
+                                    "type": "text",
+                                    "content": "成品污水提升装置有单泵和双泵区别，应根据使用频率、水泵故障后影响生活排水程度、供应商售后服务能力确定选用。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                },
+                {
+                    "bbox": [
+                        61,
+                        185,
+                        356,
+                        243
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                61,
+                                185,
+                                356,
+                                243
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        61,
+                                        185,
+                                        356,
+                                        243
+                                    ],
+                                    "type": "text",
+                                    "content": "由于地下室地面排水可能有多个集水池和排水泵，当在同一防火分区有排水沟连通，已起到相互备用的作用时，故不必在每个集水池中再设置备用泵。当采用生活排水泵排放消防水时，可按双泵同时运行的排水方式考虑。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "bbox": [
+                        61,
+                        253,
+                        355,
+                        280
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                61,
+                                253,
+                                355,
+                                280
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        61,
+                                        253,
+                                        355,
+                                        280
+                                    ],
+                                    "type": "text",
+                                    "content": "对于水泵房、热水机房等可能存在水池(箱)溢流的设备用房，一旦出现溢流，短时间内排水量很大，故必须设置备用泵。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3
+                },
+                {
+                    "bbox": [
+                        61,
+                        290,
+                        357,
+                        511
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 7,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                61,
+                                290,
+                                357,
+                                407
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        61,
+                                        290,
+                                        357,
+                                        407
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                61,
+                                                290,
+                                                357,
+                                                407
+                                            ],
+                                            "type": "text",
+                                            "content": "4.8.7 本条第2款明确了地坪集水坑(池)如接纳其他(生活饮用水、消防水、中水、雨水等)水箱(池)溢水、泄空水时，排水泵流量的确定原则。设于地下室的水箱(池)的溢流量视进水阀控制的可靠程度确定，如在液位水力控制阀前装电动阀等双阀串联控制，一旦液位水力控制阀失灵，水箱(池)中水位上升至报警水位时，电动阀启动关闭，水箱(池)的溢流量可不予考虑。如仅水力控制阀单阀控制，则水池溢流量即为水箱(池)进水量。水箱(池)的泄流量可按水泵吸水最低水位时的泄流量确定。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 4
+                        },
+                        {
+                            "bbox": [
+                                61,
+                                418,
+                                356,
+                                475
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        61,
+                                        418,
+                                        356,
+                                        475
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                61,
+                                                418,
+                                                356,
+                                                475
+                                            ],
+                                            "type": "text",
+                                            "content": "4.8.9 污水泵压出水管内呈有压流，不应排入室内生活排水重力管道内，应单独设置压力管道排至室外检查井。由于污水泵间断运行，停泵后积存在出口横管内的污水也宜自流排出，避免积污淤堵。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 5
+                        },
+                        {
+                            "bbox": [
+                                61,
+                                484,
+                                356,
+                                511
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        61,
+                                        484,
+                                        356,
+                                        511
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                61,
+                                                484,
+                                                356,
+                                                511
+                                            ],
+                                            "type": "text",
+                                            "content": "4.8.11 备用泵与工作泵可交替或分段投入运行，防止备用机组由于长期搁置而锈蚀不能运行，失去备用意义。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 6
+                        }
+                    ],
+                    "sub_type": "text"
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        318,
+                        532,
+                        336,
+                        541
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                318,
+                                532,
+                                336,
+                                541
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        318,
+                                        532,
+                                        336,
+                                        541
+                                    ],
+                                    "type": "text",
+                                    "content": "-235"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 10
+        },
+        {
+            "para_blocks": [
+                {
+                    "bbox": [
+                        164,
+                        52,
+                        255,
+                        64
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                164,
+                                52,
+                                255,
+                                64
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        164,
+                                        52,
+                                        255,
+                                        64
+                                    ],
+                                    "type": "text",
+                                    "content": "4.9 小型污水处理"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        61,
+                        77,
+                        357,
+                        104
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                61,
+                                77,
+                                357,
+                                104
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        61,
+                                        77,
+                                        357,
+                                        104
+                                    ],
+                                    "type": "text",
+                                    "content": "4.9.1 公共食堂、饮食业的食用油脂的污水排入下水道时，随着水温下降，污水挟带的油脂颗粒便开始凝固，并附着在管壁上，逐"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        318,
+                        532,
+                        336,
+                        541
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                318,
+                                532,
+                                336,
+                                541
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        318,
+                                        532,
+                                        336,
+                                        541
+                                    ],
+                                    "type": "text",
+                                    "content": "-235"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 11
+        },
+        {
+            "para_blocks": [
+                {
+                    "bbox": [
+                        50,
+                        94,
+                        346,
+                        136
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                50,
+                                94,
+                                346,
+                                136
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        50,
+                                        94,
+                                        346,
+                                        136
+                                    ],
+                                    "type": "text",
+                                    "content": "渐缩小管道断面，最后完全堵塞管道。如某大饭店曾发生油脂堵塞管道后污水从卫生器具处外溢的事故，不得不拆换管道。由此可见，设置除油装置是十分必要的。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        50,
+                        147,
+                        346,
+                        474
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 4,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                50,
+                                147,
+                                346,
+                                234
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        50,
+                                        147,
+                                        346,
+                                        234
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                50,
+                                                147,
+                                                346,
+                                                234
+                                            ],
+                                            "type": "text",
+                                            "content": "4.9.2 由于隔油器为成品，隔油器内设置固体残渣拦截、油水分离装置，隔油器的容积比隔油池的容积小、除油效果好，故隔油器可设置于室内。现行行业标准《餐饮废水隔油器》CJ/T295 中明确规定，隔油器适用于处理水量小于或等于 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                50,
+                                                147,
+                                                346,
+                                                234
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "55\\mathrm{m}^3/\\mathrm{h}"
+                                        },
+                                        {
+                                            "bbox": [
+                                                50,
+                                                147,
+                                                346,
+                                                234
+                                            ],
+                                            "type": "text",
+                                            "content": "，动(植)物油油脂含量小于或等于 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                50,
+                                                147,
+                                                346,
+                                                234
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "500\\mathrm{mg/L}"
+                                        },
+                                        {
+                                            "bbox": [
+                                                50,
+                                                147,
+                                                346,
+                                                234
+                                            ],
+                                            "type": "text",
+                                            "content": " 的水质，水温及环境温度大于或等于 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                50,
+                                                147,
+                                                346,
+                                                234
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "5^{\\circ}\\mathrm{C}"
+                                        },
+                                        {
+                                            "bbox": [
+                                                50,
+                                                147,
+                                                346,
+                                                234
+                                            ],
+                                            "type": "text",
+                                            "content": " 的餐饮废水的除油处理。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 1
+                        },
+                        {
+                            "bbox": [
+                                50,
+                                245,
+                                346,
+                                346
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        50,
+                                        245,
+                                        346,
+                                        346
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                50,
+                                                245,
+                                                346,
+                                                346
+                                            ],
+                                            "type": "text",
+                                            "content": "4.9.3 由于隔油池的作用是油水分离而非水量调节，故按含油污水设计秒流量计算。油水分离靠重力分离，所以要控制污水在池内的停留时间和水流流速。参照实践经验，存油部分的容积不宜小于该池的有效容积的 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                50,
+                                                245,
+                                                346,
+                                                346
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "25\\%"
+                                        },
+                                        {
+                                            "bbox": [
+                                                50,
+                                                245,
+                                                346,
+                                                346
+                                            ],
+                                            "type": "text",
+                                            "content": "；隔油池的有效容积可根据厨房洗涤废水的流量和废水在池内停留时间决定，其有效容积是指隔油池出口管管底标高以下的池容积。存油部分容积是指出水挡板的下端至水面油水分离室的容积。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 2
+                        },
+                        {
+                            "bbox": [
+                                50,
+                                357,
+                                346,
+                                474
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        50,
+                                        357,
+                                        346,
+                                        474
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                50,
+                                                357,
+                                                346,
+                                                474
+                                            ],
+                                            "type": "text",
+                                            "content": "4.9.4 由于生活污水处理设施置于地下室或建筑物邻近的绿地之下，为了保护周围环境的卫生，除臭系统不能缺少，目前既经济又解决问题的方法有：①设置排风机和排风管，将臭气引至屋顶以上高空排放；②将臭气引至土壤层进行吸附除臭；③采用成品臭氧装置除臭。臭氧装置除臭效果好，但投资大耗电量大。不论采取什么处理方法，处理后都应达到现行行业标准《城镇污水处理厂臭气处理技术规程》CJJ/T 243中规定的污水处理站周边大气污染物最高允许浓度。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3
+                        }
+                    ],
+                    "sub_type": "text"
+                },
+                {
+                    "bbox": [
+                        151,
+                        490,
+                        245,
+                        502
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                151,
+                                490,
+                                245,
+                                502
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        151,
+                                        490,
+                                        245,
+                                        502
+                                    ],
+                                    "type": "text",
+                                    "content": "4.10 小区生活排水"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5
+                },
+                {
+                    "bbox": [
+                        153,
+                        515,
+                        245,
+                        526
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                153,
+                                515,
+                                245,
+                                526
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        153,
+                                        515,
+                                        245,
+                                        526
+                                    ],
+                                    "type": "text",
+                                    "content": "I 管道布置和敷设"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        60,
+                        534,
+                        93,
+                        542
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                60,
+                                534,
+                                93,
+                                542
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        60,
+                                        534,
+                                        93,
+                                        542
+                                    ],
+                                    "type": "text",
+                                    "content": "236"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 12
+        },
+        {
+            "para_blocks": [
+                {
+                    "bbox": [
+                        50,
+                        51,
+                        343,
+                        83
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                50,
+                                51,
+                                343,
+                                83
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        50,
+                                        51,
+                                        343,
+                                        83
+                                    ],
+                                    "type": "text",
+                                    "content": "4.10.2 本条第2款系根据寒冷地带工程运行经验，可减少管道埋深，具有较好的经济效益。埋地塑料排水管的基础是砂垫"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        60,
+                        534,
+                        94,
+                        542
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                60,
+                                534,
+                                94,
+                                542
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        60,
+                                        534,
+                                        94,
+                                        542
+                                    ],
+                                    "type": "text",
+                                    "content": "236"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 13
+        },
+        {
+            "para_blocks": [
+                {
+                    "bbox": [
+                        52,
+                        99,
+                        348,
+                        141
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                52,
+                                99,
+                                348,
+                                141
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        52,
+                                        99,
+                                        348,
+                                        141
+                                    ],
+                                    "type": "text",
+                                    "content": "层，属柔性基础，具有抗冻性能。另外，塑料排水管具有保温性能，建筑排出管排水温度接近室温，在坡降 "
+                                },
+                                {
+                                    "bbox": [
+                                        52,
+                                        99,
+                                        348,
+                                        141
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "0.5 \\mathrm{~m}"
+                                },
+                                {
+                                    "bbox": [
+                                        52,
+                                        99,
+                                        348,
+                                        141
+                                    ],
+                                    "type": "text",
+                                    "content": " 的管段内排水不会结冻。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        52,
+                        152,
+                        349,
+                        372
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 4,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                52,
+                                152,
+                                348,
+                                178
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        52,
+                                        152,
+                                        348,
+                                        178
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                52,
+                                                152,
+                                                348,
+                                                178
+                                            ],
+                                            "type": "text",
+                                            "content": "4.10.4 本条第1款规定摘自现行国家标准《室外排水设计规范》GB50014。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 1
+                        },
+                        {
+                            "bbox": [
+                                52,
+                                187,
+                                349,
+                                290
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        52,
+                                        187,
+                                        349,
+                                        290
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                52,
+                                                187,
+                                                349,
+                                                290
+                                            ],
+                                            "type": "text",
+                                            "content": "4.10.5 本条明确规定在计算小区室外生活排水管道系统时按最大小时流量计算。小区生活排水系统的排水定额要比其相应的生活给水系统用水定额小，其原因是，用水损耗、蒸发损失，水箱(池)因阀门失灵漏水、埋地管道渗漏等，但公共建筑中不排入生活排水管道系统的给水量不应计入。选择 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                52,
+                                                187,
+                                                349,
+                                                290
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "85\\% \\sim 95\\%"
+                                        },
+                                        {
+                                            "bbox": [
+                                                52,
+                                                187,
+                                                349,
+                                                290
+                                            ],
+                                            "type": "text",
+                                            "content": " 为上下限的考虑因素是建筑物性质、选用管材配件附件质量、建筑给排水工程施工质量和物业管理水平等。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 2
+                        },
+                        {
+                            "bbox": [
+                                52,
+                                300,
+                                348,
+                                372
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        52,
+                                        300,
+                                        348,
+                                        372
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                52,
+                                                300,
+                                                348,
+                                                372
+                                            ],
+                                            "type": "text",
+                                            "content": "4.10.8 本条规定是根据原建设部2007年第659号公告《建设事业“十一五”推广应用和限制禁止使用技术(第一批)》中推广应用技术第128项“推广埋地塑料排水管和塑料检查井”。塑料检查井具有节地、节能、节材、环保以及施工快捷等优点，具有较好的经济效益、社会效益和环境效益。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3
+                        }
+                    ],
+                    "sub_type": "text"
+                },
+                {
+                    "bbox": [
+                        53,
+                        382,
+                        348,
+                        410
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                382,
+                                348,
+                                410
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        382,
+                                        348,
+                                        410
+                                    ],
+                                    "type": "text",
+                                    "content": "塑料检查井经近十年的推广应用，产品规格系列化，应用技术文件齐全，许多省份出台了禁用黏土砖砌检查井的指令性文件。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5
+                },
+                {
+                    "bbox": [
+                        52,
+                        420,
+                        348,
+                        447
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                52,
+                                420,
+                                348,
+                                447
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        52,
+                                        420,
+                                        348,
+                                        447
+                                    ],
+                                    "type": "text",
+                                    "content": "4.10.11 地下室顶板覆土层不能满足设置排水检查井时，采用清扫口替代，此类排水管一般是建筑生活排水管道的排出管。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6
+                },
+                {
+                    "bbox": [
+                        150,
+                        457,
+                        253,
+                        468
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                150,
+                                457,
+                                253,
+                                468
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        150,
+                                        457,
+                                        253,
+                                        468
+                                    ],
+                                    "type": "text",
+                                    "content": "II 小区水处理构筑物"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7
+                },
+                {
+                    "bbox": [
+                        52,
+                        478,
+                        354,
+                        521
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                52,
+                                478,
+                                354,
+                                521
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        52,
+                                        478,
+                                        354,
+                                        521
+                                    ],
+                                    "type": "text",
+                                    "content": "4.10.12 根据现行国家标准《污水排入城镇下水道水质标准》GB/T 31962规定，污水排入城镇下水道的水温不得超过 "
+                                },
+                                {
+                                    "bbox": [
+                                        52,
+                                        478,
+                                        354,
+                                        521
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "40^{\\circ}\\mathrm{C}"
+                                },
+                                {
+                                    "bbox": [
+                                        52,
+                                        478,
+                                        354,
+                                        521
+                                    ],
+                                    "type": "text",
+                                    "content": " 。有温度的生活排水余热回收利用，视生活排水排放量，经技术经济"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        308,
+                        539,
+                        325,
+                        546
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                308,
+                                539,
+                                325,
+                                546
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        308,
+                                        539,
+                                        325,
+                                        546
+                                    ],
+                                    "type": "text",
+                                    "content": "-237"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 9
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 14
+        },
+        {
+            "para_blocks": [
+                {
+                    "bbox": [
+                        53,
+                        52,
+                        352,
+                        80
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                52,
+                                352,
+                                80
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        52,
+                                        352,
+                                        80
+                                    ],
+                                    "type": "text",
+                                    "content": "比较合理时实施。一般在公共浴场、学生集中淋浴房、游泳池等工程中应用。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        53,
+                        91,
+                        349,
+                        119
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                91,
+                                349,
+                                119
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        91,
+                                        349,
+                                        119
+                                    ],
+                                    "type": "text",
+                                    "content": "有压高温废水一般指蒸汽锅炉排水，高温排水指水热交换器的排污水。这种热交换设备的排水一般水温高但排水量少且不定"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        309,
+                        539,
+                        325,
+                        546
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                309,
+                                539,
+                                325,
+                                546
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        309,
+                                        539,
+                                        325,
+                                        546
+                                    ],
+                                    "type": "text",
+                                    "content": "-237"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 15
+        },
+        {
+            "para_blocks": [
+                {
+                    "bbox": [
+                        59,
+                        96,
+                        255,
+                        107
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                96,
+                                255,
+                                107
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        96,
+                                        255,
+                                        107
+                                    ],
+                                    "type": "text",
+                                    "content": "期，余热回收利用不合理，应采用降温措施。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        59,
+                        116,
+                        356,
+                        524
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 4,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                59,
+                                116,
+                                356,
+                                312
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        116,
+                                        356,
+                                        312
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                59,
+                                                116,
+                                                356,
+                                                312
+                                            ],
+                                            "type": "text",
+                                            "content": "4.10.13 本条为强制性条文，必须严格执行。本条系根据原国家标准《生活饮用水卫生标准》GB5749—85二次供水的规定“以地下水为水源时，水井周围 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                59,
+                                                116,
+                                                356,
+                                                312
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "30\\mathrm{m}"
+                                        },
+                                        {
+                                            "bbox": [
+                                                59,
+                                                116,
+                                                356,
+                                                312
+                                            ],
+                                            "type": "text",
+                                            "content": " 的范围内，不得设置渗水厕所、渗水坑、粪坑、垃圾堆和废渣堆等污染源”。在《生活饮用水卫生标准》GB5749—2006版修订时此内容纳入《生活饮用水集中式供水单位卫生规范》第二十六条规定：“集中式供水单位应划定生产区的范围。生产区外围30米范围内应保持良好的卫生状况，不得设置生活居住区，不得修建渗水厕所和渗水坑，不得堆放垃圾、粪便、废渣和铺设污水渠道。”以地下水为水源的一般是远离城市的厂矿企业、农村、村镇，不在城市生活饮用水管网供水范围，且渗水厕所、渗水坑、粪坑、垃圾堆和废渣堆等普遍存在。化粪池一般采用砖或混凝土模块砌筑，水泥砂浆抹面，防渗性差，对于地下水取水构筑物而言也属于污染源。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 1
+                        },
+                        {
+                            "bbox": [
+                                59,
+                                323,
+                                355,
+                                410
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        323,
+                                        355,
+                                        410
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                59,
+                                                323,
+                                                355,
+                                                410
+                                            ],
+                                            "type": "text",
+                                            "content": "4.10.14 污水在化粪池厌氧处理过程中有机物分解产生甲烷气体，聚集在池上部空间，甲烷浓度 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                59,
+                                                323,
+                                                355,
+                                                410
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "5\\% \\sim 15\\%"
+                                        },
+                                        {
+                                            "bbox": [
+                                                59,
+                                                323,
+                                                355,
+                                                410
+                                            ],
+                                            "type": "text",
+                                            "content": " 时，一旦遇到明火即刻发生爆炸。化粪池爆炸导致成人儿童伤亡的事故几乎每年发生。设通气管将化粪池中聚集的甲烷气体引向大气中散发是降低甲烷浓度是有效办法。通气管可在顶板或顶板下侧壁上引出，通气管出口应设在人员稀少的地方或远离明火的安全地方。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 2
+                        },
+                        {
+                            "bbox": [
+                                59,
+                                420,
+                                355,
+                                524
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        420,
+                                        355,
+                                        524
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                59,
+                                                420,
+                                                355,
+                                                524
+                                            ],
+                                            "type": "text",
+                                            "content": "4.10.15 本条规定了化粪池有效容积计算公式。生活污废水合流的每人每日计算污水量按本标准第3.2.1条、第3.2.2条最高日生活用水定额乘以 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                59,
+                                                420,
+                                                355,
+                                                524
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "0.85 \\sim 0.95"
+                                        },
+                                        {
+                                            "bbox": [
+                                                59,
+                                                420,
+                                                355,
+                                                524
+                                            ],
+                                            "type": "text",
+                                            "content": "；每人每日计算污泥量是根据人员在建筑物中逗留的时间长短确定。有住宿的建筑物如住宅、宿舍、旅馆、医院、疗养院、养老院、幼儿园(有住宿)等，人员逗留时间大于4h并小于或等于10h的建筑物，如办公楼、教学楼、试验楼、工业企业生活间；人员逗留时间小于或等于4h的建筑物，如职工"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3
+                        }
+                    ],
+                    "sub_type": "text"
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        67,
+                        534,
+                        84,
+                        542
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                67,
+                                534,
+                                84,
+                                542
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        67,
+                                        534,
+                                        84,
+                                        542
+                                    ],
+                                    "type": "text",
+                                    "content": "-238"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 16
+        },
+        {
+            "para_blocks": [
+                {
+                    "bbox": [
+                        59,
+                        54,
+                        353,
+                        81
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                54,
+                                353,
+                                81
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        54,
+                                        353,
+                                        81
+                                    ],
+                                    "type": "text",
+                                    "content": "食堂、餐饮业、影剧院、体育场(馆)、商场和其他场所。化粪池在计算有效容积时，不论污水部分容积还是污泥部分容积均按实际使"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        67,
+                        534,
+                        84,
+                        542
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                67,
+                                534,
+                                84,
+                                542
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        67,
+                                        534,
+                                        84,
+                                        542
+                                    ],
+                                    "type": "text",
+                                    "content": "-238"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 17
+        },
+        {
+            "para_blocks": [
+                {
+                    "bbox": [
+                        56,
+                        97,
+                        355,
+                        157
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                56,
+                                97,
+                                355,
+                                157
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        97,
+                                        355,
+                                        157
+                                    ],
+                                    "type": "text",
+                                    "content": "用人数确定，表4.10.15-3中根据建筑物性质列出了实际使用人数占总人数的百分数，其中职工食堂、餐饮业、影剧院、体育场(馆)、商场和其他场所化粪池使用人数百分数，人员多者取小值，人员少者取大值。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        56,
+                        167,
+                        356,
+                        303
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                56,
+                                167,
+                                356,
+                                303
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        167,
+                                        356,
+                                        303
+                                    ],
+                                    "type": "text",
+                                    "content": "4.10.17 化粪池的构造尺寸理论上与平流式沉淀池一样，根据水流速度、沉降速度通过水力计算就可以确定沉淀部分的空间，再考虑污泥积存的数量确定污泥占有空间，最终选择长、宽、高三者的比例。从水力沉降效果来说，化粪池浅些、狭长些沉淀效果更好，但这对施工带来不便，且化粪池单位空间材料耗量大。某些建筑物污水量少，算出的化粪池尺寸很小，无法施工。实际上污水在化粪池中的水流状态并非按常规沉淀池的沉淀曲线运行，水流非常复杂。故本条除规定化粪池的最小尺寸外，还规定化粪池的长、宽、高应有合适的比例。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                },
+                {
+                    "bbox": [
+                        56,
+                        312,
+                        355,
+                        433
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                56,
+                                312,
+                                355,
+                                433
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        312,
+                                        355,
+                                        433
+                                    ],
+                                    "type": "text",
+                                    "content": "化粪池入口处设置导流装置，格与格之间设置拦截污泥浮渣的措施，目的是保护污泥浮渣层隔氧功能不被破坏，保证污泥在厌氧的条件下腐化发酵，一般采用三通管件和乙字弯管件。化粪池的通气很重要，因为化粪池内有机物在腐化发酵过程中分解出各种有害气体和可燃性气体，如硫化氢、甲烷等，及时将这些气体通过管道排至室外大气中去，避免发生爆炸、燃烧、中毒和污染环境的事故发生。故本条规定不但化粪池格与格之间应设通气孔洞，而且在化粪池与连接井之间也应设置通气孔洞。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "bbox": [
+                        56,
+                        443,
+                        351,
+                        470
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                56,
+                                443,
+                                351,
+                                470
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        443,
+                                        351,
+                                        470
+                                    ],
+                                    "type": "text",
+                                    "content": "4.10.20 生活排水调节池起污水量贮存调节作用。本条规定的目的是防止污水在集水池停留时间过长产生沉淀腐化。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3
+                },
+                {
+                    "bbox": [
+                        56,
+                        479,
+                        351,
+                        535
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                56,
+                                479,
+                                351,
+                                535
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        479,
+                                        351,
+                                        535
+                                    ],
+                                    "type": "text",
+                                    "content": "4.10.22 除臭装置排放口位置应避免对周围环境造成危害和影响。除臭装置使用后污水处理站周边大气污染物应低于现行行业标准《城镇污水处理厂臭气处理技术规程》CJJ/T 243规定的最高允许浓度。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        313,
+                        536,
+                        334,
+                        546
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                313,
+                                536,
+                                334,
+                                546
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        313,
+                                        536,
+                                        334,
+                                        546
+                                    ],
+                                    "type": "text",
+                                    "content": ".239."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 18
+        },
+        {
+            "para_blocks": [
+                {
+                    "bbox": [
+                        56,
+                        52,
+                        350,
+                        79
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                56,
+                                52,
+                                350,
+                                79
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        52,
+                                        350,
+                                        79
+                                    ],
+                                    "type": "text",
+                                    "content": "4.10.23 生活污水处理设施一般采用生物接触氧化，鼓风曝气。鼓风机运行过程中产生的噪声高达100dB左右，因此，设置隔声"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        313,
+                        535,
+                        335,
+                        546
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                313,
+                                535,
+                                335,
+                                546
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        313,
+                                        535,
+                                        335,
+                                        546
+                                    ],
+                                    "type": "text",
+                                    "content": "-239"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 19
+        },
+        {
+            "para_blocks": [
+                {
+                    "bbox": [
+                        59,
+                        94,
+                        355,
+                        139
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                94,
+                                355,
+                                139
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        94,
+                                        355,
+                                        139
+                                    ],
+                                    "type": "text",
+                                    "content": "降噪措施是必要的。一般安装鼓风机的房间要进行隔声设计，特别是进气口应设消声装置，才能达到现行国家标准《声环境质量标准》GB3096中规定的数值。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        66,
+                        534,
+                        85,
+                        542
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                66,
+                                534,
+                                85,
+                                542
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        66,
+                                        534,
+                                        85,
+                                        542
+                                    ],
+                                    "type": "text",
+                                    "content": "-240"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                }
+            ],
+            "page_size": [
+                419,
+                616
+            ],
+            "page_idx": 20
+        }
+    ],
+    "_backend": "vlm",
+    "_version_name": "2.6.4"
+}

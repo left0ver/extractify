@@ -1,0 +1,698 @@
+[
+    {
+        "table_name": "Appendix List",
+        "table_index": "",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 19%\"/><col style=\"width: 79%\"/></colgroup><tbody><tr><td><p>Appendix A</p></td><td><p>Major Electrical Load Classification of Civil</p><p>Buildings ………………………………………399</p></td></tr><tr><td>Appendix B</td><td><p>Calculation of Estimated Frequency and Receivable Average Annual Frequency of Lighting Stroke for the Buildings and</p><p>Indoor Facilities 408</p></td></tr><tr><td><p>Appendix C</p></td><td><p>Partition of Bathtub and Shower</p><p>Tray ( Cubicle) ………………………………413</p></td></tr><tr><td><p>Appendix D</p></td><td><p>Division of Swimming Pools and</p><p>Wading Pools ………………………………… 416</p></td></tr><tr><td>Appendix E</td><td style=\"text-align: right;\">Division of the Fountain 418</td></tr><tr><td>Appendix F</td><td><p>Calculation of Sound Pressure Level and</p><p>Required Power for Loudspeaker …………… 419</p></td></tr><tr><td><p>Appendix G</p></td><td><p>Recommended Values of Reverberation</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 1,
+        "entire_table_name": "Appendix List"
+    },
+    {
+        "table_name": "变压器外廓(防护外壳)与变压器室墙壁和门的最小净距 (m)",
+        "table_index": "表4.5.9",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 48%\"/><col style=\"width: 16%\"/><col style=\"width: 16%\"/><col style=\"width: 18%\"/></colgroup><tbody><tr><td><p>变压器容量(kVA)</p><p>项 目</p></td><td><p>100～1000</p></td><td><p>1250～2500</p></td><td><p>3150(20kV)</p></td></tr><tr><td><p>油浸变压器外廓与后壁、侧壁净距</p></td><td><p>0.6</p></td><td><p>0.8</p></td><td><p>1.0</p></td></tr><tr><td><p>油浸变压器外廓与门净距</p></td><td><p>0.8</p></td><td><p>1.0</p></td><td><p>1.1</p></td></tr><tr><td><p>干式变压器带有IP2X及以上防护 等级金属外壳与后壁、侧壁净距</p></td><td><p>0.6</p></td><td><p>0.8</p></td><td><p>1.0</p></td></tr><tr><td><p>干式变压器带有IP2X及以上 防护等级金属外壳与门净距</p></td><td><p>0.8</p></td><td><p>1.0</p></td><td><p>1.2</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 2,
+        "entire_table_name": "表4.5.9 变压器外廓(防护外壳)与变压器室墙壁和门的最小净距 (m)"
+    },
+    {
+        "table_name": "变压器防护外壳间的最小净距 ( m)",
+        "table_index": "表4.5.10",
+        "html": "<table><colgroup><col style=\"width: 38%\"/><col style=\"width: 10%\"/><col style=\"width: 16%\"/><col style=\"width: 16%\"/><col style=\"width: 18%\"/></colgroup><tbody><tr><td colspan=\"2\"><p>变压器容量(kVA)</p><p>项 目</p></td><td><p>100~1000</p></td><td><p>1250～2500</p></td><td><p>3150(20kV)</p></td></tr><tr><td><p>变压器侧面具有IP2X防护 等级及以上的金属外壳</p></td><td><p>A</p></td><td><p>可贴邻布置</p></td><td><p>可贴邻布置</p></td><td><p>可贴邻布置</p></td></tr><tr><td><p>考虑变压器外壳之间有 一台变压器拉出防护外壳</p></td><td><p>B①</p></td><td><p>变压器宽度 b加0.6</p></td><td><p>变压器宽度 b加0.6</p></td><td><p>变压器宽度 b加0.8</p></td></tr><tr><td><p>不考虑变压器外壳之间有 一台变压器拉出防护外壳</p></td><td><p>B</p></td><td><p>1.0</p></td><td><p>1.2</p></td><td><p>1.5</p></td></tr></tbody></table>",
+        "notes": "注：①当变压器外壳的门为不可拆卸式时，其B 值应是门扇的宽度C 加变压器宽度b 之和再加0.3m。",
+        "id": 3,
+        "entire_table_name": "表4.5.10 变压器防护外壳间的最小净距 ( m)"
+    },
+    {
+        "table_name": "20(10)kV配电装置室内各种通道的最小净宽 (m)",
+        "table_index": "表4.6.2-1",
+        "html": "<table><colgroup><col style=\"width: 24%\"/><col style=\"width: 24%\"/><col style=\"width: 24%\"/><col style=\"width: 26%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>开关柜布置方式</p></td><td rowspan=\"2\"><p>柜后维护通道</p></td><td colspan=\"2\"><p>柜前操作通道</p></td></tr><tr><td><p>固定式</p></td><td><p>手车式</p></td></tr><tr><td><p>单排布置</p></td><td><p>0.8</p></td><td><p>1.5</p></td><td><p>单车长度+1.2</p></td></tr><tr><td><p>双排面对面布置</p></td><td><p>0.8</p></td><td><p>2.0</p></td><td><p>双车长度+0.9</p></td></tr><tr><td><p>双排背对背布置</p></td><td><p>1.0</p></td><td><p>1.5</p></td><td><p>单车长度+1.2</p></td></tr></tbody></table>",
+        "notes": "注：1 采用柜后免维护可靠墙安装的开关柜靠墙布置时，柜后与墙净距应大于50mm, 侧面与墙净距应大于200mm; 2 通道宽度在建筑物的墙面遇有柱类局部凸出时，凸出部位的通道宽度可减少200mm。",
+        "id": 4,
+        "entire_table_name": "表4.6.2-1 20(10)kV配电装置室内各种通道的最小净宽 (m)"
+    },
+    {
+        "table_name": "35kV 配电装置室内各种通道的最小净宽 ( m)",
+        "table_index": "表4.6.2-2",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 24%\"/><col style=\"width: 24%\"/><col style=\"width: 24%\"/><col style=\"width: 26%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>开关柜布置方式</p></td><td rowspan=\"2\"><p>柜后维护通道</p></td><td colspan=\"2\"><p>柜前操作通道</p></td></tr><tr><td><p>固定式</p></td><td><p>手车式</p></td></tr><tr><td><p>单排布置</p></td><td><p>1.0</p></td><td><p>1.5</p></td><td><p>单车长度+1.2</p></td></tr><tr><td><p>双排面对面布置</p></td><td><p>1.0</p></td><td><p>2.0</p></td><td><p>双车长度+0.9</p></td></tr><tr><td><p>双排背对背布置</p></td><td><p>1.2</p></td><td><p>1.5</p></td><td><p>单车长度+1.2</p></td></tr></tbody></table>",
+        "notes": "注：1 采用柜后免维护可靠墙安装的开关柜靠墙布置时，柜后与墙净距应大于50mm, 侧面与墙净距应大于200mm; 2 通道宽度在建筑物的墙面遇有柱类局部凸出时，凸出部位的通道宽度可减少200mm。",
+        "id": 5,
+        "entire_table_name": "表4.6.2-2 35kV 配电装置室内各种通道的最小净宽 ( m)"
+    },
+    {
+        "table_name": "配电柜前后通道最小净宽 (m)",
+        "table_index": "表4.7.4",
+        "html": "<table><colgroup><col style=\"width: 9%\"/><col style=\"width: 12%\"/><col style=\"width: 5%\"/><col style=\"width: 5%\"/><col style=\"width: 5%\"/><col style=\"width: 5%\"/><col style=\"width: 5%\"/><col style=\"width: 5%\"/><col style=\"width: 5%\"/><col style=\"width: 5%\"/><col style=\"width: 5%\"/><col style=\"width: 5%\"/><col style=\"width: 8%\"/><col style=\"width: 8%\"/><col style=\"width: 7%\"/></colgroup><tbody><tr><td colspan=\"2\" rowspan=\"4\"><p>配电屏种类</p></td><td colspan=\"3\"><p>单排布置</p></td><td colspan=\"3\"><p>双排面 对面布置</p></td><td colspan=\"3\"><p>双排背 对背布置</p></td><td colspan=\"3\"><p>多排同向布置</p></td><td rowspan=\"4\"><p>屏侧 通道</p></td></tr><tr><td rowspan=\"3\"><p>柜前</p></td><td colspan=\"2\"><p>柜后</p></td><td rowspan=\"3\"><p>柜前</p></td><td colspan=\"2\"><p>柜后</p></td><td rowspan=\"3\"><p>柜前</p></td><td colspan=\"2\"><p>柜后</p></td><td rowspan=\"3\"><p>柜间</p></td><td colspan=\"2\" rowspan=\"2\"><p>前、后排</p><p>柜距墙</p></td></tr><tr><td rowspan=\"2\"><p>维护</p></td><td rowspan=\"2\"><p>操作</p></td><td rowspan=\"2\"><p>维护</p></td><td rowspan=\"2\"><p>操作</p></td><td rowspan=\"2\"><p>维护</p></td><td rowspan=\"2\"><p>操作</p></td></tr><tr><td><p>前排柜前</p></td><td><p>后排柜后</p></td></tr><tr><td rowspan=\"2\"><p>固定式</p></td><td><p>不受 限制时</p></td><td><p>1.5</p></td><td><p>1.0</p></td><td><p>1.2</p></td><td><p>2.0</p></td><td><p>1.0</p></td><td><p>1.2</p></td><td><p>1.5</p></td><td><p>1.5</p></td><td><p>2.0</p></td><td><p>2.0</p></td><td><p>1.5</p></td><td><p>1.0</p></td><td><p>1.0</p></td></tr><tr><td><p>受限制时</p></td><td><p>1.3</p></td><td><p>0.8</p></td><td><p>1.2</p></td><td><p>1.8</p></td><td><p>0.8</p></td><td><p>1.2</p></td><td><p>1.3</p></td><td><p>1.3</p></td><td><p>2.0</p></td><td><p>1.8</p></td><td><p>1.3</p></td><td><p>0.8</p></td><td><p>0.8</p></td></tr><tr><td rowspan=\"2\"><p>抽屉式</p></td><td><p>不受 限制时</p></td><td><p>1.8</p></td><td><p>1.0</p></td><td><p>1.2</p></td><td><p>2.3</p></td><td><p>1.0</p></td><td><p>1.2</p></td><td><p>1.8</p></td><td><p>1.0</p></td><td><p>2.0</p></td><td><p>2.3</p></td><td><p>1.8</p></td><td><p>1.0</p></td><td><p>1.0</p></td></tr><tr><td><p>受限制时</p></td><td><p>1.6</p></td><td><p>0.8</p></td><td><p>1.2</p></td><td><p>2.1</p></td><td><p>0.8</p></td><td><p>1.2</p></td><td><p>1.6</p></td><td><p>0.8</p></td><td><p>2.0</p></td><td><p>2.1</p></td><td><p>1.6</p></td><td><p>0.8</p></td><td><p>0.8</p></td></tr></tbody></table>",
+        "notes": "注：1 当建筑物墙面遇有柱类局部凸出时，凸出部位的通道宽度可减少0.2m; 2 各种布置方式，柜端通道不应小于0.8m; 3 控制屏、柜的通道最小宽度可按本表确定； 4 采用柜后免维护可靠墙安装的开关柜靠墙布置时，柜后与墙净距应大于50mm, 侧面与墙净距应大于200mm。",
+        "id": 6,
+        "entire_table_name": "表4.7.4 配电柜前后通道最小净宽 (m)"
+    },
+    {
+        "table_name": "短路保护装置的最小灵敏系数",
+        "table_index": "表5.2.4",
+        "html": "<table><colgroup><col style=\"width: 13%\"/><col style=\"width: 32%\"/><col style=\"width: 21%\"/><col style=\"width: 10%\"/><col style=\"width: 21%\"/></colgroup><tbody><tr><td><p>保护分类</p></td><td><p>保护类型</p></td><td><p>组成元件</p></td><td><p>最小灵 敏系数</p></td><td><p>计算条件</p></td></tr><tr><td rowspan=\"6\"><p>主保护</p></td><td><p>带方向和不带方向的 电流保护或电压保护</p></td><td><p>电流、电压元件</p></td><td><p>1.5</p></td><td></td></tr><tr><td rowspan=\"2\"><p>线路纵联差动保护</p></td><td><p>跳闸元件</p></td><td><p>2.0</p></td><td><p>—</p></td></tr><tr><td><p>对高阻接地故障 的测量元件</p></td><td><p>1.5</p></td><td><p>个别情况下 为1.3</p></td></tr><tr><td><p>变压器、电动机的 纵联差动保护</p></td><td><p>差电流元件的 启动电流</p></td><td><p>1.5</p></td><td><p>按被保护设备 末端短路计算</p></td></tr><tr><td><p>变压器、线路、电动机 的电流速断保护</p></td><td><p>电流元件</p></td><td><p>1.5</p></td><td><p>按保护安装 处短路计算</p></td></tr><tr><td><p>电流保护、电压保护</p></td><td><p>电流、电压元件</p></td><td><p>1.5</p></td><td><p>按保护区 末端计算</p></td></tr><tr><td rowspan=\"2\"><p>后备保护</p></td><td><p>远后备保护</p></td><td><p>电流、电压和 阻抗元件</p></td><td><p>1.2</p></td><td><p>按照相邻电力</p><p>设备和线路</p><p>末端短路计算</p></td></tr><tr><td><p>近后备保护</p></td><td><p>电流、电压元件</p></td><td><p>1.3</p></td><td><p>按线路末端</p><p>短路计算</p></td></tr><tr><td><p>辅助保护</p></td><td><p>电流速断保护</p></td><td><p>—</p></td><td><p>1.2</p></td><td><p>按正常运行方式 下保护安装</p><p>处短路计算</p></td></tr></tbody></table>",
+        "notes": "注：灵敏系数应根据不利的正常运行方式(含正常检修)和不利的故障类型计算。",
+        "id": 7,
+        "entire_table_name": "表5.2.4 短路保护装置的最小灵敏系数"
+    },
+    {
+        "table_name": "电测量装置的准确度等级要求",
+        "table_index": "表5.15.1-1",
+        "html": "<table style=\"width:99%;\"><colgroup><col style=\"width: 32%\"/><col style=\"width: 26%\"/><col style=\"width: 40%\"/></colgroup><tbody><tr><td colspan=\"2\"><p>电测量装置类型名称</p></td><td><p>准确度(级)</p></td></tr><tr><td colspan=\"2\"><p>计算机监控系统的测量部分(交流采样)</p></td><td><p>误差不大于0.5%</p></td></tr><tr><td rowspan=\"5\"><p>常用电测量仪表、</p><p>综合保护装置中的</p><p>测量部分</p></td><td rowspan=\"3\"><p>指针式交流仪表</p></td><td><p>1.5</p></td></tr><tr><td><p>1.0(经变送器二次测量)</p></td></tr><tr><td><p>1.5</p></td></tr><tr><td><p>数字式仪表</p></td><td><p>0.5</p></td></tr><tr><td><p>记录型仪表</p></td><td><p>应满足测量对象的准确度要求</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 8,
+        "entire_table_name": "表5.15.1-1 电测量装置的准确度等级要求"
+    },
+    {
+        "table_name": "电测量装置电流、电压互感器及附件、 配件准确度要求(级)",
+        "table_index": "表5.15.1-2",
+        "html": "<table><colgroup><col style=\"width: 24%\"/><col style=\"width: 24%\"/><col style=\"width: 24%\"/><col style=\"width: 26%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>电测量装置准确度</p></td><td colspan=\"3\"><p>附件、配件准确度</p></td></tr><tr><td><p>电流、电压互感器</p></td><td><p>变送器</p></td><td><p>分流器</p></td></tr><tr><td><p>0.5</p></td><td><p>0.5</p></td><td><p>0.5</p></td><td><p>0.5</p></td></tr><tr><td><p>1.0</p></td><td><p>0.5</p></td><td><p>0.5</p></td><td><p>0.5</p></td></tr><tr><td><p>1.5</p></td><td><p>1.0</p></td><td><p>0.5</p></td><td><p>0.5</p></td></tr><tr><td><p>2.5</p></td><td><p>1.0</p></td><td><p>0.5</p></td><td><p>0.5</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 9,
+        "entire_table_name": "表5.15.1-2 电测量装置电流、电压互感器及附件、 配件准确度要求(级)"
+    },
+    {
+        "table_name": "电能计量装置的准确度要求",
+        "table_index": "表5.16.1",
+        "html": "<table><colgroup><col style=\"width: 21%\"/><col style=\"width: 18%\"/><col style=\"width: 19%\"/><col style=\"width: 18%\"/><col style=\"width: 21%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>电能计量 装置类别</p></td><td colspan=\"4\"><p>准确度(级)</p></td></tr><tr><td><p>有功电能表</p></td><td><p>无功电能表</p></td><td><p>电压互感器</p></td><td><p>电流互感器</p></td></tr><tr><td><p>I类</p></td><td><p>0.2S</p></td><td><p>2.0</p></td><td><p>0.2</p></td><td><p>0.2S</p></td></tr><tr><td><p>Ⅱ 类</p></td><td><p>0.5S</p></td><td><p>2.0</p></td><td><p>0.2</p></td><td><p>0.2S</p></td></tr><tr><td><p>Ⅲ类</p></td><td><p>1.0</p></td><td><p>2.0</p></td><td><p>0.5</p></td><td><p>0.5S</p></td></tr><tr><td><p>IV类</p></td><td><p>2.0</p></td><td><p>2.0</p></td><td><p>0.5</p></td><td><p>0.5S</p></td></tr><tr><td><p>V类</p></td><td><p>2.0</p></td><td><p>—</p></td><td><p>—</p></td><td><p>0.5S</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 10,
+        "entire_table_name": "表5.16.1 电能计量装置的准确度要求"
+    },
+    {
+        "table_name": "机组之间及机组外廓与墙壁的最小净距 (m)",
+        "table_index": "表6.1.4",
+        "html": "<table><colgroup><col style=\"width: 16%\"/><col style=\"width: 8%\"/><col style=\"width: 12%\"/><col style=\"width: 12%\"/><col style=\"width: 12%\"/><col style=\"width: 12%\"/><col style=\"width: 12%\"/><col style=\"width: 11%\"/></colgroup><tbody><tr><td colspan=\"2\"><p>容 量 ( k W ) 项 目</p></td><td><p>64以下</p></td><td><p>75~ 150</p></td><td><p>200~ 400</p></td><td><p>500~ 1500</p></td><td><p>1600~ 2000</p></td><td><p>2100~ 2400</p></td></tr><tr><td><p>机组操作面</p></td><td><p>a</p></td><td><p>1.5</p></td><td><p>1.5</p></td><td><p>1.5</p></td><td><p>1.5～2.0</p></td><td><p>2.0～2.2</p></td><td><p>2.2</p></td></tr><tr><td><p>机组背面</p></td><td><p>b</p></td><td><p>1.5</p></td><td><p>1.5</p></td><td><p>1.5</p></td><td><p>1.8</p></td><td><p>2.0</p></td><td><p>2.0</p></td></tr><tr><td><p>柴油机端</p></td><td><p>C</p></td><td><p>0.7</p></td><td><p>0.7</p></td><td><p>1.0</p></td><td><p>1.0~1.5</p></td><td><p>1.5</p></td><td><p>1.5</p></td></tr><tr><td><p>机组间距</p></td><td><p>d</p></td><td><p>1.5</p></td><td><p>1.5</p></td><td><p>1.5</p></td><td><p>1.5～2.0</p></td><td><p>2.0~2.3</p></td><td><p>2.3</p></td></tr><tr><td><p>发电机端</p></td><td><p>e</p></td><td><p>1.5</p></td><td><p>1.5</p></td><td><p>1.5</p></td><td><p>1.8</p></td><td><p>1.8～2.2</p></td><td><p>2.2</p></td></tr><tr><td><p>机房净高</p></td><td><p>h</p></td><td><p>2.5</p></td><td><p>3.0</p></td><td><p>3.0</p></td><td><p>4.0~5.0</p></td><td><p>5.0～5.5</p></td><td><p>5.5</p></td></tr></tbody></table>",
+        "notes": "注：当机组按水冷却方式设计时，柴油机端距离可适当缩小；当机组需要做消声 工程时，尺寸应另外考虑。",
+        "id": 11,
+        "entire_table_name": "表6.1.4 机组之间及机组外廓与墙壁的最小净距 (m)"
+    },
+    {
+        "table_name": "机房各工作房间耐火等级与火灾危险性类别",
+        "table_index": "表6.1.11",
+        "html": "<table><colgroup><col style=\"width: 32%\"/><col style=\"width: 32%\"/><col style=\"width: 34%\"/></colgroup><tbody><tr><td><p>名称</p></td><td><p>火灾危险性类别</p></td><td><p>耐火等级</p></td></tr><tr><td><p>发电机间</p></td><td><p>丙</p></td><td><p>一级</p></td></tr><tr><td><p>控制室与配电室</p></td><td><p>戊</p></td><td><p>二级</p></td></tr><tr><td><p>储油间</p></td><td><p>丙</p></td><td><p>一级</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 12,
+        "entire_table_name": "表6.1.11 机房各工作房间耐火等级与火灾危险性类别"
+    },
+    {
+        "table_name": "机房各房间温湿度要求",
+        "table_index": "表6.1.14",
+        "html": "<table><colgroup><col style=\"width: 32%\"/><col style=\"width: 16%\"/><col style=\"width: 16%\"/><col style=\"width: 16%\"/><col style=\"width: 18%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>房间名称</p></td><td colspan=\"2\"><p>冬季</p></td><td colspan=\"2\"><p>夏季</p></td></tr><tr><td><p>温度(℃)</p></td><td><p>湿度(%)</p></td><td><p>温度(℃)</p></td><td><p>湿度(%)</p></td></tr><tr><td><p>机房(就地操作)</p></td><td><p>15～30</p></td><td><p>30~60</p></td><td><p>30~35</p></td><td><p>40～75</p></td></tr><tr><td style=\"text-align: right;\">机房(隔室操作、自动化)</td><td><p>5～30</p></td><td><p>30~60</p></td><td><p>≤37</p></td><td><p>≤75</p></td></tr><tr><td><p>控制室及配电室</p></td><td><p>16～18</p></td><td><p>≤75</p></td><td><p>28～30</p></td><td><p>75</p></td></tr><tr><td><p>值班室</p></td><td><p>16～20</p></td><td><p>≤75</p></td><td><p>≤28</p></td><td><p>≤75</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 13,
+        "entire_table_name": "表6.1.14 机房各房间温湿度要求"
+    },
+    {
+        "table_name": "导体最小允许截面积",
+        "table_index": "表7.4.2",
+        "html": "<table><colgroup><col style=\"width: 32%\"/><col style=\"width: 32%\"/><col style=\"width: 16%\"/><col style=\"width: 18%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>布线系统型式</p></td><td rowspan=\"2\"><p>线路用途</p></td><td colspan=\"2\"><p>导体最小截面积(mm²)</p></td></tr><tr><td><p>铜</p></td><td><p>铝/铝合金</p></td></tr><tr><td rowspan=\"2\"><p>固定敷设的电缆和绝缘 电线</p></td><td><p>电力和照明线路</p></td><td><p>1.5</p></td><td><p>10</p></td></tr><tr><td><p>信号和控制线路</p></td><td><p>0.5</p></td><td></td></tr><tr><td rowspan=\"2\"><p>固定敷设的裸导体</p></td><td><p>电力(供电)线路</p></td><td><p>10</p></td><td><p>16</p></td></tr><tr><td><p>信号和控制线路</p></td><td><p>4</p></td><td><p>一</p></td></tr><tr><td rowspan=\"2\"><p>软导体及电缆的连接</p></td><td><p>任何用途</p></td><td><p>0.75</p></td><td></td></tr><tr><td><p>特殊用途的特低压电路</p></td><td><p>0.75</p></td><td><p>一</p></td></tr></tbody></table>",
+        "notes": "注：特低压照明应按现行国家标准《建筑物电气装置 第7-715部分：特殊装置或 场所的要求 特低电压照明装置》GB/T 16895.30的有关规定确定。",
+        "id": 14,
+        "entire_table_name": "表7.4.2 导体最小允许截面积"
+    },
+    {
+        "table_name": "4芯或5芯电缆存在谐波电流时的校正系数",
+        "table_index": "表7.4.4",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 32%\"/><col style=\"width: 32%\"/><col style=\"width: 35%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>相电流中三次谐波</p><p>分 量 ( % )</p></td><td colspan=\"2\"><p>校正系数</p></td></tr><tr><td><p>按相电流选择截面积</p></td><td><p>按中性导体电流选择截面积</p></td></tr><tr><td><p>0~15</p></td><td><p>1.00</p></td><td><p>-—</p></td></tr><tr><td><p>15～33</p></td><td><p>0.86</p></td><td><p>—</p></td></tr><tr><td><p>33～45</p></td><td><p>—</p></td><td><p>0.86</p></td></tr><tr><td><p>&gt;45</p></td><td><p>—</p></td><td><p>1.00</p></td></tr></tbody></table>",
+        "notes": "注：相电流的三次谐波分量是三次谐波与基波(一次谐波)的比值.用%表示。",
+        "id": 15,
+        "entire_table_name": "表7.4.4 4芯或5芯电缆存在谐波电流时的校正系数"
+    },
+    {
+        "table_name": "保护接地导体的最小截面积 (mm²)",
+        "table_index": "表7.4.5",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 27%\"/><col style=\"width: 35%\"/><col style=\"width: 37%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>相导体的截面积</p></td><td colspan=\"2\"><p>相应保护接地导体的最小截面积</p></td></tr><tr><td><p>保护接地导体与相导 体使用相同材料</p></td><td><p>保护接地导体与相导 体使用不同材料</p></td></tr><tr><td><p>S≤16</p></td><td><p>S</p></td><td></td></tr><tr><td><p>16&lt;S≤35</p></td><td><p>16</p></td><td></td></tr><tr><td><p>S&gt;35</p></td><td></td><td></td></tr></tbody></table>",
+        "notes": "注：k₁—相导体的k 值，根据导体和绝缘材料按现行国家标准《低压电气装置 第 4-43部分：安全防护 过电流保护》GB/T 16895.5的相关规定选取； k₂—保护接地导体的k值，按现行国家标准《低压电气装置 第5-54部分： 电气设备的选择和安装 接地配置和保护导体》GB/T 16895.3附录A 进行计算和选取。",
+        "id": 16,
+        "entire_table_name": "表7.4.5 保护接地导体的最小截面积 (mm²)"
+    },
+    {
+        "table_name": "最长的切断电源时间 ( s)",
+        "table_index": "表7.7.6",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 10%\"/><col style=\"width: 23%\"/><col style=\"width: 22%\"/><col style=\"width: 22%\"/><col style=\"width: 20%\"/></colgroup><tbody><tr><td><p>系统</p></td><td><p>50V&lt;U₀ ≤120V</p></td><td><p>120V&lt;U₀ ≤230V</p></td><td><p>230V&lt;U₀ ≤400V</p></td><td><p>U₀&gt;400V</p></td></tr><tr><td><p>TN</p></td><td><p>0.8</p></td><td><p>0.4</p></td><td><p>0.2</p></td><td><p>0.1</p></td></tr><tr><td><p>TT</p></td><td><p>0.3</p></td><td><p>0.2</p></td><td><p>0.07</p></td><td><p>0.04</p></td></tr></tbody></table>",
+        "notes": "注：1 当TT 系统内采用过电流保护电器切断电源，且其保护等电位联结到电气 装置的所有外露可导电部分时，该TT 系统可以采用表中TN 系统最长的 切断电源时间； 2 Uo是指交流相导体对地的标称电压。",
+        "id": 17,
+        "entire_table_name": "表7.7.6 最长的切断电源时间 ( s)"
+    },
+    {
+        "table_name": "电缆桥架与各种管道的最小净距 ( m)",
+        "table_index": "表8.5.15",
+        "html": "<table><colgroup><col style=\"width: 26%\"/><col style=\"width: 27%\"/><col style=\"width: 21%\"/><col style=\"width: 24%\"/></colgroup><tbody><tr><td colspan=\"2\"><p>管道类别</p></td><td><p>平行净距</p></td><td><p>交叉净距</p></td></tr><tr><td colspan=\"2\"><p>一般工艺管道</p></td><td><p>0.4</p></td><td><p>0.3</p></td></tr><tr><td colspan=\"2\"><p>具有腐蚀性气体管道</p></td><td><p>0.5</p></td><td><p>0.5</p></td></tr><tr><td rowspan=\"2\"><p>热力管道</p></td><td><p>有保温层</p></td><td><p>0.5</p></td><td><p>0.3</p></td></tr><tr><td><p>无保温层</p></td><td><p>1.0</p></td><td><p>0.5</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 18,
+        "entire_table_name": "表8.5.15 电缆桥架与各种管道的最小净距 ( m)"
+    },
+    {
+        "table_name": "电缆最小允许弯曲半径",
+        "table_index": "表8.7.1",
+        "html": "<table><colgroup><col style=\"width: 27%\"/><col style=\"width: 21%\"/><col style=\"width: 10%\"/><col style=\"width: 21%\"/><col style=\"width: 18%\"/></colgroup><tbody><tr><td><p>电缆种类</p></td><td colspan=\"4\"><p>最小允许弯曲半径</p></td></tr><tr><td><p>橡皮绝缘电力电缆</p></td><td><p>无铅包和铠装</p></td><td><p>10d</p></td><td style=\"text-align: right;\">有铅包(有铠装)</td><td><p>15d(20d)</p></td></tr><tr><td><p>塑料绝缘电力电缆</p></td><td><p>无铠装</p></td><td><p>15d</p></td><td><p>有铠装</p></td><td><p>12d</p></td></tr><tr><td rowspan=\"2\"><p>控制电缆</p></td><td><p>非铠装型、 屏蔽型软电缆</p></td><td><p>6d</p></td><td><p>铠装型、 铜屏蔽型</p></td><td><p>12d</p></td></tr><tr><td><p>其他</p></td><td><p>10d</p></td><td></td><td></td></tr></tbody></table>",
+        "notes": "注 ：d 为电缆外径。",
+        "id": 19,
+        "entire_table_name": "表8.7.1 电缆最小允许弯曲半径"
+    },
+    {
+        "table_name": "电缆与电缆或其他设施相互间允许最小净距 ( m)",
+        "table_index": "表8.7.2",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 54%\"/><col style=\"width: 21%\"/><col style=\"width: 23%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>项 目</p></td><td colspan=\"2\"><p>敷设条件</p></td></tr><tr><td><p>平行</p></td><td><p>交叉</p></td></tr><tr><td><p>建筑物、构筑物基础</p></td><td><p>0.5</p></td><td><p>一</p></td></tr><tr><td><p>电杆</p></td><td><p>0.6</p></td><td></td></tr><tr><td><p>乔木</p></td><td><p>1.0</p></td><td><p>—</p></td></tr><tr><td><p>灌木丛</p></td><td><p>0.5</p></td><td><p>—-</p></td></tr><tr><td><p>10kV及以下电力电缆之间， 以及与控制电缆之间</p></td><td><p>0.1</p></td><td><p>0.5(0.25)</p></td></tr><tr><td><p>不同部门使用的电缆</p></td><td><p>0.5(0.1)</p></td><td><p>0.5(0.25)</p></td></tr><tr><td><p>热力管沟</p></td><td><p>2.0(1.0)</p></td><td><p>0.5(0.25)</p></td></tr><tr><td><p>上、下水管道</p></td><td><p>0.5</p></td><td><p>0.5(0.25)</p></td></tr><tr><td><p>油管及可燃气体管道</p></td><td><p>1.0</p></td><td><p>0.5(0.25)</p></td></tr><tr><td><p>公路</p></td><td><p>1.5(与路边)</p></td><td><p>(1.0)(与路面)</p></td></tr><tr><td><p>排水明沟</p></td><td><p>1.0(与沟边)</p></td><td><p>(0.5)(与沟底)</p></td></tr></tbody></table>",
+        "notes": "注：1 表中所列净距，应自各种设施(包括防护外层)的外缘算起； 2 路灯电缆与道路灌木丛平行距离不限； 3 表中括号内数字是指局部地段电缆穿导管、加隔板保护或加隔热层保护后 允许的最小净距。",
+        "id": 20,
+        "entire_table_name": "表8.7.2 电缆与电缆或其他设施相互间允许最小净距 ( m)"
+    },
+    {
+        "table_name": "电缆支架层间垂直距离的允许最小值 (mm)",
+        "table_index": "表8.7.3-1",
+        "html": "<table><colgroup><col style=\"width: 13%\"/><col style=\"width: 46%\"/><col style=\"width: 24%\"/><col style=\"width: 16%\"/></colgroup><tbody><tr><td colspan=\"2\"><p>电缆电压级和类型，敷设特征</p></td><td><p>普通支架、吊架</p></td><td><p>桥架</p></td></tr><tr><td colspan=\"2\"><p>控制电缆明敷</p></td><td><p>120</p></td><td><p>200</p></td></tr><tr><td rowspan=\"2\"><p>电力电 缆明敷</p></td><td><p>20kV及以下，但6kV~10kV 交联聚乙烯电缆除外</p></td><td><p>150～200</p></td><td><p>250</p></td></tr><tr><td><p>35kV,6kV~10kV交联聚乙烯</p></td><td><p>200～250</p></td><td><p>300</p></td></tr><tr><td colspan=\"2\"><p>电缆敷设在槽盒中</p></td><td><p>h+80</p></td><td><p>h+100</p></td></tr></tbody></table>",
+        "notes": "注：h 表示槽盒外壳高度。",
+        "id": 21,
+        "entire_table_name": "表8.7.3-1 电缆支架层间垂直距离的允许最小值 (mm)"
+    },
+    {
+        "table_name": "电缆沟、隧道中通道净宽允许最小值 (mm)",
+        "table_index": "表8.7.3-2",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 40%\"/><col style=\"width: 13%\"/><col style=\"width: 13%\"/><col style=\"width: 13%\"/><col style=\"width: 18%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>电缆支架配置及其通道特征</p></td><td colspan=\"3\"><p>电缆沟沟深</p></td><td rowspan=\"2\"><p>电缆隧道</p></td></tr><tr><td><p>&lt;600</p></td><td><p>600～1000</p></td><td><p>&gt;1000</p></td></tr><tr><td><p>两侧支架间净通道</p></td><td><p>300</p></td><td><p>500</p></td><td><p>700</p></td><td><p>1000</p></td></tr><tr><td><p>单列支架与壁间通道</p></td><td><p>300</p></td><td><p>450</p></td><td><p>600</p></td><td><p>900</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 22,
+        "entire_table_name": "表8.7.3-2 电缆沟、隧道中通道净宽允许最小值 (mm)"
+    },
+    {
+        "table_name": "电缆支架间或固定点间的最大距离 (mm)",
+        "table_index": "表8.7.3-3",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 54%\"/><col style=\"width: 21%\"/><col style=\"width: 24%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>电缆特征</p></td><td colspan=\"2\"><p>敷设方式</p></td></tr><tr><td><p>水平</p></td><td><p>垂直</p></td></tr><tr><td><p>未含金属套、铠装的全塑小截面积电缆</p></td><td><p>400①</p></td><td><p>1000</p></td></tr><tr><td><p>除上述情况外的10kV及以下电缆</p></td><td><p>800</p></td><td><p>1500</p></td></tr><tr><td><p>控制电缆</p></td><td><p>800</p></td><td><p>1000</p></td></tr></tbody></table>",
+        "notes": "注：①能维持电缆平直时，该值可增加1倍。",
+        "id": 23,
+        "entire_table_name": "表8.7.3-3 电缆支架间或固定点间的最大距离 (mm)"
+    },
+    {
+        "table_name": "铝合金电缆最小允许弯曲半径",
+        "table_index": "表8.12.3",
+        "html": "<table><colgroup><col style=\"width: 24%\"/><col style=\"width: 18%\"/><col style=\"width: 19%\"/><col style=\"width: 18%\"/><col style=\"width: 18%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>结构</p><p>电压</p></td><td colspan=\"2\"><p>单芯</p></td><td colspan=\"2\"><p>三芯或多芯</p></td></tr><tr><td><p>无铠装</p></td><td><p>有铠装</p></td><td><p>无铠装</p></td><td><p>有铠装</p></td></tr><tr><td><p>1kV</p></td><td><p>7D</p></td><td><p>7D</p></td><td><p>7D</p></td><td><p>7D</p></td></tr><tr><td><p>6kV~35kV</p></td><td><p>20D</p></td><td><p>15D</p></td><td><p>15D</p></td><td><p>12D</p></td></tr></tbody></table>",
+        "notes": "注：1 D 为电缆外径； 2 6kV~35kV 铝合金电缆为单芯或三芯电缆。",
+        "id": 24,
+        "entire_table_name": "表8.12.3 铝合金电缆最小允许弯曲半径"
+    },
+    {
+        "table_name": "铝合金电缆支撑点或固定点间的最大距离 (mm)",
+        "table_index": "表8.12.4",
+        "html": "<table><colgroup><col style=\"width: 54%\"/><col style=\"width: 21%\"/><col style=\"width: 23%\"/></colgroup><tbody><tr><td><p>铝合金电缆类型</p></td><td><p>水平敷设</p></td><td><p>垂直敷设</p></td></tr><tr><td><p>lkV铠装型电缆</p></td><td><p>1800</p></td><td><p>1800</p></td></tr><tr><td><p>1kV非铠装型电缆</p></td><td><p>800</p></td><td><p>1500</p></td></tr><tr><td><p>6kV~35kV铠装型或非铠装型电缆</p></td><td><p>800</p></td><td><p>1500</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 25,
+        "entire_table_name": "表8.12.4 铝合金电缆支撑点或固定点间的最大距离 (mm)"
+    },
+    {
+        "table_name": "过负荷保护器件通电时的动作电流",
+        "table_index": "表9.2.13",
+        "html": "<table><colgroup><col style=\"width: 8%\"/><col style=\"width: 22%\"/><col style=\"width: 22%\"/><col style=\"width: 21%\"/><col style=\"width: 25%\"/></colgroup><tbody><tr><td><p>类别</p></td><td><p>1.05Ie时的 脱扣时间</p></td><td><p>1.2Ie时的 脱扣时间</p></td><td><p>1.5Ie时的 脱扣时间</p></td><td><p>7.2Ie时的 脱扣时间</p></td></tr><tr><td><p>10A</p></td><td><p>&gt;2h</p></td><td><p>&lt;2h</p></td><td><p>&lt;2min</p></td><td><p>2s~10s</p></td></tr><tr><td><p>10</p></td><td><p>&gt;2h</p></td><td><p>&lt;2h</p></td><td><p>&lt;4min</p></td><td><p>4s~10s</p></td></tr><tr><td><p>20</p></td><td><p>&gt;2h</p></td><td><p>&lt;2h</p></td><td><p>&lt;8min</p></td><td><p>6s~20s</p></td></tr><tr><td><p>30</p></td><td><p>&gt;2h</p></td><td><p>&lt;2h</p></td><td><p>&lt;12min</p></td><td><p>9s~30s</p></td></tr></tbody></table>",
+        "notes": "注：电磁式、热式无空气温度补偿(+40℃)为1.0Ie; 热式有空气温度补偿(+20℃) 为1 . 05Ie。",
+        "id": 26,
+        "entire_table_name": "表9.2.13 过负荷保护器件通电时的动作电流"
+    },
+    {
+        "table_name": "舞台照明负荷需要系数",
+        "table_index": "表9.5.8",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 53%\"/><col style=\"width: 45%\"/></colgroup><tbody><tr><td><p>舞台照明总负荷(kW)</p></td><td><p>需要系数Kx</p></td></tr><tr><td><p>≤50</p></td><td><p>1.00</p></td></tr><tr><td><p>50~100</p></td><td><p>0.75</p></td></tr><tr><td><p>100~200</p></td><td><p>0.60</p></td></tr><tr><td><p>200~500</p></td><td><p>0.50</p></td></tr><tr><td><p>500~1000</p></td><td><p>0.40</p></td></tr><tr><td><p>&gt;1000</p></td><td><p>0.25～0.30</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 27,
+        "entire_table_name": "表9.5.8 舞台照明负荷需要系数"
+    },
+    {
+        "table_name": "建筑物上装设的航空障碍灯技术要求",
+        "table_index": "表10.2.7",
+        "html": "<table><colgroup><col style=\"width: 12%\"/><col style=\"width: 21%\"/><col style=\"width: 21%\"/><col style=\"width: 21%\"/><col style=\"width: 23%\"/></colgroup><tbody><tr><td><p>障碍标志</p><p>灯类型</p></td><td><p>低光强</p></td><td colspan=\"2\"><p>中光强</p></td><td><p>高光强</p></td></tr><tr><td><p>灯光颜色</p></td><td><p>航空红色</p></td><td><p>航空红色</p></td><td><p>航空白色</p></td><td><p>航空白色</p></td></tr><tr><td><p>控光方式</p><p>及数据</p><p>(次/min)</p></td><td><p>恒定光</p></td><td><p>闪光 20～60</p></td><td><p>闪光 20～60</p></td><td><p>闪光 40～60</p></td></tr><tr><td><p>有效光强</p></td><td><p>A型10cd用于 夜间</p><p>B型32cd用于 夜间</p></td><td><p>2000cd±25%用 于夜间</p></td><td><p>·2000cd±25% 用于夜间</p><p>·20000cd±25% 用于白昼、黎明或 黄昏</p></td><td><p>·2000cd±25% 用于夜间</p><p>·20000cd±25% 用于黄昏与黎明</p><p>·A型200000cd 土25%用于白昼</p><p>·B型100000cd ±25%用于白昼</p></td></tr><tr><td rowspan=\"2\"><p>可视范围</p></td><td><p>· 水平光束扩 散角360°</p><p>· 垂直光束扩 散角≥10°</p></td><td><p>·水平光束扩散 角360°</p><p>·垂直光束扩散 角 ≥ 3 °</p></td><td><p>·水平光束扩散 角360°</p><p>·垂直光束扩散 角 ≥ 3 °</p></td><td><p>· 水平光束扩散 角90°或120°</p><p>· 垂直光束扩散 角3°~7°</p></td></tr><tr><td><p>最大光强位于</p><p>水平仰角4°~20° 之间</p></td><td colspan=\"3\"><p>最大光强位于水平仰角0°</p></td></tr><tr><td><p>适用高度</p></td><td><p>· 高出地面45m 以下全部使用</p><p>· 高出地面45m 以上部分与中光 强结合使用</p></td><td><p>高出地面45m 时</p></td><td><p>高出地面92m 时</p></td><td><p>高出地面151m (500英尺)时</p></td></tr></tbody></table>",
+        "notes": "注：表中时间段对应的背景亮度：夜间对应的背景亮度小于50cd/m²;黄昏与黎明 对应的背景亮度为50cd/m²~500cd/m²; 白昼对应的背景亮度大于500cd/m²。",
+        "id": 28,
+        "entire_table_name": "表10.2.7 建筑物上装设的航空障碍灯技术要求"
+    },
+    {
+        "table_name": "建筑物上高架直升机场标志灯的技术要求",
+        "table_index": "表10.2.8",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 12%\"/><col style=\"width: 21%\"/><col style=\"width: 21%\"/><col style=\"width: 21%\"/><col style=\"width: 22%\"/></colgroup><tbody><tr><td><p>灯标与</p><p>灯光</p></td><td><p>直升机场灯标</p></td><td><p>目视定向引导 灯光</p></td><td><p>目视进近坡度 指示灯光</p></td><td><p>接地和离地区灯光</p></td></tr><tr><td><p>光色</p></td><td><p>白</p></td><td><p>白</p></td><td><p>红色、绿色</p></td><td><p>边灯绿色 泛光灯白色</p></td></tr><tr><td><p>控光方式</p></td><td><p>等间歇短时闪光</p></td><td><p>恒定光或闪光</p></td><td><p>恒定光及闪光</p></td><td></td></tr><tr><td rowspan=\"2\"><p>可视范围 有效光强</p></td><td><p>水平仰角0°~4° 1700cd~-2500cd</p></td><td><p>水平仰角2°~9°</p><p>恒定光</p><p>250cd～350cd</p><p>闪光</p><p>2500cd~3500cd</p></td><td rowspan=\"2\"><p>高于进近坡： 绿色闪光； 在进近坡上：</p><p>绿色恒定光；</p><p>略低于进近坡：</p><p>红色恒定光；</p><p>低于进近坡：</p><p>红色闪光</p></td><td><p>点光源边灯： 水平仰角</p><p>20°~90°,</p><p>3cd;</p><p>水平仰角</p><p>10°~20°,</p><p>8cd~15cd;</p><p>水平仰角</p><p>2°~10°,</p><p>15cd~30cd</p></td></tr><tr><td><p>水平仰角4°~10° 1700cd~2500cd</p></td><td><p>水平仰角4°~10°</p><p>恒定光</p><p>25cd～250cd</p><p>闪光</p><p>250cd~2500cd</p></td><td><p>发光板边灯： 水平仰角</p><p>40°~90°,</p><p>50cd~55cd; 水平仰角</p><p>0°~40°, 5cd~45cd</p></td></tr><tr><td><p>亮度等级</p></td><td><p>100%、10%、 3%</p><p>三级可调</p></td><td><p>100%、10%、 3%</p><p>三级可调</p></td><td><p>连续可调</p></td><td><p>泛光灯：</p><p>接地和离地区</p><p>水平照度≥10lx</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 29,
+        "entire_table_name": "表10.2.8 建筑物上高架直升机场标志灯的技术要求"
+    },
+    {
+        "table_name": "视觉工作对应的照度范围值",
+        "table_index": "表10.3.2",
+        "html": "<table><colgroup><col style=\"width: 12%\"/><col style=\"width: 16%\"/><col style=\"width: 43%\"/><col style=\"width: 27%\"/></colgroup><tbody><tr><td><p>视觉工作 性质</p></td><td><p>照度范围 (lx)</p></td><td><p>区域或活动类型</p></td><td><p>适用场所示例</p></td></tr><tr><td rowspan=\"2\"><p>简单视觉 工作</p></td><td><p>≤20</p></td><td><p>室外交通区，判别方向和巡视</p></td><td><p>室外道路</p></td></tr><tr><td><p>30~75</p></td><td><p>室外工作区、室内交通区，简 单识别物体表征</p></td><td><p>客房、卧室、走 廊、库房</p></td></tr><tr><td rowspan=\"3\"><p>一般视觉 工作</p></td><td><p>100～200</p></td><td><p>非连续工作的场所</p><p>(大对比大尺寸的视觉作业)</p></td><td><p>病房、起居室、候 机厅</p></td></tr><tr><td><p>200～500</p></td><td><p>连续视觉工作的场所</p><p>(大对比小尺寸和小对比大尺寸 的视觉作业)</p></td><td><p>办公室、教室、 商场</p></td></tr><tr><td><p>300~750</p></td><td><p>需集中注意力的视觉工作</p><p>(小对比小尺寸的视觉作业)</p></td><td><p>营业厅、阅览室、 绘图室</p></td></tr><tr><td rowspan=\"3\"><p>特殊视觉 工作</p></td><td><p>750~1500</p></td><td><p>较困难的远距离视觉工作</p></td><td><p>一般体育场馆</p></td></tr><tr><td><p>1000~2000</p></td><td><p>精细的视觉工作、快速移动的 视觉对象</p></td><td><p>乒乓球、羽毛球</p></td></tr><tr><td><p>≥2000</p></td><td><p>精密的视觉工作、快速移动的 小尺寸视觉对象</p></td><td><p>手术台、拳击台、 赛道终点区</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 30,
+        "entire_table_name": "表10.3.2 视觉工作对应的照度范围值"
+    },
+    {
+        "table_name": "光源的颜色分类",
+        "table_index": "表10.3.4",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 12%\"/><col style=\"width: 16%\"/><col style=\"width: 12%\"/><col style=\"width: 58%\"/></colgroup><tbody><tr><td><p>光源颜色 分类</p></td><td><p>相关色温</p><p>(K)</p></td><td><p>颜色特征</p></td><td><p>适用场所示例</p></td></tr><tr><td><p>I</p></td><td><p>&lt;3300</p></td><td><p>暖</p></td><td><p>居室、餐厅、宴会厅、多功能厅、酒吧、咖 啡厅、重点陈列厅</p></td></tr><tr><td><p>Ⅱ</p></td><td><p>3300~5300</p></td><td><p>中间</p></td><td><p>教室、办公室、会议室、阅览室、营业厅、 一般休息厅、普通餐厅、洗衣房</p></td></tr><tr><td><p>Ⅲ</p></td><td><p>&gt;5300</p></td><td><p>冷</p></td><td><p>信息机房、高照度场所</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 31,
+        "entire_table_name": "表10.3.4 光源的颜色分类"
+    },
+    {
+        "table_name": "眩光程度与UGR 指数对照表",
+        "table_index": "表10.3.6",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 16%\"/><col style=\"width: 21%\"/><col style=\"width: 61%\"/></colgroup><tbody><tr><td><p>U G R 的 数 值</p></td><td><p>对应眩光程度的 描述</p></td><td><p>视觉要求和场所示例</p></td></tr><tr><td><p>&lt;13</p></td><td><p>没有眩光</p></td><td><p>手术台、精细视觉作业</p></td></tr><tr><td><p>13～16</p></td><td><p>开始有感觉</p></td><td><p>使用视频终端、绘图室、精品展厅、珠宝柜台、 控制室、颜色检验</p></td></tr><tr><td><p>17~19</p></td><td><p>引起注意</p></td><td><p>办公室、会议室、教室、 一般展室、休息厅、 阅览室、病房</p></td></tr><tr><td><p>20~22</p></td><td><p>引起轻度不适</p></td><td><p>门厅、营业厅、候车厅、观众厅、厨房、自选 商场、餐厅、自动扶梯</p></td></tr><tr><td><p>23～25</p></td><td><p>不舒适</p></td><td><p>档案室、走廊、泵房、变电所、大件库房、交 通建筑的入口大厅</p></td></tr><tr><td><p>26~28</p></td><td><p>很不舒适</p></td><td><p>售票厅、较短的通道、演播室、停车区</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 32,
+        "entire_table_name": "表10.3.6 眩光程度与UGR 指数对照表"
+    },
+    {
+        "table_name": "接闪杆的直径",
+        "table_index": "表11.6.3",
+        "html": "<table><colgroup><col style=\"width: 33%\"/><col style=\"width: 32%\"/><col style=\"width: 33%\"/></colgroup><tbody><tr><td><p>材料规格</p><p>针长、部位</p></td><td><p>圆钢直径(mm)</p></td><td><p>钢管直径(mm)</p></td></tr><tr><td><p>1m以下</p></td><td><p>≥12</p></td><td><p>≥20</p></td></tr><tr><td><p>1m～2m</p></td><td><p>≥16</p></td><td><p>≥25</p></td></tr><tr><td><p>烟囱顶上</p></td><td><p>≥20</p></td><td><p>≥40</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 33,
+        "entire_table_name": "表11.6.3 接闪杆的直径"
+    },
+    {
+        "table_name": "接闪网、接闪带及烟囱顶上的接闪环规格",
+        "table_index": "表11.6.4",
+        "html": "<table><colgroup><col style=\"width: 25%\"/><col style=\"width: 24%\"/><col style=\"width: 24%\"/><col style=\"width: 25%\"/></colgroup><tbody><tr><td><p>材料规格</p><p>类别</p></td><td><p>圆钢直径 (mm)</p></td><td><p>扁钢截面积 (mm²)</p></td><td><p>扁钢厚度 (mm)</p></td></tr><tr><td><p>接闪网、接闪带</p></td><td><p>≥8</p></td><td><p>≥50</p></td><td><p>≥2.5</p></td></tr><tr><td><p>烟囱上接闪环</p></td><td><p>≥12</p></td><td><p>≥100</p></td><td><p>≥4</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 34,
+        "entire_table_name": "表11.6.4 接闪网、接闪带及烟囱顶上的接闪环规格"
+    },
+    {
+        "table_name": "明敷接闪导体和引下线固定支架的间距",
+        "table_index": "表11.6.5",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 43%\"/><col style=\"width: 29%\"/><col style=\"width: 27%\"/></colgroup><tbody><tr><td><p>布置方式</p></td><td><p>扁形导体和绞线固定 支架的间距(mm)</p></td><td><p>单根圆形导体固定 支架的间距(mm)</p></td></tr><tr><td><p>水平安装的导体</p></td><td><p>500</p></td><td><p>1000</p></td></tr><tr><td><p>垂直安装于从地面至20m高的导体</p></td><td><p>1000</p></td><td><p>1000</p></td></tr><tr><td><p>垂直安装于20m高以上的导体</p></td><td><p>500</p></td><td><p>1000</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 35,
+        "entire_table_name": "表11.6.5 明敷接闪导体和引下线固定支架的间距"
+    },
+    {
+        "table_name": "按建筑物的防雷类别布置接闪器",
+        "table_index": "表11.6.9",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 33%\"/><col style=\"width: 32%\"/><col style=\"width: 34%\"/></colgroup><tbody><tr><td><p>建筑物防雷类别</p></td><td><p>滚球半径h(m)</p></td><td><p>接闪网尺寸(m)</p></td></tr><tr><td><p>第二类防雷建筑物</p></td><td><p>45</p></td><td><p>≤10×10或≤12×8</p></td></tr><tr><td><p>第三类防雷建筑物</p></td><td><p>60</p></td><td><p>≤20×20或≤24×16</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 36,
+        "entire_table_name": "表11.6.9 按建筑物的防雷类别布置接闪器"
+    },
+    {
+        "table_name": "配电线路电涌保护器冲击电流和标称放电电流参数",
+        "table_index": "表11.9.5",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 8%\"/><col style=\"width: 16%\"/><col style=\"width: 16%\"/><col style=\"width: 16%\"/><col style=\"width: 16%\"/><col style=\"width: 26%\"/></colgroup><tbody><tr><td rowspan=\"4\"><p>防护 等级</p></td><td colspan=\"2\"><p>总配电箱</p></td><td><p>分配电箱</p></td><td colspan=\"2\"><p>设备机房配电箱和需要特殊 保护的电子信息设备端口处</p></td></tr><tr><td colspan=\"2\"><p>LPZ0与LPZ1边界</p></td><td><p>LPZ1与 LPZ2边界</p></td><td colspan=\"2\"><p>后续防护区的边界</p></td></tr><tr><td><p>(10/350μs) I类试验</p></td><td><p>(8/20μs) Ⅱ类试验</p></td><td><p>(8/20μs) Ⅱ类试验</p></td><td><p>(8/20μs) Ⅱ类试验</p></td><td><p>1.2/20μs和8/20μs 复合波Ⅲ类试验</p></td></tr><tr><td><p>Iimp(kA)</p></td><td><p>In(kA)</p></td><td><p>In(kA)</p></td><td><p>In(kA)</p></td><td><p>Uoα(kV)/Is(kA)</p></td></tr><tr><td><p>A级</p></td><td><p>≥20</p></td><td><p>≥80</p></td><td><p>≥40</p></td><td><p>≥5</p></td><td><p>≥10/≥5</p></td></tr><tr><td><p>B级</p></td><td><p>≥15</p></td><td><p>≥60</p></td><td><p>≥30</p></td><td><p>≥5</p></td><td><p>≥10/≥5</p></td></tr><tr><td><p>C级</p></td><td><p>≥12.5</p></td><td><p>≥50</p></td><td><p>≥20</p></td><td><p>≥5</p></td><td><p>≥6/≥3</p></td></tr><tr><td><p>D级</p></td><td><p>≥12.5</p></td><td><p>≥50</p></td><td><p>≥10</p></td><td><p>≥5</p></td><td><p>≥6/≥3</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 37,
+        "entire_table_name": "表11.9.5 配电线路电涌保护器冲击电流和标称放电电流参数"
+    },
+    {
+        "table_name": "建筑物内220V/380V配电系统中设备绝缘 耐冲击电压额定值",
+        "table_index": "表11.9.8",
+        "html": "<table><colgroup><col style=\"width: 21%\"/><col style=\"width: 18%\"/><col style=\"width: 18%\"/><col style=\"width: 18%\"/><col style=\"width: 21%\"/></colgroup><tbody><tr><td><p>设备位置</p></td><td><p>电源处的设备</p></td><td><p>配电线路和</p><p>最后分支线</p><p>路的设备</p></td><td><p>用电设备</p></td><td><p>特殊需要保护 的设备</p></td></tr><tr><td><p>耐冲击电压类别</p></td><td><p>IV类</p></td><td><p>Ⅲ类</p></td><td><p>Ⅱ 类</p></td><td><p>I类</p></td></tr><tr><td><p>耐冲击电压额 定值Uw(kV)</p></td><td><p>6</p></td><td><p>4</p></td><td><p>2.5</p></td><td><p>1.5</p></td></tr></tbody></table>",
+        "notes": "注：1 I类一含有电子电路的设备，如计算机、有电子程序控制的设备； 2 Ⅱ类一如家用电器和类似负荷； 3 Ⅲ类—如配电箱(柜)、断路器，包括线路、母线、分线盒、开关、插座 等固定装置的布线系统，以及应用于工业的设备和永久接至固定装 置的、固定安装的电动机等的一些其他设备； 4 IV类一如电气计量仪表、一次线过流保护设备、滤波器。",
+        "id": 38,
+        "entire_table_name": "表11.9.8 建筑物内220V/380V配电系统中设备绝缘 耐冲击电压额定值"
+    },
+    {
+        "table_name": "不同系统特征下电涌保护器所要求的最大 持续运行电压最小值",
+        "table_index": "表11.9.9",
+        "html": "<table><colgroup><col style=\"width: 17%\"/><col style=\"width: 16%\"/><col style=\"width: 16%\"/><col style=\"width: 16%\"/><col style=\"width: 16%\"/><col style=\"width: 17%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>电涌保护器</p><p>安装位置</p></td><td colspan=\"5\"><p>配电网络的系统特征</p></td></tr><tr><td><p>TT系统</p></td><td><p>TN-C系统</p></td><td><p>TN-S系统</p></td><td><p>引出中性线</p><p>的IT系统</p></td><td><p>无中性线 的IT系统</p></td></tr><tr><td><p>每一相线与中 性线之间</p></td><td><p>1.15U₀</p></td><td><p>不适用</p></td><td><p>1.15U₀</p></td><td><p>1.15U₀</p></td><td><p>不适用</p></td></tr><tr><td><p>每一相线与</p><p>PE线之间</p></td><td><p>1.15U₀</p></td><td><p>不适用</p></td><td><p>1.15U₀</p></td><td><p>√3U₀*</p></td><td><p>相间电压</p></td></tr><tr><td><p>中性线与PE 线之间</p></td><td><p>Uo*</p></td><td><p>不适用</p></td><td><p>Uo*</p></td><td><p>Uo*</p></td><td><p>不适用</p></td></tr><tr><td><p>每一相线与 PEN线之间</p></td><td><p>不适用</p></td><td><p>1.15U₀</p></td><td><p>不适用</p></td><td><p>不适用</p></td><td><p>不适用</p></td></tr></tbody></table>",
+        "notes": "注：1 为故障下最坏的情况，所以不需计及15%的允许误差。 2 U₀是低压系统相线对中性线的标称电压，在220V/380V三相系统中即相 电压220V。",
+        "id": 39,
+        "entire_table_name": "表11.9.9 不同系统特征下电涌保护器所要求的最大 持续运行电压最小值"
+    },
+    {
+        "table_name": "信号线路电涌保护器性能参数",
+        "table_index": "表11.9.10-1",
+        "html": "<table><colgroup><col style=\"width: 25%\"/><col style=\"width: 24%\"/><col style=\"width: 24%\"/><col style=\"width: 25%\"/></colgroup><tbody><tr><td><p>缆线类型 参数要求</p></td><td><p>非屏蔽双绞线</p></td><td><p>屏蔽双绞线</p></td><td><p>同轴电缆</p></td></tr><tr><td><p>标称导通电压</p></td><td><p>≥1.2U.</p></td><td><p>≥1.2Un</p></td><td><p>≥1.2Un</p></td></tr><tr><td><p>测试波形</p></td><td><p>(1.2/50μs、8/20μs) 混合波</p></td><td><p>(1.2/50μs、8/20μs) 混合波</p></td><td><p>(1.2/50μs、8/20μs) 混合波</p></td></tr><tr><td><p>标称放电电流(kA)</p></td><td><p>≥1.0</p></td><td><p>≥0.5</p></td><td><p>≥3.0</p></td></tr></tbody></table>",
+        "notes": "注 ：Un 为额定工作电压。",
+        "id": 40,
+        "entire_table_name": "表11.9.10-1 信号线路电涌保护器性能参数"
+    },
+    {
+        "table_name": "信号线路、天馈线路电涌保护器性能参数",
+        "table_index": "表11.9.10-2",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 6%\"/><col style=\"width: 9%\"/><col style=\"width: 9%\"/><col style=\"width: 9%\"/><col style=\"width: 19%\"/><col style=\"width: 10%\"/><col style=\"width: 10%\"/><col style=\"width: 10%\"/><col style=\"width: 13%\"/></colgroup><tbody><tr><td><p>名称</p></td><td><p>插入 损耗 ≤ (dB)</p></td><td><p>电压驻</p><p>波比 ≤</p></td><td><p>响应 时间 ≤ (ns)</p></td><td><p>用于收发通信</p><p>系统的电涌保</p><p>护器平均功率</p><p>(kW)</p></td><td><p>特性 阻抗 (Ω)</p></td><td><p>传输 速率 (bps)</p></td><td><p>工作 频率 (MHz)</p></td><td><p>接口 形式</p></td></tr><tr><td><p>数值</p></td><td><p>0.5</p></td><td><p>1.3</p></td><td><p>10</p></td><td><p>≥1.5倍系统 平均功率</p></td><td style=\"text-align: right;\"><p>应满足 系统 要求</p></td><td><p>应满足 系统 要求</p></td><td><p>应满足 系统 要求</p></td><td style=\"text-align: right;\"><p>应满足 系统 要求</p></td></tr></tbody></table>",
+        "notes": "注：信号线用电涌保护器应满足信号传输速率及带宽的需要，其接口应与被保护 设备兼容。",
+        "id": 41,
+        "entire_table_name": "表11.9.10-2 信号线路、天馈线路电涌保护器性能参数"
+    },
+    {
+        "table_name": "防雷装置使用的材料及其应用条件",
+        "table_index": "表11.10.1",
+        "html": "<table><colgroup><col style=\"width: 10%\"/><col style=\"width: 13%\"/><col style=\"width: 13%\"/><col style=\"width: 13%\"/><col style=\"width: 20%\"/><col style=\"width: 12%\"/><col style=\"width: 16%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>材料</p></td><td rowspan=\"2\"><p>使用于大气中</p></td><td rowspan=\"2\"><p>使用于 地下</p></td><td rowspan=\"2\"><p>使用于 混凝土中</p></td><td colspan=\"3\"><p>耐腐蚀情况</p></td></tr><tr><td><p>在下列环境中 能耐腐蚀</p></td><td><p>在下列环境中 增加腐蚀</p></td><td><p>与下列材料接触形</p><p>成直流电耦合可能</p><p>受到严重腐蚀</p></td></tr><tr><td><p>铜</p></td><td><p>单根导体，绞线</p></td><td><p>单根导体，</p><p>有镀层的绞</p><p>线，铜管</p></td><td><p>单根导体，</p><p>有镀层的</p><p>绞线</p></td><td><p>在许多环境中良好</p></td><td><p>硫化物 有机材料</p></td><td><p>—</p></td></tr><tr><td><p>热浸镀锌钢</p></td><td><p>单根导体，绞线</p></td><td><p>单根导体， 钢管</p></td><td><p>单根导体，绞线</p></td><td style=\"text-align: left;\"><p>敖设于大气、混凝土和 无腐蚀性的一般土壤中 受到的腐蚀是可接受的</p></td><td><p>高氯化物 含量</p></td><td><p>铜</p></td></tr><tr><td><p>电镀铜钢</p></td><td><p>单根导体</p></td><td><p>单根导体</p></td><td><p>单根导体</p></td><td><p>在许多环境中良好</p></td><td><p>硫化物</p></td><td><p>一</p></td></tr><tr><td><p>不锈钢</p></td><td><p>单根导体，绞线</p></td><td><p>单根导体，绞线</p></td><td><p>单根导体，绞线</p></td><td><p>在许多环境中良好</p></td><td><p>高氯化物含量</p></td><td><p>—</p></td></tr><tr><td><p>铝</p></td><td><p>单根导体，绞线</p></td><td><p>不适合</p></td><td><p>不适合</p></td><td><p>在含有低浓度硫和氯化 物的大气中良好</p></td><td><p>碱性溶液</p></td><td><p>铜</p></td></tr><tr><td><p>铅</p></td><td><p>有镀铅层的 单根导体</p></td><td><p>禁止</p></td><td><p>不适合</p></td><td><p>在含有高浓度硫酸化合 物的大气中良好</p></td><td></td><td><p>铜、不锈钢</p></td></tr></tbody></table>",
+        "notes": "注：1敷设于黏土或潮湿土壤中的镀锌钢可能受到腐蚀； 2 在沿海地区，敷设于混凝土中的镀锌钢不应延伸进入土壤中； 3 含铅防雷材料不得埋设在土壤中。",
+        "id": 42,
+        "entire_table_name": "表11.10.1 防雷装置使用的材料及其应用条件"
+    },
+    {
+        "table_name": "防雷等电位联结导体的最小截面积",
+        "table_index": "表11.10.2",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 13%\"/><col style=\"width: 13%\"/><col style=\"width: 34%\"/><col style=\"width: 16%\"/><col style=\"width: 21%\"/></colgroup><tbody><tr><td colspan=\"3\"><p>等电位联结部件</p></td><td><p>材料</p></td><td><p>截面积 (mm²)</p></td></tr><tr><td colspan=\"3\"><p>等电位联结带(铜、外表面镀铜的钢或热浸镀锌钢)</p></td><td><p>Cu(铜)、</p><p>Fe(铁)</p></td><td><p>50</p></td></tr><tr><td colspan=\"3\" rowspan=\"3\"><p>从等电位联结带至接地装置或各等电位 连接带之间的连接导体</p></td><td><p>Cu(铜)</p></td><td><p>16</p></td></tr><tr><td><p>Al(铝)</p></td><td><p>25</p></td></tr><tr><td><p>Fe(铁)</p></td><td><p>50</p></td></tr><tr><td colspan=\"3\" rowspan=\"3\"><p>从屋内金属装置至等电位联结带的连接导体</p></td><td><p>Cu(铜)</p></td><td><p>6</p></td></tr><tr><td><p>Al(铝)</p></td><td><p>10</p></td></tr><tr><td><p>Fe(铁)</p></td><td><p>16</p></td></tr><tr><td rowspan=\"5\"><p>连接电涌</p><p>保护器</p><p>的导体</p></td><td rowspan=\"3\"><p>电气系统</p></td><td><p>I级试验的电涌保护器</p></td><td rowspan=\"5\"><p>Cu(铜)</p></td><td><p>6</p></td></tr><tr><td><p>Ⅱ级试验的电涌保护器</p></td><td><p>2.5</p></td></tr><tr><td><p>Ⅲ级试验的电涌保护器</p></td><td><p>1.5</p></td></tr><tr><td rowspan=\"2\"><p>电子系统</p></td><td><p>D1类电涌保护器</p></td><td><p>1.2</p></td></tr><tr><td><p>其他类的电涌保护器</p></td><td><p>连接导体的</p><p>截面积小于</p><p>1.2mm²,可</p><p>根据具体情</p><p>况确定</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 43,
+        "entire_table_name": "表11.10.2 防雷等电位联结导体的最小截面积"
+    },
+    {
+        "table_name": "接闪带、接闪杆和引下线的材料、结构与最小截面积",
+        "table_index": "表11.10.3",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 13%\"/><col style=\"width: 32%\"/><col style=\"width: 16%\"/><col style=\"width: 37%\"/></colgroup><tbody><tr><td><p>材料</p></td><td><p>结构</p></td><td><p>最小截面积 (mm²)</p></td><td><p>备注</p></td></tr><tr><td rowspan=\"4\"><p>铜、镀 锡铜①</p></td><td><p>单根扁铜</p></td><td><p>50</p></td><td><p>厚 度 2 mm</p></td></tr><tr><td><p>单根圆铜⑦</p></td><td><p>50</p></td><td><p>直径8mm</p></td></tr><tr><td><p>铜绞线</p></td><td><p>50</p></td><td><p>每股线直径1.7mm</p></td></tr><tr><td><p>单根圆铜③④</p></td><td><p>176</p></td><td><p>直径15mm</p></td></tr><tr><td rowspan=\"3\"><p>铝</p></td><td><p>单根扁铝</p></td><td><p>70</p></td><td><p>厚 度 3 mm</p></td></tr><tr><td><p>单根圆铝</p></td><td><p>50</p></td><td><p>直 径 8 mm</p></td></tr><tr><td><p>铝绞线</p></td><td><p>50</p></td><td><p>每股线直径1.7mm</p></td></tr><tr><td rowspan=\"5\"><p>铝合金</p></td><td><p>单根扁形导体</p></td><td><p>50</p></td><td><p>厚度2.5mm</p></td></tr><tr><td><p>单根圆形导体③</p></td><td><p>50</p></td><td><p>直 径 8 mm</p></td></tr><tr><td><p>绞线</p></td><td><p>50</p></td><td><p>每股线直径1.7mm</p></td></tr><tr><td><p>单根圆形导体</p></td><td><p>176</p></td><td><p>直径15mm</p></td></tr><tr><td><p>外表面镀铜的 单根圆形导体</p></td><td><p>50</p></td><td><p>直径8mm,径向镀铜厚度 至少70μm,铜纯度99.9%</p></td></tr><tr><td rowspan=\"4\"><p>热浸镀 锌钢②</p></td><td><p>单根扁钢</p></td><td><p>50</p></td><td><p>厚度2.5mm</p></td></tr><tr><td><p>单根圆钢</p></td><td><p>50</p></td><td><p>直径8mm</p></td></tr><tr><td><p>绞线</p></td><td><p>50</p></td><td><p>每股线直径1.7mm</p></td></tr><tr><td><p>单根圆钢③</p></td><td><p>176</p></td><td><p>直径15mm</p></td></tr><tr><td rowspan=\"4\"><p>不锈钢⑤</p></td><td><p>单根扁钢⑥</p></td><td><p>50⑧</p></td><td><p>厚 度 2 mm</p></td></tr><tr><td><p>单根圆钢</p></td><td><p>50</p></td><td><p>直 径 8 mm</p></td></tr><tr><td><p>绞线</p></td><td><p>70</p></td><td><p>每股线直径1.7mm</p></td></tr><tr><td><p>单根圆钢③④</p></td><td><p>176</p></td><td><p>直径15mm</p></td></tr><tr><td rowspan=\"2\"><p>外表面 镀铜的钢</p></td><td><p>单根圆钢(直径8mm)</p></td><td rowspan=\"2\"><p>50</p></td><td rowspan=\"2\">镀铜厚度至少70μm, 铜纯度99.9%</p></td></tr><tr><td><p>单根扁钢(厚2.5mm)</p></td></tr></tbody></table>",
+        "notes": "注：①热浸或电镀锡的锡层最小厚度为lμm; ② 镀锌层宜光滑连贯、无焊剂斑点，镀锌层圆钢至少为22.7g/m² 、 扁钢至少 为32.4g/m²; ③ 仅应用于接闪杆。当应用于机械应力没达到临界值之处，可采用直径为 10mm 、最长为1m 的接闪杆，并增加固定； ④ 仅应用于入地之处； ⑤ 不锈钢中，铬的含量大于或等于16%,镍的含量大于或等于8%,碳的含 量小于或等于0.08%; ⑥ 对埋于混凝土中以及与可燃材料直接接触的不锈钢，其最小尺寸宜增大至 直径为10mm 的78mm² (单根圆钢)和最小厚度为3mm 的75mm² (单根 扁钢); ⑦ 在机械强度没有特别要求之处，50mm² (直径8mm) 可减为28mm² (直径 6mm), 并应减小固定支架间的间距； ⑧ 当温升和机械受力是重点考虑之处，50mm² 加大至75mm²; ⑨ 避免在单位能量为10MJ/Q 下熔化的最小截面积是铜为16mm², 铝为 25mm², 钢为50mm² 、不锈钢为50mm²; ⑩ 截面积允许误差为-3%。",
+        "id": 44,
+        "entire_table_name": "表11.10.3 接闪带、接闪杆和引下线的材料、结构与最小截面积"
+    },
+    {
+        "table_name": "接地体的材料、结构和最小尺寸",
+        "table_index": "表11.10.4",
+        "html": "<table><colgroup><col style=\"width: 13%\"/><col style=\"width: 13%\"/><col style=\"width: 15%\"/><col style=\"width: 16%\"/><col style=\"width: 16%\"/><col style=\"width: 24%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>材料</p></td><td rowspan=\"2\"><p>结构</p></td><td colspan=\"3\"><p>最小尺寸</p></td><td rowspan=\"2\"><p>备注</p></td></tr><tr><td><p>垂直接地体</p><p>直径(mm)</p></td><td><p>水平接地体 (mm²)</p></td><td><p>接地板 (mm)</p></td></tr><tr><td rowspan=\"6\"><p>铜、镀 锡铜</p></td><td><p>铜绞线</p></td><td><p>—</p></td><td><p>50</p></td><td></td><td><p>每股直径1.7mm</p></td></tr><tr><td><p>单根圆铜</p></td><td><p>15</p></td><td><p>50</p></td><td></td><td><p>—</p></td></tr><tr><td><p>单根扁铜</p></td><td><p>—</p></td><td><p>50</p></td><td></td><td><p>厚度2mm</p></td></tr><tr><td><p>铜管</p></td><td><p>20</p></td><td><p>—</p></td><td></td><td><p>壁厚2mm</p></td></tr><tr><td><p>整块铜板</p></td><td></td><td></td><td><p>500×500</p></td><td><p>厚度2mm</p></td></tr><tr><td><p>网格铜板</p></td><td><p>—</p></td><td><p>一</p></td><td><p>600×600</p></td><td><p>各网格边截面积 25mm×2mm, 网格网边总长度 不少于4.8m</p></td></tr><tr><td rowspan=\"6\"><p>热镀锌钢</p></td><td><p>圆钢</p></td><td><p>14</p></td><td><p>78</p></td><td></td><td><p>—</p></td></tr><tr><td><p>钢管</p></td><td><p>25</p></td><td><p>—</p></td><td></td><td><p>壁厚2mm</p></td></tr><tr><td><p>扁钢</p></td><td><p>—</p></td><td><p>90</p></td><td></td><td><p>厚度3mm</p></td></tr><tr><td><p>钢板</p></td><td><p>一</p></td><td><p>—</p></td><td><p>500×500</p></td><td><p>厚度3mm</p></td></tr><tr><td><p>网格钢板</p></td><td><p>—</p></td><td><p>一</p></td><td><p>600×600</p></td><td><p>各网格边截面积 30mm×3mm. 网格网边总长度 不少于4.8m</p></td></tr><tr><td><p>型钢</p></td><td><p>注3</p></td><td><p>—</p></td><td></td><td><p>—</p></td></tr><tr><td rowspan=\"3\"><p>裸钢</p></td><td><p>钢绞线</p></td><td><p>—</p></td><td><p>70</p></td><td></td><td><p>每股直径1.7mm</p></td></tr><tr><td><p>圆钢</p></td><td></td><td><p>78</p></td><td></td><td><p>—</p></td></tr><tr><td><p>扁钢</p></td><td></td><td><p>75</p></td><td></td><td><p>厚度3mm</p></td></tr><tr><td rowspan=\"2\"><p>外表面镀</p><p>铜的钢</p></td><td><p>圆钢</p></td><td><p>14</p></td><td><p>50</p></td><td><p>—</p></td><td rowspan=\"2\"><p>镀铜厚度至少 250μm,铜纯 度99.9%</p></td></tr><tr><td><p>扁钢</p></td><td><p>—</p></td><td><p>90(厚3mm)</p></td><td><p>—</p></td></tr><tr><td rowspan=\"2\"><p>不锈钢</p></td><td><p>圆形导体</p></td><td><p>15</p></td><td><p>78</p></td><td></td><td><p>—</p></td></tr><tr><td><p>扁形导体</p></td><td></td><td><p>100</p></td><td></td><td><p>厚度2mm</p></td></tr></tbody></table>",
+        "notes": "注：1 热镀锌层应光滑连贯、无焊剂斑点，圆钢镀锌层至少为22.7g/m², 扁钢 镀锌层至少为32.4 g/m²; 2 热镀锌之前螺纹应先加工好； 3 不同截面积的型钢，其截面积不小于290mm², 最小厚度3mm, 可采用 50mm×50mm×3mm 角钢； 4 当完全埋在混凝土中时才可采用裸钢； 5 外表面镀铜的钢，铜应与钢结合良好； 6 不锈钢中，铬的含量大于或等于16%,镍的含量大于或等于5%,钼的含 量大于或等于2%,碳的含量小于或等于0.08%; 7 截面积允许误差为-3%。",
+        "id": 45,
+        "entire_table_name": "表11.10.4 接地体的材料、结构和最小尺寸"
+    },
+    {
+        "table_name": "埋入土壤中的接地连接导体(线)的最小截面积",
+        "table_index": "表12.5.7",
+        "html": "<table><colgroup><col style=\"width: 32%\"/><col style=\"width: 32%\"/><col style=\"width: 35%\"/></colgroup><tbody><tr><td><p>防腐蚀保护</p></td><td><p>有机械损伤防护</p></td><td><p>无机械损伤防护</p></td></tr><tr><td><p>有</p></td><td><p>铜：2.5mm²</p><p>钢：10mm²</p></td><td><p>铜：16mm²</p><p>钢：16mm²</p></td></tr><tr><td><p>无</p></td><td style=\"text-align: right;\">铜：25mm²</td><td><p>;钢：50mm²</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 46,
+        "entire_table_name": "表12.5.7 埋入土壤中的接地连接导体(线)的最小截面积"
+    },
+    {
+        "table_name": "保护联结导体截面积的最大值和最小值 (mm²)",
+        "table_index": "表12.7.5",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 32%\"/><col style=\"width: 32%\"/><col style=\"width: 35%\"/></colgroup><tbody><tr><td><p>导体材料</p></td><td><p>最大值</p></td><td><p>最小值</p></td></tr><tr><td><p>铜</p></td><td><p>25</p></td><td><p>6</p></td></tr><tr><td><p>铝/铝合金</p></td><td rowspan=\"2\"><p>按载流量与25mm²铜 导体的载流量相同确定</p></td><td><p>16</p></td></tr><tr><td><p>钢</p></td><td><p>50</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 47,
+        "entire_table_name": "表12.7.5 保护联结导体截面积的最大值和最小值 (mm²)"
+    },
+    {
+        "table_name": "游泳池各区的电气设备最低防护等级 (IP)",
+        "table_index": "表12.10.11",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 10%\"/><col style=\"width: 21%\"/><col style=\"width: 21%\"/><col style=\"width: 21%\"/><col style=\"width: 24%\"/></colgroup><tbody><tr><td><p>区域</p></td><td><p>户外采用喷水 进行清洗</p></td><td><p>户外不用喷水 进行清洗</p></td><td><p>户内采用喷水 进行清洗</p></td><td><p>户内不用喷水 进行清洗</p></td></tr><tr><td><p>0</p></td><td><p>IPX5/IPX8</p></td><td><p>IPX8</p></td><td><p>IPX5/IPX8</p></td><td><p>IPX8</p></td></tr><tr><td><p>1</p></td><td><p>IPX5</p></td><td><p>IPX4</p></td><td><p>IPX5</p></td><td><p>IPX4</p></td></tr><tr><td><p>2</p></td><td><p>IPX5</p></td><td><p>IPX4</p></td><td><p>IPX5</p></td><td><p>IPX2</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 48,
+        "entire_table_name": "表12.10.11 游泳池各区的电气设备最低防护等级 (IP)"
+    },
+    {
+        "table_name": "消防应急照明最少持续供电时间及 最低水平和垂直照度",
+        "table_index": "表13.6.6",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 13%\"/><col style=\"width: 29%\"/><col style=\"width: 13%\"/><col style=\"width: 13%\"/><col style=\"width: 13%\"/><col style=\"width: 15%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>区域类别</p></td><td rowspan=\"2\"><p>场所举例</p></td><td colspan=\"2\"><p>最少持续供电时间 (min)</p></td><td colspan=\"2\"><p>照度(lx)</p></td></tr><tr><td><p>备用照明</p></td><td><p>疏散照明</p></td><td><p>备用照明</p></td><td><p>疏散照明</p></td></tr><tr><td rowspan=\"6\"><p>平面疏散 区域</p></td><td style=\"text-align: left;\"><p>建筑高度100m及 以上的住宅建筑疏散 走道</p></td><td rowspan=\"2\"></td><td rowspan=\"2\"><p>≥90</p></td><td></td><td><p>≥1</p></td></tr><tr><td style=\"text-align: left;\"><p>建筑高度100m及 以上公共建筑的疏散 走道</p></td><td></td><td><p>≥3</p></td></tr><tr><td><p>人员密集场所、老 年人照料设施、病房 楼或手术部内的前室 或合用前室、避难间、 避难走道</p></td><td rowspan=\"2\"></td><td rowspan=\"2\"><p>≥60</p></td><td></td><td><p>≥10</p></td></tr><tr><td><p>医疗建筑、100000m² 以上的公共建筑、 20000m²以上的地下 及半地下公共建筑</p></td><td></td><td><p>≥3</p></td></tr><tr><td><p>建筑高度27m及以 上的住宅建筑疏散 走道</p></td><td rowspan=\"2\"></td><td rowspan=\"2\"><p>≥30</p></td><td rowspan=\"2\"></td><td><p>≥1</p></td></tr><tr><td style=\"text-align: left;\"><p>除另有规定外，建 筑高度100m以下的 公共建筑</p></td><td><p>≥3</p></td></tr><tr><td rowspan=\"2\"><p>竖向疏散 区域</p></td><td style=\"text-align: left;\"><p>人员密集场所、老 年人照料设施、病房 楼或手术部内的疏散 楼梯间</p></td><td><p>一</p></td><td rowspan=\"2\"><p>应满足以 上3项要求</p></td><td></td><td><p>≥10</p></td></tr><tr><td><p>疏散楼梯</p></td><td></td><td><p>—</p></td><td><p>≥5</p></td></tr><tr><td><p>航空疏散 场所</p></td><td><p>屋顶消防救护用直 升机停机坪</p></td><td><p>≥90</p></td><td></td><td><p>正常照明 照度50%</p></td><td></td></tr><tr><td><p>避难疏散 区域</p></td><td><p>避难层</p></td><td rowspan=\"4\"><p>≥180或 ≥120</p></td><td></td><td><p>正常照明 照度50%</p></td><td></td></tr><tr><td rowspan=\"3\"><p>消防工作 区域</p></td><td><p>消防控制室、电话 总机房</p></td><td></td><td><p>正常照明 照度</p></td><td></td></tr><tr><td><p>配电室、发电站</p></td><td></td><td><p>正常照明 照度</p></td><td></td></tr><tr><td><p>消防水泵房、防排 烟风机房</p></td><td></td><td><p>正常照明 照度</p></td><td></td></tr></tbody></table>",
+        "notes": "注：1 当消防性能化有时间要求时，最少持续供电时间应满足消防性能化要求； 2120min 为建筑火灾延续时间为2h的建筑物。",
+        "id": 49,
+        "entire_table_name": "表13.6.6 消防应急照明最少持续供电时间及 最低水平和垂直照度"
+    },
+    {
+        "table_name": "消防用电设备在火灾发生期间的最少持续供电时间",
+        "table_index": "表13.7.16",
+        "html": "<table style=\"width:99%;\"><colgroup><col style=\"width: 59%\"/><col style=\"width: 40%\"/></colgroup><tbody><tr><td><p>消防用电设备名称</p></td><td><p>持续供电时间(min)</p></td></tr><tr><td><p>火灾自动报警装置</p></td><td><p>≥180(120)</p></td></tr><tr><td><p>消火栓、消防泵及水幕泵</p></td><td><p>≥180(120)</p></td></tr><tr><td><p>自动喷水系统</p></td><td><p>≥60</p></td></tr><tr><td><p>水喷雾和泡沫灭火系统</p></td><td><p>≥30</p></td></tr><tr><td><p>CO2灭火和干粉灭火系统</p></td><td><p>≥30</p></td></tr><tr><td><p>防、排烟设备</p></td><td><p>≥90、60、30</p></td></tr><tr><td><p>火灾应急广播</p></td><td><p>≥90、60、30</p></td></tr><tr><td><p>消防电梯</p></td><td><p>≥180(120)</p></td></tr></tbody></table>",
+        "notes": "注：1 防、排烟设备火灾时应大于等于疏散照明时间，不同场所的应急照明时间 见本标准表13.6.6。 2 表中120min 为建筑火灾延续时间2h 的参数。",
+        "id": 50,
+        "entire_table_name": "表13.7.16 消防用电设备在火灾发生期间的最少持续供电时间"
+    },
+    {
+        "table_name": "铜芯绝缘电线、电缆线芯的最小截面积",
+        "table_index": "表13.8.3",
+        "html": "<table style=\"width:99%;\"><colgroup><col style=\"width: 48%\"/><col style=\"width: 51%\"/></colgroup><tbody><tr><td><p>类别</p></td><td><p>线芯的最小截面积(mm²)</p></td></tr><tr><td><p>穿管敷设的绝缘电线</p></td><td><p>1.00</p></td></tr><tr><td><p>槽盒内敷设的绝缘电线</p></td><td><p>0.75</p></td></tr><tr><td><p>多芯电缆</p></td><td><p>0.50</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 51,
+        "entire_table_name": "表13.8.3 铜芯绝缘电线、电缆线芯的最小截面积"
+    },
+    {
+        "table_name": "建筑物类型及通信电缆的阻燃级别",
+        "table_index": "表13.9.3",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 37%\"/><col style=\"width: 16%\"/><col style=\"width: 45%\"/></colgroup><tbody><tr><td><p>建筑物类型</p></td><td><p>敷设方式</p></td><td><p>通信电缆阻燃级别</p></td></tr><tr><td rowspan=\"2\"><p>1建筑高度大于或等于 100m的公共建筑；</p><p>2建筑高度小于100m大于 或 等 于 5 0 m 且 面 积 超 过 100000m²的公共建筑；</p><p>3 B级及以上数据中心</p></td><td><p>水平敷设</p></td><td><p>应采用通过水平燃烧试验要求的 通信电缆或光缆</p></td></tr><tr><td><p>垂直敷设</p></td><td><p>应采用不低于B1级的通信电缆或 光缆</p></td></tr><tr><td rowspan=\"2\"><p>重要公共建筑</p></td><td><p>水平敷设</p></td><td style=\"text-align: left;\"><p>应采用不低于B1级的通信电缆或 光缆，宜采用通过水平燃烧试验要 求的通信电缆或光缆</p></td></tr><tr><td><p>垂直敷设</p></td><td><p>应采用不低于B2级的通信电缆或 光缆</p></td></tr><tr><td><p>其他公共建筑</p></td><td><p>水平及垂 直敷设</p></td><td><p>宜采用B2级的通信电缆或光缆</p></td></tr></tbody></table>",
+        "notes": "注：1 B1、B2、B3 级为《电缆及光缆燃烧性能分级》GB31247—2014 规定的通 信电缆及光缆的燃烧性能分级。 2 重要公共建筑见条文说明。",
+        "id": 52,
+        "entire_table_name": "表13.9.3 建筑物类型及通信电缆的阻燃级别"
+    },
+    {
+        "table_name": "监控摄像机设置部位要求",
+        "table_index": "表14.3.1",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 30%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/></colgroup><tbody><tr><td><p>建设项目</p></td><td><p>旅馆</p></td><td><p>商店</p></td><td><p>办公</p></td><td><p>交通</p></td><td><p>住宅</p></td><td><p>观演</p></td><td><p>文化</p></td><td><p>医院</p></td><td><p>体育</p></td><td><p>教育</p></td></tr><tr><td><p>部位</p></td><td><p>建筑</p></td><td><p>建筑</p></td><td><p>建筑</p></td><td><p>建筑</p></td><td><p>建筑</p></td><td><p>建筑</p></td><td><p>建筑</p></td><td><p>建筑</p></td><td><p>建筑</p></td><td><p>建筑</p></td></tr><tr><td><p>车行人行出入口</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td></tr><tr><td><p>主要通道</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>☆</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td></tr><tr><td><p>大堂</p></td><td><p>★</p></td><td><p>☆</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td></tr><tr><td><p>总服务台、接待处</p></td><td><p>★</p></td><td><p>★</p></td><td><p>☆</p></td><td><p>★</p></td><td><p>☆</p></td><td><p>☆</p></td><td><p>☆</p></td><td><p>★</p></td><td><p>★</p></td><td><p>☆</p></td></tr><tr><td><p>电梯厅、扶梯、楼梯口</p></td><td><p>☆</p></td><td><p>☆</p></td><td><p>☆</p></td><td><p>★</p></td><td><p>一</p></td><td><p>☆</p></td><td><p>☆</p></td><td><p>★</p></td><td><p>★</p></td><td><p>☆</p></td></tr><tr><td><p>电梯轿厢</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>☆</p></td><td><p>★</p></td><td><p>☆</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td></tr><tr><td><p>售票、收费处</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td></tr><tr><td><p>卸货处</p></td><td><p>☆</p></td><td><p>★</p></td><td><p>一</p></td><td><p>★</p></td><td></td><td><p>★</p></td><td><p>★</p></td><td><p>☆</p></td><td></td><td></td></tr><tr><td><p>多功能厅</p></td><td><p>☆</p></td><td><p>☆</p></td><td><p>△</p></td><td><p>☆</p></td><td><p>一</p></td><td><p>☆</p></td><td><p>☆</p></td><td><p>☆</p></td><td><p>☆</p></td><td><p>△</p></td></tr><tr><td><p>重要部位</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>☆</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>☆</p></td></tr><tr><td><p>避难层</p></td><td><p>★</p></td><td></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>物品存放场所出入口</p></td><td><p>★</p></td><td><p>★</p></td><td><p>☆</p></td><td><p>★</p></td><td></td><td><p>★</p></td><td><p>★</p></td><td><p>☆</p></td><td><p>★</p></td><td><p>△</p></td></tr><tr><td><p>检票、检查处</p></td><td></td><td></td><td></td><td><p>★</p></td><td></td><td><p>★</p></td><td><p>★</p></td><td></td><td><p>★</p></td><td></td></tr><tr><td><p>停车库(场)行车道</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>☆</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>★</p></td><td><p>☆</p></td></tr><tr><td><p>营业厅、等候区</p></td><td><p>☆</p></td><td><p>☆</p></td><td><p>☆</p></td><td><p>★</p></td><td><p>一</p></td><td><p>☆</p></td><td><p>☆</p></td><td><p>☆</p></td><td><p>☆</p></td><td><p>☆</p></td></tr><tr><td><p>正门外周围、周界</p></td><td><p>☆</p></td><td><p>☆</p></td><td><p>☆</p></td><td><p>☆</p></td><td><p>☆</p></td><td><p>☆</p></td><td><p>☆</p></td><td><p>△</p></td><td><p>☆</p></td><td><p>☆</p></td></tr></tbody></table>",
+        "notes": "注：★应设置摄像机的部位；☆宜设置摄像机的部位；△可设置或预埋管线部位；一无此部位或不必设置。",
+        "id": 53,
+        "entire_table_name": "表14.3.1 监控摄像机设置部位要求"
+    },
+    {
+        "table_name": "五级损伤制评定图像等级",
+        "table_index": "表14.3.2",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 17%\"/><col style=\"width: 48%\"/><col style=\"width: 33%\"/></colgroup><tbody><tr><td><p>图像等级</p></td><td><p>模拟图像质量主观评价</p></td><td><p>数字图像质量主观评价</p></td></tr><tr><td><p>5</p></td><td><p>不觉察有损伤或干扰</p></td><td><p>不觉察</p></td></tr><tr><td><p>4</p></td><td><p>稍有觉察损伤或干扰，但不令人讨厌</p></td><td><p>可觉察，但不讨厌</p></td></tr><tr><td><p>3</p></td><td><p>有明显损伤或干扰，令人感到讨厌</p></td><td><p>稍有讨厌</p></td></tr><tr><td><p>2</p></td><td><p>损伤或干扰较严重，令人相当讨厌</p></td><td><p>讨厌</p></td></tr><tr><td><p>1</p></td><td><p>损伤或干扰极严重，不能观看</p></td><td><p>非常讨厌</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 54,
+        "entire_table_name": "表14.3.2 五级损伤制评定图像等级"
+    },
+    {
+        "table_name": "有线电视系统波段划分",
+        "table_index": "表15.2.3",
+        "html": "<table><colgroup><col style=\"width: 32%\"/><col style=\"width: 32%\"/><col style=\"width: 34%\"/></colgroup><tbody><tr><td><p>波段名称</p></td><td><p>频率范围(MHz)</p></td><td><p>业务内容</p></td></tr><tr><td><p>R</p></td><td><p>5～65</p></td><td><p>上行业务</p></td></tr><tr><td><p>X</p></td><td><p>65～87</p></td><td><p>过渡带</p></td></tr><tr><td><p>FM</p></td><td><p>87～108</p></td><td><p>声音广播业务</p></td></tr><tr><td><p>A</p></td><td><p>110～1000</p></td><td><p>下行业务</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 55,
+        "entire_table_name": "表15.2.3 有线电视系统波段划分"
+    },
+    {
+        "table_name": "C频段、Ku频段天线主要电性能要求",
+        "table_index": "表15.4.2",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 32%\"/><col style=\"width: 32%\"/><col style=\"width: 35%\"/></colgroup><tbody><tr><td><p>技术参数</p></td><td><p>C频段</p></td><td><p>Ku频段</p></td></tr><tr><td><p>接收频段</p></td><td><p>3.7GHz～4.2GHz</p></td><td><p>10.9GHz～12.8GHz</p></td></tr><tr><td><p>天线增益</p></td><td><p>40dB</p></td><td><p>46dB</p></td></tr><tr><td><p>天线效率</p></td><td><p>55%</p></td><td><p>58%</p></td></tr><tr><td><p>噪声温度</p></td><td><p>≤48K</p></td><td><p>≤55K</p></td></tr><tr><td><p>驻波系数</p></td><td><p>≤1.3</p></td><td><p>≤1.35</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 56,
+        "entire_table_name": "表15.4.2 C频段、Ku频段天线主要电性能要求"
+    },
+    {
+        "table_name": "C频段、Ku频段高频头主要技术参数",
+        "table_index": "表15.4.3",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 24%\"/><col style=\"width: 24%\"/><col style=\"width: 24%\"/><col style=\"width: 26%\"/></colgroup><tbody><tr><td><p>技术参数</p></td><td><p>C频段</p></td><td><p>Ku频段</p></td><td><p>备注</p></td></tr><tr><td><p>工作频段</p></td><td><p>3.7GHz～4.2GHz</p></td><td><p>11.7GHz～12.2GHz</p></td><td><p>可扩展</p></td></tr><tr><td><p>输出频率范围</p></td><td colspan=\"2\"><p>950MHz～2150MHz</p></td><td><p>一</p></td></tr><tr><td><p>功率增益</p></td><td><p>≥60dB</p></td><td><p>≥50dB</p></td><td><p>—</p></td></tr><tr><td><p>振幅/频率特性</p></td><td><p>≤3.5dB</p></td><td><p>±3dB</p></td><td><p>带宽500MHz</p></td></tr><tr><td><p>噪声温度</p></td><td><p>≤18K</p></td><td><p>≤20K</p></td><td><p>—25℃~25℃</p></td></tr><tr><td><p>镜像干扰抑制比</p></td><td><p>≥50dB</p></td><td><p>≥40dB</p></td><td><p>—</p></td></tr><tr><td><p>输出口回波损耗</p></td><td><p>≥10dB</p></td><td><p>≥10dB</p></td><td></td></tr></tbody></table>",
+        "notes": "",
+        "id": 57,
+        "entire_table_name": "表15.4.3 C频段、Ku频段高频头主要技术参数"
+    },
+    {
+        "table_name": "建筑设备监控系统规模",
+        "table_index": "表18.1.4",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 48%\"/><col style=\"width: 51%\"/></colgroup><tbody><tr><td><p>系 统 规 模</p></td><td><p>实时数据库点位数</p></td></tr><tr><td><p>小型系统</p></td><td><p>999及以下</p></td></tr><tr><td><p>中型系统</p></td><td><p>1000～2999</p></td></tr><tr><td><p>大型系统</p></td><td><p>3000及以上</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 58,
+        "entire_table_name": "表18.1.4 建筑设备监控系统规模"
+    },
+    {
+        "table_name": "用户电话交换系统合设机房使用面积",
+        "table_index": "表20.3.6",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 48%\"/><col style=\"width: 51%\"/></colgroup><tbody><tr><td><p>交换系统容量数(门)</p></td><td><p>交换机机房使用面积(m²)</p></td></tr><tr><td><p>≤500</p></td><td><p>≥30</p></td></tr><tr><td><p>501~1000</p></td><td><p>≥35</p></td></tr><tr><td><p>1001~2000</p></td><td><p>≥40</p></td></tr><tr><td><p>2001~3000</p></td><td><p>≥45</p></td></tr><tr><td><p>3001~4000</p></td><td><p>≥55</p></td></tr><tr><td><p>4001～5000</p></td><td><p>≥70</p></td></tr></tbody></table>",
+        "notes": "注：1 表中机房使用面积应包括主机及配线架(柜)设备、电源室配电及蓄电池 设备的使用面积； 2 表中机房的使用面积，不包括话务员室、调度室、呼叫中心座席室及辅助 用房(备品备件维修室、值班室及卫生间的使用面积)。",
+        "id": 59,
+        "entire_table_name": "表20.3.6 用户电话交换系统合设机房使用面积"
+    },
+    {
+        "table_name": "数字无线对讲系统在民用建筑用地红线内使用的专用频段",
+        "table_index": "表20.4.4",
+        "html": "<table><colgroup><col style=\"width: 19%\"/><col style=\"width: 13%\"/><col style=\"width: 16%\"/><col style=\"width: 15%\"/><col style=\"width: 16%\"/><col style=\"width: 18%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>频率范围 MHz)</p><p>使用部门</p></td><td rowspan=\"2\"><p>频段 MHz)</p></td><td><p>150</p></td><td colspan=\"2\"><p>350</p></td><td><p>400</p></td></tr><tr><td><p>上下行频段</p></td><td><p>上行频段</p></td><td><p>下行频段</p></td><td><p>上下行频段</p></td></tr><tr><td colspan=\"2\"><p>物业管理部门</p></td><td><p>137~167</p></td><td colspan=\"2\"><p>—</p></td><td><p>403～423.5</p></td></tr><tr><td colspan=\"2\"><p>消防部门</p></td><td><p>—</p></td><td><p>351~358</p></td><td><p>361~368</p></td><td><p>—</p></td></tr><tr><td colspan=\"2\"><p>公安部门</p></td><td><p>—</p></td><td><p>351~358</p></td><td><p>361~368</p></td><td><p>—</p></td></tr><tr><td colspan=\"2\"><p>频点指配部门</p></td><td><p>当地无线电</p><p>管理部门</p></td><td colspan=\"2\"><p>国家工业和信息化部 无线电管理局</p></td><td><p>当地无线电</p><p>管理部门</p></td></tr></tbody></table>",
+        "notes": "注：消防部门与公安部门共用350MHz频段，其中消防部门使用了上下频段中多 个频点。",
+        "id": 60,
+        "entire_table_name": "表20.4.4 数字无线对讲系统在民用建筑用地红线内使用的专用频段"
+    },
+    {
+        "table_name": "会议电视规模、设备机房和控制室面积、会议人数",
+        "table_index": "表20.8.10",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 19%\"/><col style=\"width: 18%\"/><col style=\"width: 18%\"/><col style=\"width: 24%\"/><col style=\"width: 18%\"/></colgroup><tbody><tr><td colspan=\"2\"><p>会议电视规模与形式</p></td><td><p>会议室面积 (m²)</p></td><td><p>设备机房、控制室 (m²)</p></td><td><p>参会人数 (人)</p></td></tr><tr><td rowspan=\"2\"><p>个人 终端型</p></td><td><p>有线连接</p></td><td><p>4～6</p></td><td rowspan=\"2\"><p>—</p></td><td><p>1~2</p></td></tr><tr><td><p>无线连接</p></td><td><p>—-</p></td><td><p>1</p></td></tr><tr><td colspan=\"2\"><p>小型1</p></td><td><p>15～20</p></td><td><p>—</p></td><td><p>≤8</p></td></tr><tr><td colspan=\"2\"><p>小型2</p></td><td><p>20～35</p></td><td></td><td><p>9~16</p></td></tr><tr><td colspan=\"2\"><p>中型</p></td><td><p>35~120</p></td><td><p>5～8</p></td><td><p>16~50</p></td></tr><tr><td colspan=\"2\"><p>大型</p></td><td><p>120～220</p></td><td><p>15~20</p></td><td><p>50～100</p></td></tr><tr><td colspan=\"2\"><p>特大型</p></td><td><p>≥220</p></td><td><p>20～30</p></td><td><p>≥100</p></td></tr><tr><td colspan=\"2\"><p>远程呈现</p></td><td><p>50～100</p></td><td><p>5</p></td><td><p>6～16</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 61,
+        "entire_table_name": "表20.8.10 会议电视规模、设备机房和控制室面积、会议人数"
+    },
+    {
+        "table_name": "会议电视室内主屏、副屏及中后场辅助显示屏的配置",
+        "table_index": "表20.8.11",
+        "html": "<table><colgroup><col style=\"width: 6%\"/><col style=\"width: 9%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 13%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 13%\"/><col style=\"width: 15%\"/><col style=\"width: 14%\"/></colgroup><tbody><tr><td colspan=\"2\" rowspan=\"3\"><p>会议电视</p><p>规模与</p><p>形式</p></td><td colspan=\"3\"><p>采用高清高亮度 投影机时</p></td><td colspan=\"3\"><p>采用高清高亮度 显示屏时</p></td><td colspan=\"2\"><p>中后场辅助高晰</p><p>高亮度显示屏</p></td></tr><tr><td><p>主屏</p></td><td><p>副屏</p></td><td rowspan=\"2\"><p>16:9宽屏 幕布</p><p>(in)</p></td><td><p>主屏</p></td><td><p>副屏</p></td><td rowspan=\"2\"><p>16:9液晶</p><p>显示屏</p><p>(in)</p></td><td rowspan=\"2\"><p>同步显示</p><p>主屏与副屏</p><p>(台数)</p></td><td rowspan=\"2\"><p>16:9液晶</p><p>显示屏</p><p>(in)</p></td></tr><tr><td><p>台数</p></td><td><p>台数</p></td><td><p>台数</p></td><td><p>台数</p></td></tr><tr><td rowspan=\"3\"><p>个人</p><p>终端</p><p>型</p></td><td rowspan=\"2\"><p>有线 连接</p></td><td colspan=\"3\" rowspan=\"3\"></td><td><p>1</p></td><td><p>一</p></td><td><p>≥21</p></td><td colspan=\"2\" rowspan=\"3\"></td></tr><tr><td rowspan=\"2\"><p>1</p></td><td rowspan=\"2\"></td><td rowspan=\"2\"><p>≤15</p></td></tr><tr><td><p>无线 连接</p></td></tr><tr><td colspan=\"2\"><p>小型</p></td><td colspan=\"3\"></td><td><p>1</p></td><td><p>—</p></td><td><p>≥32</p></td><td colspan=\"2\"><p>一</p></td></tr><tr><td colspan=\"2\"><p>中型</p></td><td><p>1</p></td><td><p>1</p></td><td><p>≥100</p></td><td><p>1</p></td><td><p>1</p></td><td><p>≥55</p></td><td><p>≥2</p></td><td><p>≥40</p></td></tr><tr><td colspan=\"2\"><p>大型</p></td><td><p>1</p></td><td><p>1</p></td><td><p>≥120</p></td><td><p>1</p></td><td><p>1</p></td><td><p>≥82</p></td><td><p>≥4</p></td><td><p>≥55</p></td></tr><tr><td colspan=\"2\"><p>特大型</p></td><td><p>≥1</p></td><td><p>≥1</p></td><td><p>≥150</p></td><td><p>≥1</p></td><td><p>≥1</p></td><td><p>≥100</p></td><td><p>≥4</p></td><td><p>≥82</p></td></tr><tr><td colspan=\"2\"><p>远程呈现</p></td><td colspan=\"3\"><p>一</p></td><td colspan=\"2\"><p>3</p></td><td><p>≥55</p></td><td colspan=\"2\"><p>—</p></td></tr></tbody></table>",
+        "notes": "注：中型、大型或特大型会议电视室内中场或后场区域，宜在两侧墙上或顶部增 设悬挂会场辅助高清晰度、高亮度液晶显示屏，并可通过分配器等设备同步 显示主屏及副屏上视频会议内容。",
+        "id": 62,
+        "entire_table_name": "表20.8.11 会议电视室内主屏、副屏及中后场辅助显示屏的配置"
+    },
+    {
+        "table_name": "会议扩声系统声学特性指标",
+        "table_index": "表20.8.18",
+        "html": "<table><colgroup><col style=\"width: 3%\"/><col style=\"width: 12%\"/><col style=\"width: 14%\"/><col style=\"width: 32%\"/><col style=\"width: 13%\"/><col style=\"width: 13%\"/><col style=\"width: 9%\"/></colgroup><tbody><tr><td><p>等 级</p></td><td><p>语言传输 指数STI</p></td><td><p>最大声</p><p>压级</p><p>(dB)</p></td><td><p>传输频率特性</p></td><td style=\"text-align: left;\"><p>传声 增益 (dB)</p></td><td style=\"text-align: left;\"><p>声场不 均匀度 (dB)</p></td><td><p>系统总 噪声级</p></td></tr><tr><td><p>一 级</p></td><td><p>大于或 等于0.6</p></td><td><p>额定通</p><p>带内：</p><p>大于或等</p><p>于98dB</p></td><td><p>以125Hz～4kHz的平</p><p>均声压级为0dB,在此频 带内允许范围：-6dB~</p><p>+4dB;63Hz~125Hz和 4kHz～8kHz的允许范围 见图20.8.18-1</p></td><td style=\"text-align: left;\"><p>125Hz~</p><p>4kHz的</p><p>平均值大</p><p>于或等于</p><p>-10dB</p></td><td style=\"text-align: left;\"><p>1kHz、</p><p>4kHz时 小于或 等于8dB</p></td><td><p>NR-20</p></td></tr><tr><td><p>二 级</p></td><td><p>大于或 等于0.5</p></td><td><p>额定通</p><p>带内：</p><p>大于或等</p><p>于95dB</p></td><td><p>以125Hz～4kHz的平 均声压级为OdB,在此频 带内允许范围：—6dB~\n+4dB;63Hz～125Hz和</p><p>4Hz～8kHz的允许范围见 图20.8.18-2</p></td><td style=\"text-align: left;\"><p>125Hz~</p><p>4kHz的</p><p>平均值</p><p>大于或</p><p>等于</p><p>-12dB</p></td><td style=\"text-align: left;\"><p>1kHz、</p><p>4kHz时 小于或等</p><p>于10dB</p></td><td><p>NR-25</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 63,
+        "entire_table_name": "表20.8.18 会议扩声系统声学特性指标"
+    },
+    {
+        "table_name": "电缆布线系统的分级与类别",
+        "table_index": "表21.2.3",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 13%\"/><col style=\"width: 38%\"/><col style=\"width: 18%\"/><col style=\"width: 13%\"/><col style=\"width: 15%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>系统分级</p></td><td rowspan=\"2\"><p>系统产品类别</p></td><td rowspan=\"2\"><p>支持最高带宽</p><p>(Hz)</p></td><td colspan=\"2\"><p>支持应用器件</p></td></tr><tr><td><p>电缆</p></td><td><p>连接硬件</p></td></tr><tr><td><p>A</p></td><td><p>一</p></td><td><p>100k</p></td><td><p>—</p></td><td><p>一</p></td></tr><tr><td><p>B</p></td><td><p>—</p></td><td><p>1M</p></td><td><p>—-</p></td><td><p>—</p></td></tr><tr><td><p>C</p></td><td><p>3类(大对数)</p></td><td><p>16M</p></td><td><p>3类</p></td><td><p>3类</p></td></tr><tr><td><p>D</p></td><td><p>5类(屏蔽和非屏蔽)</p></td><td><p>100M</p></td><td><p>5类</p></td><td><p>5类</p></td></tr><tr><td><p>E</p></td><td><p>6类(屏蔽和非屏蔽)</p></td><td><p>250M</p></td><td><p>6类</p></td><td><p>6类</p></td></tr><tr><td><p>EA</p></td><td><p>6A类(屏蔽和非屏蔽)</p></td><td><p>500M</p></td><td><p>6A类</p></td><td><p>6A类</p></td></tr><tr><td><p>F</p></td><td><p>7类(屏蔽)</p></td><td><p>600M</p></td><td><p>7类</p></td><td><p>7类</p></td></tr><tr><td><p>FA</p></td><td><p>7A类(屏蔽)</p></td><td><p>1000M</p></td><td><p>7A类</p></td><td><p>7A类</p></td></tr></tbody></table>",
+        "notes": "注：5、6、6A 、7 、7A类布线系统应能支持向下兼容的应用。",
+        "id": 64,
+        "entire_table_name": "表21.2.3 电缆布线系统的分级与类别"
+    },
+    {
+        "table_name": "光纤信道的分级和其支持的应用长度",
+        "table_index": "表21.2.4",
+        "html": "<table style=\"width:99%;\"><colgroup><col style=\"width: 48%\"/><col style=\"width: 50%\"/></colgroup><tbody><tr><td><p>光纤信道等级</p></td><td><p>支持的应用长度(m)</p></td></tr><tr><td><p>OF-300</p></td><td><p>≥300</p></td></tr><tr><td><p>OF-500</p></td><td><p>≥500</p></td></tr><tr><td><p>OF-2000</p></td><td><p>≥2000</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 65,
+        "entire_table_name": "表21.2.4 光纤信道的分级和其支持的应用长度"
+    },
+    {
+        "table_name": "配线子系统线缆长度",
+        "table_index": "表21.2.5",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 32%\"/><col style=\"width: 32%\"/><col style=\"width: 34%\"/></colgroup><tbody><tr><td><p>项 目</p></td><td><p>最小长度(m)</p></td><td><p>最大长度(m)</p></td></tr><tr><td><p>FD-CP</p></td><td><p>15</p></td><td><p>85</p></td></tr><tr><td><p>CP-TO</p></td><td><p>5</p></td><td></td></tr><tr><td><p>FD-TO(无CP)</p></td><td><p>15</p></td><td><p>90</p></td></tr><tr><td><p>工作区线缆①</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>跳线</p></td><td><p>2</p></td><td><p>—</p></td></tr><tr><td><p>FD设备线缆</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>设备线缆与跳线总长度</p></td><td><p>-</p></td><td><p>10</p></td></tr></tbody></table>",
+        "notes": "注：①如果此处没有设置跳线时，设备线缆的长度不应小于1m; ② 如果此处没有交叉连接时，设备线缆的长度不应小于1m。",
+        "id": 66,
+        "entire_table_name": "表21.2.5 配线子系统线缆长度"
+    },
+    {
+        "table_name": "工作区面积划分",
+        "table_index": "表21.2.6",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 81%\"/><col style=\"width: 18%\"/></colgroup><tbody><tr><td><p>建筑物类型及功能</p></td><td><p>工作区面积 (m²)</p></td></tr><tr><td><p>信息中心、网管中心、呼叫中心、金融中心、证交中心、调度 中心、特种阅览室等终端设备较为密集的场地</p></td><td><p>3～5</p></td></tr><tr><td><p>办公区</p></td><td><p>5~10</p></td></tr><tr><td><p>图书馆阅览室</p></td><td><p>5~10</p></td></tr><tr><td><p>体育场馆业务区</p></td><td><p>5～50</p></td></tr><tr><td><p>医院业务区</p></td><td><p>10～50</p></td></tr><tr><td><p>学校教室、实验室</p></td><td><p>20~50</p></td></tr><tr><td><p>档案馆</p></td><td><p>20~50</p></td></tr><tr><td><p>展览区</p></td><td><p>20~60</p></td></tr><tr><td><p>商场</p></td><td><p>20～60</p></td></tr><tr><td><p>航站楼、铁路客运站公共区域</p></td><td><p>50～100</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 67,
+        "entire_table_name": "表21.2.6 工作区面积划分"
+    },
+    {
+        "table_name": "布线系统等级与类别的选用",
+        "table_index": "表21.3.1",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 5%\"/><col style=\"width: 5%\"/><col style=\"width: 12%\"/><col style=\"width: 18%\"/><col style=\"width: 12%\"/><col style=\"width: 18%\"/><col style=\"width: 12%\"/><col style=\"width: 14%\"/></colgroup><tbody><tr><td colspan=\"2\" rowspan=\"2\"><p>业务 种类</p></td><td colspan=\"2\"><p>配线子系统</p></td><td colspan=\"2\"><p>干线子系统</p></td><td colspan=\"2\"><p>建筑群子系统</p></td></tr><tr><td><p>等级</p></td><td><p>类别</p></td><td><p>等级</p></td><td><p>类别</p></td><td><p>等级</p></td><td><p>类别</p></td></tr><tr><td colspan=\"2\"><p>语音</p></td><td><p>D/E</p></td><td><p>5/6</p></td><td><p>C/D</p></td><td><p>3/5 (大对数)</p></td><td><p>C</p></td><td><p>3(室外 大对数)</p></td></tr><tr><td rowspan=\"2\"><p>数 据</p></td><td><p>电缆</p></td><td><p>D、E、 EA、F、 FA</p></td><td><p>5、6、6A、 7、7A</p></td><td style=\"text-align: right;\"><p>E、EA、 F、FA</p></td><td><p>6、6A、7、7A (4对)</p></td><td><p>—</p></td><td><p>—</p></td></tr><tr><td><p>光 纤</p></td><td><p>OF-300 OF-500 OF-2000</p></td><td><p>OM1、OM2、 OM3、OM4 多模光缆； OS1、OS2 单模光缆及 相应等级 连接器件</p></td><td><p>OF-300 OF-500 OF-2000</p></td><td><p>OM1、OM2、 OM3、OM4 多模光缆； OS1、OS2 单模光缆及 相应等级 连接器件</p></td><td><p>OF-300 OF-500 OF-2000</p></td><td><p>OS1/OS2 单模光缆及 相应等级连 接器件</p></td></tr><tr><td colspan=\"2\"><p>其他 应用</p></td><td colspan=\"6\"><p>建筑其他弱电子系统采用网络端口传送数字信息时，可采用5/6/6A类 4对对绞电缆和OM1/OM2/OM3/OM4多模、OS1/OS2单模光缆及相应等级连接器件</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 68,
+        "entire_table_name": "表21.3.1 布线系统等级与类别的选用"
+    },
+    {
+        "table_name": "办公区信息插座数量配置",
+        "table_index": "表21.3.2",
+        "html": "<table><colgroup><col style=\"width: 21%\"/><col style=\"width: 19%\"/><col style=\"width: 18%\"/><col style=\"width: 18%\"/><col style=\"width: 21%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>建筑物 功能区</p></td><td colspan=\"3\"><p>信息插座数量(每一工作区)</p></td><td rowspan=\"2\"><p>备注</p></td></tr><tr><td><p>语音</p></td><td><p>数据</p></td><td><p>光纤(双工 端口)</p></td></tr><tr><td><p>办公区 (基本配置)</p></td><td><p>1个</p></td><td><p>1个</p></td><td><p>一</p></td><td><p>一</p></td></tr><tr><td><p>办公区 (高配置)</p></td><td><p>1个</p></td><td><p>2个</p></td><td><p>1个</p></td><td><p>对数据信息有 较大的需求</p></td></tr><tr><td><p>出租或大 客户区域</p></td><td><p>2个或2个 以上</p></td><td><p>2个或2个 以上</p></td><td><p>1个或1个 以上</p></td><td><p>指整个区域 的配置量</p></td></tr><tr><td><p>办公区 (政务工程)</p></td><td><p>2个～5个</p></td><td><p>2个～5个</p></td><td><p>1个或1个 以上</p></td><td><p>涉及内、外 网络时</p></td></tr></tbody></table>",
+        "notes": "注：1 对出租的用户区域可设置光纤用户单元信息配线箱，大客户区域也可以为 公共设施的场地，如商场、会议中心、会展中心等； 2 办公区宜设置无线网络，工作区也可以设置无线Wi-Fi 覆盖系统AP 设施 的信息插座。",
+        "id": 69,
+        "entire_table_name": "表21.3.2 办公区信息插座数量配置"
+    },
+    {
+        "table_name": "线缆敷设弯曲半径",
+        "table_index": "表21.7.7",
+        "html": "<table style=\"width:99%;\"><colgroup><col style=\"width: 48%\"/><col style=\"width: 50%\"/></colgroup><tbody><tr><td><p>线缆类型</p></td><td><p>弯曲半径</p></td></tr><tr><td><p>2芯或4芯水平光缆</p></td><td><p>&gt;25mm</p></td></tr><tr><td><p>其他芯数和主干光缆</p></td><td><p>不小于光缆外径的10倍</p></td></tr><tr><td><p>4对屏蔽、非屏蔽电缆</p></td><td><p>不小于电缆外径的4倍</p></td></tr><tr><td><p>大对数主干电缆</p></td><td><p>不小于电缆外径的10倍</p></td></tr><tr><td><p>室外光缆、电缆</p></td><td><p>不小于线缆外径的10倍</p></td></tr></tbody></table>",
+        "notes": "注：当线缆采用电缆桥架布放时，桥架内侧的弯曲半径不应小于300mm。",
+        "id": 70,
+        "entire_table_name": "表21.7.7 线缆敷设弯曲半径"
+    },
+    {
+        "table_name": "光缆敷设安装的最小静态弯曲半径",
+        "table_index": "表21.7.8",
+        "html": "<table style=\"width:99%;\"><colgroup><col style=\"width: 32%\"/><col style=\"width: 32%\"/><col style=\"width: 34%\"/></colgroup><tbody><tr><td colspan=\"2\"><p>光缆类型</p></td><td><p>静态弯曲半径</p></td></tr><tr><td colspan=\"2\"><p>室内外光缆</p></td><td><p>15D/15H</p></td></tr><tr><td colspan=\"2\"><p>微型自承式通信用室外光缆</p></td><td><p>10D/10H且不小于30mm</p></td></tr><tr><td><p>管道入户光缆</p></td><td><p>G.652D光纤</p></td><td><p>10D/10H且不小于30mm</p></td></tr><tr><td><p>蝶形引入光缆</p></td><td><p>G.657A光纤</p></td><td><p>5D/5H且不小于15mm</p></td></tr><tr><td><p>室内布线光缆</p></td><td><p>G.657B光纤</p></td><td><p>5D/5H且不小于10mm</p></td></tr></tbody></table>",
+        "notes": "注：D 为缆芯处圆形护套外径，H 为缆芯处扁形护套短轴的高度。",
+        "id": 71,
+        "entire_table_name": "表21.7.8 光缆敷设安装的最小静态弯曲半径"
+    },
+    {
+        "table_name": "电磁环境公众曝露控制限值",
+        "table_index": "表22.2.2",
+        "html": "<table><colgroup><col style=\"width: 28%\"/><col style=\"width: 16%\"/><col style=\"width: 16%\"/><col style=\"width: 19%\"/><col style=\"width: 19%\"/></colgroup><tbody><tr><td><p>频率范围</p></td><td><p>电场强度E (V/m)</p></td><td><p>磁场强度H (A/m)</p></td><td><p>磁感应强度B (μT)</p></td><td><p>等效平面波 功率密度 Se(W/m²)</p></td></tr><tr><td><p>1Hz～8Hz</p></td><td><p>8000</p></td><td><p>32000/f²</p></td><td><p>4000/f²</p></td><td><p>一</p></td></tr><tr><td><p>8Hz~25Hz</p></td><td><p>8000</p></td><td><p>4000/f</p></td><td><p>5000/f</p></td><td><p>一</p></td></tr><tr><td><p>0.025kHz~1.2kHz</p></td><td><p>200/f</p></td><td><p>4/f</p></td><td><p>5/f</p></td><td><p>一</p></td></tr><tr><td><p>1.2kHz～2.9kHz</p></td><td><p>200/f</p></td><td><p>3.3</p></td><td><p>4.1</p></td><td><p>一</p></td></tr><tr><td><p>2.9kHz~57kHz</p></td><td><p>70</p></td><td><p>10/f</p></td><td><p>12/f</p></td><td></td></tr><tr><td><p>57kHz~100kHz</p></td><td><p>4000/f</p></td><td><p>10/f</p></td><td><p>12/f</p></td><td><p>一</p></td></tr><tr><td><p>0.1MHz～3MHz</p></td><td><p>40</p></td><td><p>0.1</p></td><td><p>0.12</p></td><td><p>4</p></td></tr><tr><td><p>3MHz～30MHz</p></td><td><p>67/fl/2</p></td><td><p>0.17/fl/2</p></td><td><p>0.21/fl/2</p></td><td><p>12/f</p></td></tr><tr><td><p>30MHz～3000MHz</p></td><td><p>12</p></td><td><p>0.032</p></td><td><p>0.04</p></td><td><p>0.4</p></td></tr><tr><td><p>3000MHz~15000MHz</p></td><td><p>0.22/fl/2</p></td><td><p>0.001/fl/2</p></td><td><p>0.0012/fl/2</p></td><td><p>f/7500</p></td></tr><tr><td><p>15GHz~300GHz</p></td><td><p>27</p></td><td><p>0.073</p></td><td><p>0.092</p></td><td><p>2</p></td></tr></tbody></table>",
+        "notes": "注：1 频率f 的单位为所在行中第一栏的单位； 20.1MHz~300GHz 频率，场量参数是任意连续6min 内的方均根值； 3 100kHz 以下频率，需同时限制电场强度和磁感应强度；100kHz 以上频率，在远区场，可以只限制电场强度或磁场强度，或等效平面波功率密度，在近区场，需同时限制电场强度和磁强度； 4 架空输电线路下的耕地、园地、牧草场、畜禽饲养地、养殖水面、道路等 场所，其频率为50Hz 的电场强度限值为10kV/m, 且应给出警示和防护 指示标志。",
+        "id": 72,
+        "entire_table_name": "表22.2.2 电磁环境公众曝露控制限值"
+    },
+    {
+        "table_index": "表22.3.1-1",
+        "table_name": "公共连接点谐波电流允许值",
+        "html": "<table><colgroup><col style=\"width: 8%\"/><col style=\"width: 11%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 7%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/></colgroup><tbody><tr><td rowspan=\"2\" style=\"text-align: left;\"><p>标称 电压 (kV)</p></td><td rowspan=\"2\" style=\"text-align: left;\"><p>基准短 路容量 (MVA)</p></td><td colspan=\"12\"><p>谐波次数及谐波电流允许值(A)</p></td></tr><tr><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td><td><p>9</p></td><td><p>10</p></td><td><p>11</p></td><td><p>12</p></td><td><p>13</p></td></tr><tr><td style=\"text-align: left;\"><p>0.38</p></td><td style=\"text-align: left;\"><p>10</p></td><td><p>78</p></td><td><p>62</p></td><td><p>39</p></td><td><p>62</p></td><td><p>26</p></td><td><p>44</p></td><td><p>19</p></td><td><p>21</p></td><td><p>16</p></td><td><p>28</p></td><td><p>13</p></td><td><p>24</p></td></tr><tr><td style=\"text-align: left;\"><p>6</p></td><td style=\"text-align: left;\"><p>100</p></td><td><p>43</p></td><td><p>34</p></td><td><p>21</p></td><td><p>34</p></td><td><p>14</p></td><td><p>24</p></td><td><p>11</p></td><td><p>11</p></td><td><p>8.5</p></td><td><p>16</p></td><td><p>7.1</p></td><td><p>13</p></td></tr><tr><td style=\"text-align: left;\"><p>10</p></td><td style=\"text-align: left;\"><p>100</p></td><td><p>26</p></td><td><p>20</p></td><td><p>13</p></td><td><p>20</p></td><td><p>8.5</p></td><td><p>15</p></td><td><p>6.4</p></td><td><p>6.8</p></td><td><p>5.1</p></td><td><p>9.3</p></td><td><p>4.3</p></td><td><p>7.9</p></td></tr><tr><td rowspan=\"2\" style=\"text-align: left;\"><p>标称 电压 (kV)</p></td><td rowspan=\"2\" style=\"text-align: left;\"><p>基准短 路容量 (MVA)</p></td><td colspan=\"12\"><p>谐波次数及谐波电流允许值(A)</p></td></tr><tr><td><p>14</p></td><td><p>15</p></td><td><p>16</p></td><td><p>17</p></td><td><p>18</p></td><td><p>19</p></td><td><p>20</p></td><td><p>21</p></td><td><p>22</p></td><td><p>23</p></td><td><p>24</p></td><td><p>25</p></td></tr><tr><td style=\"text-align: left;\"><p>0.38</p></td><td style=\"text-align: left;\"><p>10</p></td><td><p>11</p></td><td><p>12</p></td><td><p>9.7</p></td><td><p>18</p></td><td><p>8.6</p></td><td><p>16</p></td><td><p>7.8</p></td><td><p>8.9</p></td><td><p>7.1</p></td><td><p>14</p></td><td><p>6.5</p></td><td><p>12</p></td></tr><tr><td style=\"text-align: left;\"><p>6</p></td><td style=\"text-align: left;\"><p>100</p></td><td><p>6.1</p></td><td><p>6.8</p></td><td><p>5.3</p></td><td><p>10</p></td><td><p>4.7</p></td><td><p>9</p></td><td><p>4.3</p></td><td><p>4.9</p></td><td><p>3.9</p></td><td><p>7.4</p></td><td><p>3.6</p></td><td><p>6.8</p></td></tr><tr><td style=\"text-align: left;\"><p>10</p></td><td style=\"text-align: left;\"><p>100</p></td><td><p>3.7</p></td><td><p>4.1</p></td><td><p>3.2</p></td><td><p>6.0</p></td><td><p>2.8</p></td><td><p>5.4</p></td><td><p>2.6</p></td><td><p>2.9</p></td><td><p>2.3</p></td><td><p>4.5</p></td><td><p>2.1</p></td><td><p>4.1</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 73,
+        "entire_table_name": "表22.3.1-1 公共连接点谐波电流允许值"
+    },
+    {
+        "table_index": "表22.3.1-2",
+        "table_name": "公共连接点谐波电压(相电压)限值",
+        "html": "<table><colgroup><col style=\"width: 24%\"/><col style=\"width: 24%\"/><col style=\"width: 24%\"/><col style=\"width: 26%\"/></colgroup><tbody><tr><td rowspan=\"2\"><p>电网标称电压 (kV)</p></td><td rowspan=\"2\"><p>电压总谐波畸变率 (%)</p></td><td colspan=\"2\"><p>各次谐波电压含有率(%)</p></td></tr><tr><td><p>奇次</p></td><td><p>偶次</p></td></tr><tr><td><p>0.38</p></td><td><p>5.0</p></td><td><p>4.0</p></td><td><p>2.0</p></td></tr><tr><td><p>6</p></td><td rowspan=\"2\"><p>4.0</p></td><td rowspan=\"2\"><p>3.2</p></td><td rowspan=\"2\"><p>1.6</p></td></tr><tr><td><p>10</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 74,
+        "entire_table_name": "表22.3.1-2 公共连接点谐波电压(相电压)限值"
+    },
+    {
+        "table_name": "各类机房对土建专业的要求",
+        "table_index": "表23.4.2",
+        "html": "<table><colgroup><col style=\"width: 2%\"/><col style=\"width: 11%\"/><col style=\"width: 7%\"/><col style=\"width: 13%\"/><col style=\"width: 4%\"/><col style=\"width: 2%\"/><col style=\"width: 13%\"/><col style=\"width: 15%\"/><col style=\"width: 15%\"/><col style=\"width: 13%\"/></colgroup><tbody><tr><td colspan=\"2\">房间名称</td><td>室内净高 (m)</td><td colspan=\"3\">楼、地面等效 均布活荷载 (kN/m²)</td><td>地面材料</td><td>顶棚、墙面</td><td>门(及宽度)</td><td>窗</td></tr><tr><td rowspan=\"4\">电 话 站</td><td>程控交换机室</td><td>≥2.5</td><td colspan=\"3\">≥4.5</td><td>防静电活动地板</td><td>饰材浅色、不反光、 不起灰</td><td>外开双扇防火门 (1.2m~1.5m)</td><td>良好防尘</td></tr><tr><td>总配线架室</td><td>≥2.5</td><td colspan=\"3\">≥4.5</td><td>防静电活动地板</td><td>饰材浅色、不反光、 不起灰</td><td>外开双扇防火门 (1.2m~1.5m)</td><td>良好防尘</td></tr><tr><td>话务室</td><td>≥2.5</td><td colspan=\"3\">≥3.0</td><td>防静电活动地板</td><td>吸声材料</td><td>隔声门(1.0m)</td><td>良好防尘设纱窗</td></tr><tr><td>电力电池室</td><td>≥2.5</td><td>&lt;200Ah时 4.5</td><td>200-400Ah 6.0</td><td>&gt;500Ah 10.0</td><td>防尘、防滑地面</td><td>饰材不起灰</td><td>外开双扇防火门 (1.2m~1.5m)</td><td>良好防尘</td></tr><tr><td colspan=\"2\">进线间</td><td>≥2.2</td><td colspan=\"3\">≥3.0</td><td>水泥地</td><td>墙身及顶棚需防潮</td><td>外开双扇防火门 (≥1.0m)</td><td>—</td></tr><tr><td colspan=\"2\">信息网络机房</td><td>≥2.5</td><td colspan=\"3\">≥4.5</td><td>防静电活动地板</td><td>饰材浅色、不反光、 不起灰</td><td>外开双扇防火门 (1.2m～1.5m)</td><td>良好防尘</td></tr><tr><td colspan=\"2\">建筑设备 管理机房</td><td>≥2.5</td><td colspan=\"3\">≥4.5</td><td>防静电活动地板</td><td>饰材浅色、不反光、 不起灰</td><td>外开双扇防火门 (1.2m~1.5m)</td><td>良好防尘</td></tr><tr><td colspan=\"2\">消防控制室</td><td>≥2.5</td><td colspan=\"3\">≥4.5</td><td>防静电活动地板</td><td>饰材浅色、不反光、 不起灰</td><td>外开双扇甲级防火门 (1.5m)或(1.2m)</td><td>良好防尘设纱窗</td></tr><tr><td colspan=\"2\">安防监控中心</td><td>≥2.5</td><td colspan=\"3\">≥4.5</td><td>防静电活动地板</td><td>饰材浅色、不反光、 不起灰</td><td>外开双扇防火门 (1.5m)或(1.2m)</td><td>良好防尘设纱窗</td></tr></tbody></table>",
+        "notes": "注：1 如选用设备的技术要求高于本表所列要求，应遵照选用设备的技术要求执行； 2 当300Ah 及以上容量的免维护电池需置于楼上时不应叠放； 3 会议电视室最低净高一般为3.5m; 4 室内净高不含活动地板高度； 6 电视会议室的装饰布置，严禁采用黑色和白色作为背景色。",
+        "id": 75,
+        "entire_table_name": "表23.4.2 各类机房对土建专业的要求"
+    },
+    {
+        "table_name": "各类机房对电气、暖通专业的要求",
+        "table_index": "表23.4.3",
+        "html": "<table><colgroup><col style=\"width: 10%\"/><col style=\"width: 15%\"/><col style=\"width: 10%\"/><col style=\"width: 13%\"/><col style=\"width: 8%\"/><col style=\"width: 25%\"/><col style=\"width: 8%\"/><col style=\"width: 7%\"/></colgroup><tbody><tr><td colspan=\"2\" rowspan=\"2\">房 间 名 称</td><td colspan=\"3\">暖通</td><td colspan=\"2\">电气</td><td>备注</td></tr><tr><td>温度(℃)</td><td>相对湿度(%)</td><td>通风</td><td>照度(lx)</td><td>应急照明</td><td>—</td></tr><tr><td rowspan=\"4\">电话站</td><td>程控交换机室</td><td>18～28</td><td>30～75</td><td></td><td>500(0.75m水平面)</td><td>设置</td><td>注2</td></tr><tr><td>总配线架室</td><td>10～28</td><td>30～75</td><td></td><td>200(地面)</td><td>设置</td><td>注2</td></tr><tr><td>话务室</td><td>18～28</td><td>30～75</td><td></td><td>300(0.75m水平面)</td><td>设置</td><td>注2</td></tr><tr><td>电力电池室</td><td>18～28</td><td>30～75</td><td>注2</td><td>200(地面)</td><td>设置</td><td>—</td></tr><tr><td colspan=\"2\">进线间、弱电间</td><td>18～28</td><td>30～75</td><td>注1</td><td>200(地面)</td><td>一</td><td>—</td></tr><tr><td colspan=\"2\">信息网络机房</td><td>18～28</td><td>40～70</td><td></td><td>500(0.75m水平面)</td><td>设置</td><td>注2</td></tr><tr><td colspan=\"2\">建筑设备管理机房</td><td>18~28</td><td>40～70</td><td></td><td>500(0.75m水平面)</td><td>设置</td><td>注2</td></tr><tr><td colspan=\"2\">消防控制室</td><td>18～28</td><td>30～80</td><td></td><td>500(0.75m水平面)</td><td>设置</td><td>注2</td></tr></tbody></table>",
+        "notes": "注：1地下电缆进线室一般采用轴流式通风机，排风按每小时不大于5次换风量计算，并保持负压； 2 采用空调的机房应保持微正压； 3 电视会议室新风换气量应按每人大于或等于30m³/h; 4 投影电视屏幕照度不宜高于751x, 电视会议室照度应均匀可调，会议室的光源应采用色温3200K 的三基色灯。",
+        "id": 76,
+        "entire_table_name": "表23.4.3 各类机房对电气、暖通专业的要求"
+    },
+    {
+        "table_name": "各机房不间断电源 (UPS) 装置或直流屏连续供电时间",
+        "table_index": "表23.5.1",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 16%\"/><col style=\"width: 13%\"/><col style=\"width: 37%\"/><col style=\"width: 32%\"/></colgroup><tbody><tr><td><p>机房名称</p></td><td><p>供电时间</p></td><td><p>供电范围</p></td><td><p>备注</p></td></tr><tr><td rowspan=\"2\"><p>安防监控 中心</p></td><td><p>≥0.25h</p></td><td><p>安全技术防范系统主控设备</p></td><td><p>建筑物内有发电机组时</p></td></tr><tr><td><p>≥3h</p></td><td><p>安全技术防范系统主控设备</p></td><td><p>建筑物内无发电机组时</p></td></tr><tr><td rowspan=\"2\"><p>用户电话 交换机房</p></td><td><p>≥0.25h</p></td><td rowspan=\"2\"><p>电话交换机、话务台</p></td><td><p>建筑物内有发电机组时</p></td></tr><tr><td><p>8h</p></td><td><p>建筑物内无发电机组时</p></td></tr><tr><td rowspan=\"2\"><p>信息网络 机房</p></td><td><p>≥0.25h</p></td><td rowspan=\"2\"><p>交换机、服务器、路由器、 防火墙等网络设备</p></td><td><p>建筑物内有发电机组时</p></td></tr><tr><td><p>≥2h</p></td><td><p>建筑物内无发电机组时</p></td></tr><tr><td><p>消防控制室</p></td><td><p>≥3h</p></td><td><p>火灾自动报警及联动控制系统</p></td><td><p>系统自带</p></td></tr></tbody></table>",
+        "notes": "注：1 蓄电池组容量不应小于系统设备额定功率的1.5倍； 2 用户电话交换机房由发电机组供电时应按8h 备油； 3 避难层(间)设置的视频监控摄像机和安防监控中心的主控设备无柴油发 电机供电时应按3h备电。",
+        "id": 77,
+        "entire_table_name": "表23.5.1 各机房不间断电源 (UPS) 装置或直流屏连续供电时间"
+    },
+    {
+        "table_name": "变压器容量指标",
+        "table_index": "表24.1.4",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 13%\"/><col style=\"width: 27%\"/><col style=\"width: 27%\"/><col style=\"width: 32%\"/></colgroup><tbody><tr><td><p>建筑类型</p></td><td><p>限定值(VA/m²)</p></td><td><p>节能值(VA/m²)</p></td><td><p>备注</p></td></tr><tr><td><p>办公</p></td><td><p>110</p></td><td><p>70</p></td><td style=\"text-align: right;\">对应一类和二类办公建筑</td></tr><tr><td><p>商业</p></td><td><p>170</p></td><td><p>110</p></td><td><p>对应大型商店建筑</p></td></tr><tr><td><p>旅馆</p></td><td><p>125</p></td><td><p>80</p></td><td><p>对应三星级及以上宾馆</p></td></tr></tbody></table>",
+        "notes": "注：1 商业综合体应按照各建筑类型的建筑面积比例进行核实； 2 建筑物中包含数据中心，数据中心部分应符合相关规范的规定。",
+        "id": 78,
+        "entire_table_name": "表24.1.4 变压器容量指标"
+    },
+    {
+        "table_name": "弱电线路线缆采用导管、槽盒敷设的要求",
+        "table_index": "表26.1.7",
+        "html": "<table><colgroup><col style=\"width: 18%\"/><col style=\"width: 10%\"/><col style=\"width: 20%\"/><col style=\"width: 27%\"/><col style=\"width: 23%\"/></colgroup><tbody><tr><td>布线类别</td><td colspan=\"2\">弱电线路线缆</td><td>弱电业务应用</td><td>敷设方式</td></tr><tr><td>交流220V/380V 供电线路</td><td colspan=\"2\">供电电缆</td><td>设备220V/380V电源、UPS电 源、交直流转换器</td><td>独立穿导管或独立槽盒</td></tr><tr><td>通信接入系统</td><td colspan=\"2\">光缆、铜缆</td><td>无源光网络、移动通信网络、电 话用户交换机中继等</td><td>独立穿导管或独立槽盒</td></tr><tr><td rowspan=\"2\">综合布线系统</td><td>非涉密</td><td>光缆、对绞电缆</td><td>数据、语音、图像</td><td>独立穿导管或共用槽盒</td></tr><tr><td>涉密信息</td><td>光缆、对绞电缆</td><td>数据、语音、图像</td><td>独立穿导管或独立槽盒</td></tr><tr><td>信息引导及发布系统</td><td colspan=\"2\">光缆、对绞电缆、供电电缆</td><td>信息显示屏</td><td>可与综合布线共用槽盒； 供电电缆应独立穿导管</td></tr><tr><td>火灾自动报警系统</td><td colspan=\"2\">报警传输线、联动总线、供电电缆</td><td>火灾自动报警等</td><td>独立穿导管或槽盒</td></tr></tbody></table>",
+        "notes": "注：1表中金属槽盒分隔是由金属槽盒内采用金属隔板永久分隔成两个或多个槽盒组成； 3 未列出的其他弱电系统设备线缆可参照表中的布线类别。",
+        "id": 79,
+        "entire_table_name": "表26.1.7 弱电线路线缆采用导管、槽盒敷设的要求"
+    },
+    {
+        "table_name": "大型园区地下综合管道中各段管道数量、管径及备用管道最低数量",
+        "table_index": "表26.2.8",
+        "html": "<table><colgroup><col style=\"width: 3%\"/><col style=\"width: 25%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 6%\"/><col style=\"width: 16%\"/></colgroup><tbody><tr><td colspan=\"2\" rowspan=\"3\">地下管道段落 系统管道名称</td><td colspan=\"8\">管道根数(孔)容量及管道管径(mm)</td><td rowspan=\"3\">备 注</td></tr><tr><td colspan=\"4\">主干管道</td><td colspan=\"4\">支线管道</td></tr><tr><td>主用管</td><td>备用管</td><td>塑料管</td><td>钢导管</td><td>主用管</td><td>备用管</td><td>塑料管</td><td>钢导管</td></tr><tr><td colspan=\"2\">公用电信网通信专用管道(含广电)</td><td>≥4</td><td>≥2</td><td>≥100</td><td>≥100</td><td>4</td><td>2</td><td>≥100</td><td>≥80</td><td>管内穿硅芯子管</td></tr><tr><td rowspan=\"2\">弱 电 管 道</td><td>综合布线系统</td><td>≥2</td><td>1</td><td>≥100</td><td>≥100</td><td>≥1</td><td>1</td><td>≥100</td><td>≥80</td><td>管内穿硅芯子管</td></tr><tr><td>安全防范系统</td><td>≥2</td><td>1</td><td>≥100</td><td>≥100</td><td>≥1</td><td></td><td>≥100</td><td>≥80</td><td>管内穿硅芯子管</td></tr></tbody></table>",
+        "notes": "注：1 本地市政通信管网引入园区电信业务经营者通信设备间的公用电信网道信专用管道(含广电)宜不少于6根。 3 弱电系统布线主干管道和支线管道宜选用硬聚氯乙烯 (PVCU) 或聚乙烯管 (PE) 两类塑料管。",
+        "id": 80,
+        "entire_table_name": "表26.2.8 大型园区地下综合管道中各段管道数量、管径及备用管道最低数量"
+    },
+    {
+        "table_name": "地下综合管道顶部至绿化带或行道路面最小埋深 (单位：m)",
+        "table_index": "表26.2.10",
+        "html": "<table><colgroup><col style=\"width: 23%\"/><col style=\"width: 18%\"/><col style=\"width: 19%\"/><col style=\"width: 19%\"/><col style=\"width: 19%\"/></colgroup><tbody><tr><td>管道位置 管材类别</td><td>绿化带</td><td>人行道</td><td>车行道</td><td>轻轨电车道</td></tr><tr><td>塑料管</td><td>0.5</td><td>0.7</td><td>0.8</td><td>1.0</td></tr><tr><td>钢管</td><td>0.3</td><td>0.5</td><td>0.6</td><td>0.8</td></tr></tbody></table>",
+        "notes": "注：1 塑料管的最小埋深达不到本表内要求时，应采用热镀锌钢导管或钢筋混凝土包封等保护措施； 2 管道最小埋深是指上层管道的顶面至绿化带地面或人行道路面的距离； 3 轻轨电车道是指园区内有人或无人驾驶的单轨或双轨轻型电车轨道。",
+        "id": 81,
+        "entire_table_name": "表26.2.10 地下综合管道顶部至绿化带或行道路面最小埋深 (单位：m)"
+    },
+    {
+        "table_name": "引入建筑物弱电综合导管的点位数量、 导管根数、导管口径",
+        "table_index": "表26.4.5",
+        "html": "<table><colgroup><col style=\"width: 22%\"/><col style=\"width: 17%\"/><col style=\"width: 8%\"/><col style=\"width: 8%\"/><col style=\"width: 12%\"/><col style=\"width: 8%\"/><col style=\"width: 8%\"/><col style=\"width: 14%\"/></colgroup><tbody><tr><td rowspan=\"2\">建筑物 类型</td><td rowspan=\"2\">引入建筑 弱电综合导管 的点位数量</td><td colspan=\"3\">通信专用导管</td><td colspan=\"3\">弱电系统导管</td></tr><tr><td>导管 根数</td><td>其中 备用</td><td>钢管 DN(mm)</td><td>管道 根数</td><td>其中 备用</td><td>钢导管 DN(mm)</td></tr><tr><td>多层建筑</td><td>≥1</td><td>5</td><td>1</td><td>40/50/80</td><td>2</td><td>1</td><td>40/50/80</td></tr><tr><td>高层建筑</td><td>≥1</td><td>5～6</td><td>1～2</td><td>90/100/125</td><td>3～4</td><td>1~2</td><td>80/90/100</td></tr><tr><td>超高层及 250m以上</td><td>≥2</td><td>6～9</td><td>2～3</td><td>90/100/125</td><td>3～4</td><td>1～2</td><td>90/100/125</td></tr></tbody></table>",
+        "notes": "注：1 本表中引入建筑物弱电综合导管仅表示公称口径为DN40～DN150 的圆形管孔的钢导管。 2 公称口径为DN40 和DN50 钢导管的壁厚度不应小于3.5mm。 5 通信专用导管的根数应考虑满足3家及以上电信业务经营者的需要。",
+        "id": 82,
+        "entire_table_name": "表26.4.5 引入建筑物弱电综合导管的点位数量、 导管根数、导管口径"
+    },
+    {
+        "table_name": "弱电线缆与电力电缆的间距",
+        "table_index": "表26.5.19",
+        "html": "<table style=\"width:100%;\"><colgroup><col style=\"width: 32%\"/><col style=\"width: 46%\"/><col style=\"width: 21%\"/></colgroup><tbody><tr><td><p>类别</p></td><td><p>与弱电线缆接近状况</p></td><td><p>最小间距(mm)</p></td></tr><tr><td rowspan=\"3\"><p>380V电力电缆容量 &lt;2kVA</p></td><td><p>与线缆平行敷设</p></td><td><p>130</p></td></tr><tr><td><p>有一方在接地的金属线槽或钢管中</p></td><td><p>70</p></td></tr><tr><td><p>双方都在接地的金属线槽或钢管中②</p></td><td><p>10①</p></td></tr><tr><td rowspan=\"3\"><p>380V电力电缆容量 2kVA~5kVA</p></td><td><p>与线缆平行敷设</p></td><td><p>300</p></td></tr><tr><td><p>有一方在接地的金属线槽或钢管中</p></td><td><p>150</p></td></tr><tr><td><p>双方都在接地的金属线槽或钢管中</p></td><td><p>80</p></td></tr><tr><td rowspan=\"3\"><p>380V电力电缆容量 &gt;5kVA</p></td><td><p>与线缆平行敷设</p></td><td><p>600</p></td></tr><tr><td><p>有一方在接地的金属线槽或钢管中</p></td><td><p>300</p></td></tr><tr><td><p>双方都在接地的金属线槽或钢管中②</p></td><td><p>150</p></td></tr></tbody></table>",
+        "notes": "注：①当380V 电力电缆小于2kVA, 且双方都在接地的线槽中，且平行长度小于 或等于10m, 最小间距可以是10mm； ②双方都在接地的线槽中，系指两个不同的线槽，也可在同一线槽中用金属 板隔开。",
+        "id": 83,
+        "entire_table_name": "表26.5.19 弱电线缆与电力电缆的间距"
+    },
+    {
+        "table_name": "民用建筑中各类建筑物的主要用电负荷分级",
+        "table_index": "表A",
+        "html": "<table><colgroup><col style=\"width: 6%\"/><col style=\"width: 21%\"/><col style=\"width: 56%\"/><col style=\"width: 14%\"/></colgroup><tbody><tr><td>序号</td><td>建筑物名称</td><td>用电负荷名称</td><td>负荷级别</td></tr><tr><td>1</td><td>国家级会堂等</td><td>主会场照明、计算机系统等</td><td>一级*</td></tr><tr><td>5</td><td>办公建筑</td><td>100m以上高层主要通道照明</td><td>一级</td></tr><tr><td>25</td><td>住宅建筑</td><td>54m以上住宅电梯、水泵等</td><td>一级</td></tr><tr><td>28</td><td>超高层公共建筑</td><td>消防用电</td><td>一级*</td></tr></tbody></table>",
+        "notes": "注：1 负荷分级表巾“一级*”为一级负荷中特别重要负荷； 2 当本表序号1~25中的各类建筑物与一类、二类高层建筑的用电负荷级别 以及消防用电负荷级别不相同时，负荷级别应按其中高者确定。",
+        "id": 84,
+        "entire_table_name": "表A 民用建筑中各类建筑物的主要用电负荷分级"
+    },
+    {
+        "table_name": "入户设施的截收面积",
+        "table_index": "表B.2.1",
+        "html": "<table style=\"width:99%;\"><colgroup><col style=\"width: 53%\"/><col style=\"width: 45%\"/></colgroup><tbody><tr><td><p>线路类型</p></td><td><p>有效截收面积Ae(km²)</p></td></tr><tr><td><p>低压架空电源电缆</p></td><td><p>2000XL×10-6</p></td></tr><tr><td><p>高压架空电源电缆(至现场变电所)</p></td><td><p>500×L×10-6</p></td></tr><tr><td><p>低压埋地电源电缆</p></td><td><p>2.dsXL×10-6</p></td></tr><tr><td><p>高压埋地电源电缆(至现场变电所)</p></td><td><p>0.1×ds×L×10-6</p></td></tr><tr><td><p>架空信号线</p></td><td><p>2000×L×10-6</p></td></tr><tr><td><p>埋地信号线</p></td><td><p>2×d.XLX10-6</p></td></tr><tr><td><p>无金属铠装或带金属芯线的光纤电缆</p></td><td><p>0</p></td></tr></tbody></table>",
+        "notes": "注：1 L 为线路从所考虑建筑物至网络的第一个分支点或相邻建筑物的长度，单 位为m. 最大值为1000m, 当L未知时，应采用L=1000m; 2 d 表示埋地引入线缆计算截收面积时的等效宽度。单位为m, 其数值等于 土壤电阻率，最大值取500m。",
+        "id": 85,
+        "entire_table_name": "表B.2.1 入户设施的截收面积"
+    },
+    {
+        "table_name": "声源的指向性因数",
+        "table_index": "表F.0.1",
+        "html": "<table style=\"width:99%;\"><colgroup><col style=\"width: 51%\"/><col style=\"width: 48%\"/></colgroup><tbody><tr><td><p>声 源 位 置</p></td><td><p>Q</p></td></tr><tr><td><p>房间中或舞台中</p></td><td><p>1</p></td></tr><tr><td><p>靠一边墙</p></td><td><p>2</p></td></tr><tr><td><p>靠一墙角</p></td><td><p>4</p></td></tr><tr><td><p>在三面交角上</p></td><td><p>8</p></td></tr></tbody></table>",
+        "notes": "注：*仅适用于室内声场分布均匀的情况。",
+        "id": 86,
+        "entire_table_name": "表F.0.1 声源的指向性因数"
+    },
+    {
+        "table_name": "混响时间推荐值",
+        "table_index": "表G.0.1",
+        "html": "<table><colgroup><col style=\"width: 27%\"/><col style=\"width: 18%\"/><col style=\"width: 35%\"/><col style=\"width: 18%\"/></colgroup><tbody><tr><td><p>厅堂用途</p></td><td><p>混响时间(s)</p></td><td><p>厅堂用途</p></td><td><p>混响时间(s)</p></td></tr><tr><td><p>电影院、会议厅</p></td><td><p>1.0~1.2</p></td><td><p>电影同期录音摄影棚</p></td><td><p>0.8～0.9</p></td></tr><tr><td><p>立体声宽银幕电影院</p></td><td><p>0.8~1.0</p></td><td><p>语言录音(播音)</p></td><td><p>0.4~0.5</p></td></tr><tr><td><p>演讲、戏剧、话剧</p></td><td><p>1.0~1.4</p></td><td><p>音乐录音(播音)</p></td><td><p>1.2~1.5</p></td></tr><tr><td><p>歌剧、音乐厅</p></td><td><p>1.5~1.8</p></td><td><p>电话会议、同声传译室</p></td><td><p>~0.4</p></td></tr><tr><td><p>多功能厅、排练室</p></td><td><p>1.3~1.5</p></td><td><p>多功能体育馆</p></td><td><p>&lt;2</p></td></tr><tr><td><p>声乐、器乐练习室</p></td><td><p>0.3～0.45</p></td><td><p>电视、演播室、室内音乐</p></td><td><p>0.8~1</p></td></tr></tbody></table>",
+        "notes": "",
+        "id": 87,
+        "entire_table_name": "表G.0.1 混响时间推荐值"
+    }
+]

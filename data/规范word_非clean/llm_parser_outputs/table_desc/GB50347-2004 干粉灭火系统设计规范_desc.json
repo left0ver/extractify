@@ -1,0 +1,133 @@
+[
+    {
+        "table_name": "主要起草人名单",
+        "table_index": "",
+        "html": "<table style=\"width:81%;\">\n<colgroup>\n<col style=\"width: 29%\"/>\n<col style=\"width: 13%\"/>\n<col style=\"width: 13%\"/>\n<col style=\"width: 13%\"/>\n<col style=\"width: 11%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>主要起草人：东靖飞</td>\n<td>\n<p>宋旭东</p>\n</td>\n<td>\n<p>魏德洲</p>\n</td>\n<td>\n<p>郑 智</p>\n</td>\n<td style=\"text-align: right;\">罗兴康</td>\n</tr>\n<tr>\n<td>\n<p>刘跃红</p>\n</td>\n<td>\n<p>李深梁</p>\n</td>\n<td>\n<p>何文辉</p>\n</td>\n<td>\n<p>伍建许</p>\n</td>\n<td style=\"text-align: right;\">丁国臣</td>\n</tr>\n<tr>\n<td>\n<p>戴殿峰</p>\n</td>\n<td>\n<p>石秀芝</p>\n</td>\n<td>\n<p>杨丙杰</p>\n</td>\n<td>\n<p>沈 纹</p>\n</td>\n<td style=\"text-align: right;\">王宝伟</td>\n</tr>\n</tbody>\n</table>",
+        "notes": "",
+        "id": 1,
+        "entire_table_name": "主要起草人名单",
+        "table_desc": [
+            "主要起草人包括东靖飞、宋旭东、魏德洲、郑智和罗兴康。",
+            "主要起草人包括刘跃红、李深梁、何文辉、伍建许和丁国臣。",
+            "主要起草人包括戴殿峰、石秀芝、杨丙杰、沈纹和王宝伟。"
+        ]
+    },
+    {
+        "table_name": "",
+        "table_index": "",
+        "html": "<table style=\"width:92%;\">\n<colgroup>\n<col style=\"width: 70%\"/>\n<col style=\"width: 22%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>2 干粉设计用量应按下列公式计算：</p>\n</td>\n<td></td>\n</tr>\n<tr>\n<td>\n<p>m=V₁×qv×t</p>\n</td>\n<td style=\"text-align: right;\">(3.3.4-1)</td>\n</tr>\n<tr>\n<td>\n<p>qv=0.04—0.006 Ap/At</p>\n</td>\n<td style=\"text-align: right;\">(3.3.4-2)</td>\n</tr>\n<tr>\n<td>式中 V₁—— 保护对象的计算体积(m³);</td>\n<td></td>\n</tr>\n</tbody>\n</table>",
+        "notes": "",
+        "id": 2,
+        "entire_table_name": "",
+        "table_desc": [
+            "干粉设计用量应按下列公式计算",
+            "公式m=V₁×qv×t，编号为3.3.4-1",
+            "公式qv=0.04-0.006×Ap/At，编号为3.3.4-2",
+            "变量V₁表示保护对象的计算体积，单位为立方米"
+        ]
+    },
+    {
+        "table_name": "",
+        "table_index": "",
+        "html": "<table style=\"width:92%;\">\n<colgroup>\n<col style=\"width: 69%\"/>\n<col style=\"width: 22%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>4.0.5 管段的计算长度应按下列公式计算：</td>\n<td></td>\n</tr>\n<tr>\n<td>\n<p>L=Ly+∑Lj</p>\n<p><em>Lj=f(d)</em></p>\n</td>\n<td>\n<p>(4.0.5-1) (4.0.5—2)</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": "",
+        "id": 3,
+        "entire_table_name": "",
+        "table_desc": [
+            "规范4.0.5规定，管段的计算长度应使用以下公式计算。",
+            "公式L=Ly+∑Lj，其中Lj=f(d)，公式编号为4.0.5-1和4.0.5-2。"
+        ]
+    },
+    {
+        "table_name": "干粉灭火系统管道规格",
+        "table_index": "表A-1",
+        "html": "<table style=\"width:93%;\">\n<colgroup>\n<col style=\"width: 13%\"/>\n<col style=\"width: 13%\"/>\n<col style=\"width: 13%\"/>\n<col style=\"width: 19%\"/>\n<col style=\"width: 20%\"/>\n<col style=\"width: 13%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td colspan=\"2\">\n<p>公称直径</p>\n</td>\n<td colspan=\"2\">\n<p>封闭段管道</p>\n</td>\n<td colspan=\"2\">\n<p>开口端管道</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>DN (mm)</p>\n</td>\n<td>\n<p>G (in)</p>\n</td>\n<td>\n<p>d (mm)</p>\n</td>\n<td colspan=\"2\">\n<p>外径×壁厚 (mmXmm)</p>\n</td>\n<td>\n<p>d (mm)</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>15</p>\n</td>\n<td>\n<p>1/2</p>\n</td>\n<td>\n<p>14</p>\n</td>\n<td>\n<p>D22×4</p>\n</td>\n<td>\n<p>D22×3</p>\n</td>\n<td>\n<p>16</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>20</p>\n</td>\n<td>\n<p>3/4</p>\n</td>\n<td>\n<p>19</p>\n</td>\n<td>\n<p>D27×4</p>\n</td>\n<td>\n<p>D27×3</p>\n</td>\n<td>\n<p>21</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>25</p>\n</td>\n<td>\n<p>1</p>\n</td>\n<td>\n<p>25</p>\n</td>\n<td>\n<p>D34×4.5</p>\n</td>\n<td>\n<p>D34×3.5</p>\n</td>\n<td>\n<p>27</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>32</p>\n</td>\n<td>\n<p>1</p>\n</td>\n<td>\n<p>32</p>\n</td>\n<td>\n<p>D42×5</p>\n</td>\n<td>\n<p>D42×3.5</p>\n</td>\n<td>\n<p>35</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>40</p>\n</td>\n<td>\n<p>1</p>\n</td>\n<td>\n<p>38</p>\n</td>\n<td>\n<p>D48×5</p>\n</td>\n<td>\n<p>D48×3.5</p>\n</td>\n<td>\n<p>41</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>50</p>\n</td>\n<td>\n<p>2</p>\n</td>\n<td>\n<p>49</p>\n</td>\n<td>\n<p>D60×5.5</p>\n</td>\n<td>\n<p>D60×4</p>\n</td>\n<td>\n<p>52</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>65</p>\n</td>\n<td>\n<p>2</p>\n</td>\n<td>\n<p>69</p>\n</td>\n<td>\n<p>D76×7</p>\n</td>\n<td>\n<p>D76×5</p>\n</td>\n<td>\n<p>66</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>80</p>\n</td>\n<td>\n<p>3</p>\n</td>\n<td>\n<p>74</p>\n</td>\n<td>\n<p>D89×7.5</p>\n</td>\n<td>\n<p>D89×5.5</p>\n</td>\n<td>\n<p>78</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>100</p>\n</td>\n<td>\n<p>4</p>\n</td>\n<td>\n<p>97</p>\n</td>\n<td>\n<p>D114×8.5</p>\n</td>\n<td>\n<p>D114×6</p>\n</td>\n<td>\n<p>102</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": "",
+        "id": 4,
+        "entire_table_name": "表A-1 干粉灭火系统管道规格",
+        "table_desc": [
+            "公称直径15毫米（1/2英寸）时，封闭段管道内径为14毫米，外径×壁厚为22×4毫米；开口端管道内径为16毫米，外径×壁厚为22×3毫米。",
+            "公称直径20毫米（3/4英寸）时，封闭段管道内径为19毫米，外径×壁厚为27×4毫米；开口端管道内径为21毫米，外径×壁厚为27×3毫米。",
+            "公称直径25毫米（1英寸）时，封闭段管道内径为25毫米，外径×壁厚为34×4.5毫米；开口端管道内径为27毫米，外径×壁厚为34×3.5毫米。",
+            "公称直径32毫米（1英寸）时，封闭段管道内径为32毫米，外径×壁厚为42×5毫米；开口端管道内径为35毫米，外径×壁厚为42×3.5毫米。",
+            "公称直径40毫米（1英寸）时，封闭段管道内径为38毫米，外径×壁厚为48×5毫米；开口端管道内径为41毫米，外径×壁厚为48×3.5毫米。",
+            "公称直径50毫米（2英寸）时，封闭段管道内径为49毫米，外径×壁厚为60×5.5毫米；开口端管道内径为52毫米，外径×壁厚为60×4毫米。",
+            "公称直径65毫米（2英寸）时，封闭段管道内径为69毫米，外径×壁厚为76×7毫米；开口端管道内径为66毫米，外径×壁厚为76×5毫米。",
+            "公称直径80毫米（3英寸）时，封闭段管道内径为74毫米，外径×壁厚为89×7.5毫米；开口端管道内径为78毫米，外径×壁厚为89×5.5毫米。",
+            "公称直径100毫米（4英寸）时，封闭段管道内径为97毫米，外径×壁厚为114×8.5毫米；开口端管道内径为102毫米，外径×壁厚为114×6毫米。"
+        ]
+    },
+    {
+        "table_name": "管道附件当量长度(m) (参考值)",
+        "table_index": "表 A-2",
+        "html": "<table style=\"width:92%;\">\n<colgroup>\n<col style=\"width: 16%\"/>\n<col style=\"width: 8%\"/>\n<col style=\"width: 8%\"/>\n<col style=\"width: 8%\"/>\n<col style=\"width: 8%\"/>\n<col style=\"width: 8%\"/>\n<col style=\"width: 8%\"/>\n<col style=\"width: 8%\"/>\n<col style=\"width: 8%\"/>\n<col style=\"width: 8%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>DN (mm)</p>\n</td>\n<td>\n<p>15</p>\n</td>\n<td>\n<p>20</p>\n</td>\n<td>\n<p>25</p>\n</td>\n<td>\n<p>32</p>\n</td>\n<td>\n<p>40</p>\n</td>\n<td>\n<p>50</p>\n</td>\n<td>\n<p>65</p>\n</td>\n<td>\n<p>80</p>\n</td>\n<td>\n<p>100</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>弯头</p>\n</td>\n<td>\n<p>7.1</p>\n</td>\n<td>\n<p>5.3</p>\n</td>\n<td>\n<p>4.2</p>\n</td>\n<td>\n<p>3.2</p>\n</td>\n<td>\n<p>2.8</p>\n</td>\n<td>\n<p>2.2</p>\n</td>\n<td>\n<p>1.7</p>\n</td>\n<td>\n<p>1.4</p>\n</td>\n<td>\n<p>1.1</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>三通</p>\n</td>\n<td>\n<p>21.4</p>\n</td>\n<td>\n<p>16.0</p>\n</td>\n<td>\n<p>12.5</p>\n</td>\n<td>\n<p>9.7</p>\n</td>\n<td>\n<p>8.3</p>\n</td>\n<td>\n<p>6.5</p>\n</td>\n<td>\n<p>5.1</p>\n</td>\n<td>\n<p>4.3</p>\n</td>\n<td>\n<p>3.3</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": "",
+        "id": 5,
+        "entire_table_name": "表 A-2 管道附件当量长度(m) (参考值)",
+        "table_desc": [
+            "弯头附件的当量长度参考值：当DN为15mm时，长度为7.1米；DN为20mm时，长度为5.3米；DN为25mm时，长度为4.2米；DN为32mm时，长度为3.2米；DN为40mm时，长度为2.8米；DN为50mm时，长度为2.2米；DN为65mm时，长度为1.7米；DN为80mm时，长度为1.4米；DN为100mm时，长度为1.1米。",
+            "三通附件的当量长度参考值：当DN为15mm时，长度为21.4米；DN为20mm时，长度为16.0米；DN为25mm时，长度为12.5米；DN为32mm时，长度为9.7米；DN为40mm时，长度为8.3米；DN为50mm时，长度为6.5米；DN为65mm时，长度为5.1米；DN为80mm时，长度为4.3米；DN为100mm时，长度为3.3米。"
+        ]
+    },
+    {
+        "table_name": "管道支、吊架最大间距",
+        "table_index": "表 A-3",
+        "html": "<table style=\"width:92%;\">\n<colgroup>\n<col style=\"width: 16%\"/>\n<col style=\"width: 8%\"/>\n<col style=\"width: 8%\"/>\n<col style=\"width: 8%\"/>\n<col style=\"width: 8%\"/>\n<col style=\"width: 8%\"/>\n<col style=\"width: 8%\"/>\n<col style=\"width: 8%\"/>\n<col style=\"width: 8%\"/>\n<col style=\"width: 8%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>公称直径 (mm)</p>\n</td>\n<td>\n<p>15</p>\n</td>\n<td>\n<p>20</p>\n</td>\n<td>\n<p>25</p>\n</td>\n<td>\n<p>32</p>\n</td>\n<td>\n<p>40</p>\n</td>\n<td>\n<p>50</p>\n</td>\n<td>\n<p>65</p>\n</td>\n<td>\n<p>80</p>\n</td>\n<td>\n<p>100</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>最大间距</p>\n<p>(m)</p>\n</td>\n<td>\n<p>1.5</p>\n</td>\n<td>\n<p>1.8</p>\n</td>\n<td>\n<p>2.1</p>\n</td>\n<td>\n<p>2.4</p>\n</td>\n<td>\n<p>2.7</p>\n</td>\n<td>\n<p>3.0</p>\n</td>\n<td>\n<p>3.4</p>\n</td>\n<td>\n<p>3.7</p>\n</td>\n<td>\n<p>4.3</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": "",
+        "id": 6,
+        "entire_table_name": "表 A-3 管道支、吊架最大间距",
+        "table_desc": [
+            "对于公称直径15mm的管道，支吊架最大间距应为1.5米。",
+            "对于公称直径20mm的管道，支吊架最大间距应为1.8米。",
+            "对于公称直径25mm的管道，支吊架最大间距应为2.1米。",
+            "对于公称直径32mm的管道，支吊架最大间距应为2.4米。",
+            "对于公称直径40mm的管道，支吊架最大间距应为2.7米。",
+            "对于公称直径50mm的管道，支吊架最大间距应为3.0米。",
+            "对于公称直径65mm的管道，支吊架最大间距应为3.4米。",
+            "对于公称直径80mm的管道，支吊架最大间距应为3.7米。",
+            "对于公称直径100mm的管道，支吊架最大间距应为4.3米。"
+        ]
+    },
+    {
+        "table_name": "管径系数",
+        "table_index": "表 1",
+        "html": "<table>\n<colgroup>\n<col style=\"width: 12%\"/>\n<col style=\"width: 12%\"/>\n<col style=\"width: 12%\"/>\n<col style=\"width: 17%\"/>\n<col style=\"width: 12%\"/>\n<col style=\"width: 18%\"/>\n<col style=\"width: 14%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td colspan=\"2\">\n<p>公称直径</p>\n</td>\n<td>\n<p>内 径 d</p>\n</td>\n<td colspan=\"2\">\n<p>美国数据①</p>\n</td>\n<td colspan=\"2\">\n<p>日本数据②</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>(mm)</p>\n</td>\n<td>\n<p>(in)</p>\n</td>\n<td>\n<p>(mm)</p>\n</td>\n<td>\n<p>Qmin(kg/s)</p>\n</td>\n<td>\n<p>Kp</p>\n</td>\n<td>\n<p>Qmin(kg/s)</p>\n</td>\n<td>\n<p>Kp</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>15</p>\n</td>\n<td>\n<p>1/2</p>\n</td>\n<td>\n<p>16</p>\n</td>\n<td>\n<p>0.45360</p>\n</td>\n<td>\n<p>23.8</p>\n</td>\n<td>\n<p>0.5</p>\n</td>\n<td>\n<p>22.6</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>20</p>\n</td>\n<td>\n<p>3/4</p>\n</td>\n<td>\n<p>21</p>\n</td>\n<td>\n<p>0.86184</p>\n</td>\n<td>\n<p>22.6</p>\n</td>\n<td>\n<p>0.9</p>\n</td>\n<td>\n<p>22.1</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>25</p>\n</td>\n<td>\n<p>1</p>\n</td>\n<td>\n<p>27</p>\n</td>\n<td>\n<p>1.40616</p>\n</td>\n<td>\n<p>22.8</p>\n</td>\n<td>\n<p>1.5</p>\n</td>\n<td>\n<p>22.0</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>32</p>\n</td>\n<td>\n<p>1%</p>\n</td>\n<td>\n<p>35</p>\n</td>\n<td>\n<p>2.44914</p>\n</td>\n<td>\n<p>22.4</p>\n</td>\n<td>\n<p>2.5</p>\n</td>\n<td>\n<p>22.1</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>40</p>\n</td>\n<td>\n<p>1</p>\n</td>\n<td>\n<p>41</p>\n</td>\n<td>\n<p>3.31128</p>\n</td>\n<td>\n<p>22.5</p>\n</td>\n<td>\n<p>3.2</p>\n</td>\n<td>\n<p>22.9</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>50</p>\n</td>\n<td>\n<p>2</p>\n</td>\n<td>\n<p>52</p>\n</td>\n<td>\n<p>5.48856</p>\n</td>\n<td>\n<p>22.2</p>\n</td>\n<td>\n<p>5.7</p>\n</td>\n<td>\n<p>21.8</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>65</p>\n</td>\n<td>\n<p>2%</p>\n</td>\n<td>\n<p>66</p>\n</td>\n<td>\n<p>7.80192</p>\n</td>\n<td>\n<p>23.6</p>\n</td>\n<td>\n<p>9.6</p>\n</td>\n<td >\n<p>21.3</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>80</p>\n</td>\n<td>\n<p>3</p>\n</td>\n<td>\n<p>78</p>\n</td>\n<td>\n<p>12.06576</p>\n</td>\n<td>\n<p>22.5</p>\n</td>\n<td>\n<p>13.5</p>\n</td>\n<td>\n<p>21.2</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>100</p>\n</td>\n<td>\n<p>4</p>\n</td>\n<td>\n<p>102</p>\n</td>\n<td>\n<p>20.77488</p>\n</td>\n<td>\n<p>22.4</p>\n</td>\n<td>\n<p>23,5</p>\n</td>\n<td>\n<p>21.0</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>125</p>\n</td>\n<td>\n<p>5</p>\n</td>\n<td>\n<p>127</p>\n</td>\n<td>\n<p>·-</p>\n</td>\n<td></td>\n<td>\n<p>35.0</p>\n</td>\n<td>\n<p>21.5</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": "注：① 取自美国 Ansul 公司《干粉灭火系统》,P41, 对应气固比α=0.058。 ② 取自日本《灭火设备概论》,日本工业出版杜，1972年版，P270; 或见《消防 设备全书》,陕西科学技术出版社，1990年版，P1263, 对应气固比从=0.044。",
+        "id": 7,
+        "entire_table_name": "表 1 管径系数",
+        "table_desc": [
+            "公称直径为15毫米（1/2英寸），内径16毫米；美国数据：最小流量0.45360千克每秒，管径系数23.8；日本数据：最小流量0.5千克每秒，管径系数22.6。",
+            "公称直径为20毫米（3/4英寸），内径21毫米；美国数据：最小流量0.86184千克每秒，管径系数22.6；日本数据：最小流量0.9千克每秒，管径系数22.1。",
+            "公称直径为25毫米（1英寸），内径27毫米；美国数据：最小流量1.40616千克每秒，管径系数22.8；日本数据：最小流量1.5千克每秒，管径系数22.0。",
+            "公称直径为32毫米（1%英寸），内径35毫米；美国数据：最小流量2.44914千克每秒，管径系数22.4；日本数据：最小流量2.5千克每秒，管径系数22.1。",
+            "公称直径为40毫米（1英寸），内径41毫米；美国数据：最小流量3.31128千克每秒，管径系数22.5；日本数据：最小流量3.2千克每秒，管径系数22.9。",
+            "公称直径为50毫米（2英寸），内径52毫米；美国数据：最小流量5.48856千克每秒，管径系数22.2；日本数据：最小流量5.7千克每秒，管径系数21.8。",
+            "公称直径为65毫米（2%英寸），内径66毫米；美国数据：最小流量7.80192千克每秒，管径系数23.6；日本数据：最小流量9.6千克每秒，管径系数21.3。",
+            "公称直径为80毫米（3英寸），内径78毫米；美国数据：最小流量12.06576千克每秒，管径系数22.5；日本数据：最小流量13.5千克每秒，管径系数21.2。",
+            "公称直径为100毫米（4英寸），内径102毫米；美国数据：最小流量20.77488千克每秒，管径系数22.4；日本数据：最小流量23.5千克每秒，管径系数21.0。",
+            "公称直径为125毫米（5英寸），内径127毫米；美国数据：最小流量无数据，管径系数无数据；日本数据：最小流量35.0千克每秒，管径系数21.5。"
+        ]
+    },
+    {
+        "table_name": "管道附件当量长度(m)",
+        "table_index": "表 2",
+        "html": "<table style=\"width:100%;\">\n<colgroup>\n<col style=\"width: 9%\"/>\n<col style=\"width: 9%\"/>\n<col style=\"width: 9%\"/>\n<col style=\"width: 10%\"/>\n<col style=\"width: 10%\"/>\n<col style=\"width: 10%\"/>\n<col style=\"width: 10%\"/>\n<col style=\"width: 10%\"/>\n<col style=\"width: 10%\"/>\n<col style=\"width: 10%\"/>\n</colgroup>\n<tbody>\n<tr>\n<td>\n<p>DN (mm)</p>\n</td>\n<td>\n<p>15</p>\n</td>\n<td>\n<p>20</p>\n</td>\n<td>\n<p>25</p>\n</td>\n<td>\n<p>32</p>\n</td>\n<td>\n<p>40</p>\n</td>\n<td>\n<p>50</p>\n</td>\n<td>\n<p>65</p>\n</td>\n<td>\n<p>80</p>\n</td>\n<td>\n<p>100</p>\n</td>\n</tr>\n<tr>\n<td colspan=\"10\">\n<p>日本数据中</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>弯头</p>\n</td>\n<td>\n<p>7.1</p>\n</td>\n<td>\n<p>5.3</p>\n</td>\n<td>\n<p>4.2</p>\n</td>\n<td>\n<p>3.2</p>\n</td>\n<td>\n<p>2.8</p>\n</td>\n<td>\n<p>2.2</p>\n</td>\n<td>\n<p>1.7</p>\n</td>\n<td>\n<p>1.4</p>\n</td>\n<td>\n<p>1.1</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>三通</p>\n</td>\n<td>\n<p>21.4</p>\n</td>\n<td>\n<p>16.0</p>\n</td>\n<td>\n<p>12.5</p>\n</td>\n<td>\n<p>9.7</p>\n</td>\n<td>\n<p>8.3</p>\n</td>\n<td>\n<p>6.5</p>\n</td>\n<td>\n<p>5.1</p>\n</td>\n<td>\n<p>4.3</p>\n</td>\n<td>\n<p>3.3</p>\n</td>\n</tr>\n<tr>\n<td colspan=\"10\">\n<p>A n s\\nu l 数 据</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>弯头</p>\n</td>\n<td>\n<p>7.34</p>\n</td>\n<td>\n<p>6.40</p>\n</td>\n<td>\n<p>5.49</p>\n</td>\n<td>\n<p>4.57</p>\n</td>\n<td>\n<p>3.96</p>\n</td>\n<td>\n<p>3.66</p>\n</td>\n<td>\n<p>3.35</p>\n</td>\n<td>\n<p>3.05</p>\n</td>\n<td>\n<p>2.74</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>三通</p>\n</td>\n<td>\n<p>15.24</p>\n</td>\n<td>\n<p>13.11</p>\n</td>\n<td>\n<p>11.58</p>\n</td>\n<td>\n<p>9.75</p>\n</td>\n<td>\n<p>9.14</p>\n</td>\n<td>\n<p>7.92</p>\n</td>\n<td>\n<p>7.32</p>\n</td>\n<td>\n<p>6.40</p>\n</td>\n<td>\n<p>5.49</p>\n</td>\n</tr>\n<tr>\n<td colspan=\"10\">\n<p>按 周 亨 达 计 算 式 计 算 值</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>弯头</p>\n</td>\n<td>\n<p>0.64</p>\n</td>\n<td>\n<p>0.840</p>\n</td>\n<td>\n<p>1.080</p>\n</td>\n<td>\n<p>1.400</p>\n</td>\n<td>\n<p>1.640</p>\n</td>\n<td>\n<p>2.08</p>\n</td>\n<td>\n<p>2.64</p>\n</td>\n<td>\n<p>3.12</p>\n</td>\n<td>\n<p>4.08</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>三通直</p>\n</td>\n<td>\n<p>0.40</p>\n</td>\n<td>\n<p>0.525</p>\n</td>\n<td>\n<p>0.675</p>\n</td>\n<td>\n<p>0.875</p>\n</td>\n<td>\n<p>1.025</p>\n</td>\n<td>\n<p>1.30</p>\n</td>\n<td>\n<p>1.65</p>\n</td>\n<td>\n<p>1.95</p>\n</td>\n<td>\n<p>2.55</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>三通侧</p>\n</td>\n<td>\n<p>1.20</p>\n</td>\n<td>\n<p>1.575</p>\n</td>\n<td>\n<p>2.025</p>\n</td>\n<td>\n<p>2.625</p>\n</td>\n<td>\n<p>3.075</p>\n</td>\n<td>\n<p>3.90</p>\n</td>\n<td>\n<p>4.95</p>\n</td>\n<td>\n<p>5.85</p>\n</td>\n<td>\n<p>7.65</p>\n</td>\n</tr>\n</tbody>\n</table>",
+        "notes": "注：① 东京消防厅《预防事务审查 · 检查基准》,东京防灾指导协会，1984年出版，P436。 ② 美 国 Ansu! 公司《于粉灭火系统》,图表7。 ③ 周亨达主编《工程流体力学》,冶金工业出版社1995年出版，P124～135。",
+        "id": 8,
+        "entire_table_name": "表 2 管道附件当量长度(m)",
+        "table_desc": [
+            "表名：管道附件当量长度(m)，附注来源：东京消防厅《预防事务审查·检查基准》(东京防灾指导协会，1984年，P436)、美国Ansu!公司《干粉灭火系统》(图表7)、周亨达主编《工程流体力学》(冶金工业出版社，1995年，P124～135)。",
+            "表头：DN(mm)直径值包括15mm、20mm、25mm、32mm、40mm、50mm、65mm、80mm、100mm。",
+            "数据来源：日本数据。",
+            "弯头的当量长度：DN15为7.1m、DN20为5.3m、DN25为4.2m、DN32为3.2m、DN40为2.8m、DN50为2.2m、DN65为1.7m、DN80为1.4m、DN100为1.1m。",
+            "三通的当量长度：DN15为21.4m、DN20为16.0m、DN25为12.5m、DN32为9.7m、DN40为8.3m、DN50为6.5m、DN65为5.1m、DN80为4.3m、DN100为3.3m。",
+            "数据来源：Ansu!数据。",
+            "弯头的当量长度：DN15为7.34m、DN20为6.40m、DN25为5.49m、DN32为4.57m、DN40为3.96m、DN50为3.66m、DN65为3.35m、DN80为3.05m、DN100为2.74m。",
+            "三通的当量长度：DN15为15.24m、DN20为13.11m、DN25为11.58m、DN32为9.75m、DN40为9.14m、DN50为7.92m、DN65为7.32m、DN80为6.40m、DN100为5.49m。",
+            "数据来源：按周亨达计算式计算值。",
+            "弯头的当量长度：DN15为0.64m、DN20为0.840m、DN25为1.080m、DN32为1.400m、DN40为1.640m、DN50为2.08m、DN65为2.64m、DN80为3.12m、DN100为4.08m。",
+            "三通直的当量长度：DN15为0.40m、DN20为0.525m、DN25为0.675m、DN32为0.875m、DN40为1.025m、DN50为1.30m、DN65为1.65m、DN80为1.95m、DN100为2.55m。",
+            "三通侧的当量长度：DN15为1.20m、DN20为1.575m、DN25为2.025m、DN32为2.625m、DN40为3.075m、DN50为3.90m、DN65为4.95m、DN80为5.85m、DN100为7.65m。"
+        ]
+    }
+]
