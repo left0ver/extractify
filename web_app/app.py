@@ -235,7 +235,7 @@ def main():
         <div class="fdp-banner">
             <div>
                 <h2>🔥 FireDocParse · 建筑消防规范多模态解析与合规计算原型系统</h2>
-                <p>融合规则与大模型表格解析 · 层级上下文增强图像解析（免微调） · 多模型交叉验证公式沙箱</p>
+                <p>融合规则与大模型表格解析 · 层级上下文增强图像解析 · 多模型交叉验证公式沙箱</p>
             </div>
             <div class="fdp-badge">{badge_text}</div>
         </div>
