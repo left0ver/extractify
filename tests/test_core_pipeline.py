@@ -32,35 +32,36 @@ from utils.extract_GB_index import extract_GB_from_html
 
 ORIFICE_FUNC_GOOD_A = '''
 def calculate_resistance_coefficient(d_j: float, d_k: float) -> float:
-    """计算减压孔板局部阻力系数。
+    """计算 GB 50084-2017 条文说明 9.3.3 减压孔板局部阻力系数。
 
     Args:
-        d_j (float): 管道直径(m)。
-        d_k (float): 孔口直径(m)。
+        d_j (float): 管道计算内径(m)。
+        d_k (float): 减压孔板孔口直径(m)。
 
     Returns:
         float: 局部阻力系数。
     """
-    if d_j <= 0 or d_k <= 0:
-        raise ValueError("直径必须大于0")
-    ratio_sq = (d_k / d_j) ** 2
-    inner = 1.75 * (1.0 / ratio_sq) * ((1.1 - ratio_sq) / (1.175 - ratio_sq)) - 1.0
+    if d_j <= 0 or d_k <= 0 or d_k >= d_j:
+        raise ValueError("直径必须满足 0 < d_k < d_j")
+    ratio = d_k / d_j
+    mu = 0.62 + 0.38 * (ratio ** 3)
+    inner = (1.0 / mu) * ((d_j ** 2) / (d_k ** 2)) - 1.0
     return float(inner ** 2)
 '''
 
 ORIFICE_FUNC_GOOD_B = '''
 def calculate_resistance_coefficient(d_j: float, d_k: float) -> float:
-    """计算减压孔板局部阻力系数。
+    """计算 GB 50084-2017 条文说明 9.3.3 减压孔板局部阻力系数。
 
     Args:
-        d_j (float): 管道直径(m)。
-        d_k (float): 孔口直径(m)。
+        d_j (float): 管道计算内径(m)。
+        d_k (float): 减压孔板孔口直径(m)。
 
     Returns:
         float: 局部阻力系数。
     """
-    r2 = (d_k ** 2) / (d_j ** 2)
-    return ((1.75 / r2) * (1.1 - r2) / (1.175 - r2) - 1.0) ** 2
+    r = d_k / d_j
+    return ((1.0 / (0.62 + 0.38 * r * r * r)) / (r * r) - 1.0) ** 2
 '''
 
 ORIFICE_FUNC_BUGGY = '''
@@ -68,14 +69,14 @@ def calculate_resistance_coefficient(d_j: float, d_k: float) -> float:
     """故意漏掉外层平方的错误实现。
 
     Args:
-        d_j (float): 管道直径(m)。
-        d_k (float): 孔口直径(m)。
+        d_j (float): 管道计算内径(m)。
+        d_k (float): 减压孔板孔口直径(m)。
 
     Returns:
         float: 局部阻力系数。
     """
-    r2 = (d_k ** 2) / (d_j ** 2)
-    return (1.75 / r2) * (1.1 - r2) / (1.175 - r2) - 1.0
+    r = d_k / d_j
+    return (1.0 / (0.62 + 0.38 * (r ** 3))) * ((d_j ** 2) / (d_k ** 2)) - 1.0
 '''
 
 
@@ -116,7 +117,7 @@ class TestFormulaAgentModule(unittest.TestCase):
     def test_sandbox_safe_execution_and_error_capture(self):
         ok_res = execute_python_func_safely(ORIFICE_FUNC_GOOD_A, "calculate_resistance_coefficient", {"d_j": 0.1, "d_k": 0.05})
         self.assertTrue(ok_res["ok"])
-        self.assertAlmostEqual(ok_res["output"], 29.511322, places=5)
+        self.assertAlmostEqual(ok_res["output"], 24.925150, places=5)
 
         # Sandbox must block dangerous module imports like os
         malicious = 'def evil(x: float) -> float:\n    import os\n    return float(len(os.listdir(".")))\n'
